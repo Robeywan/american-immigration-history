@@ -601,13 +601,22 @@ async function loadMap() {
 
 async function loadRecords() {
   try {
-    const [base, additions] = await Promise.all([
+    const [base, additions, stateLinks] = await Promise.all([
       readAsset("records.json"),
       readAsset("contemporary-milestones.json").catch(() => ({})),
+      readAsset("contemporary-state-links.json").catch(() => ({})),
     ]);
     for (const [year, entries] of Object.entries(additions)) {
       base.years[year] = [...(base.years[year] ?? []), ...entries]
         .sort((left, right) => milestoneDateOrder(left) - milestoneDateOrder(right));
+    }
+    for (const [year, links] of Object.entries(stateLinks)) {
+      for (const entry of base.years[year] ?? []) {
+        const linked = links[entry.title];
+        if (!linked) continue;
+        entry.id ||= linked.id;
+        entry.states = [...new Set([...(entry.states ?? []), ...linked.states])];
+      }
     }
     records = base;
   } catch {

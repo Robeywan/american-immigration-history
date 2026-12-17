@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `american-immigration-history-${scope.pathname}-`;
-const cacheName = `${cachePrefix}3`;
+const cacheName = `${cachePrefix}4`;
 const shellFiles = [
   './',
   'styles.css',
@@ -28,6 +28,7 @@ const shellFiles = [
   'assets/map-license.txt',
   'assets/records.json',
   'assets/contemporary-milestones.json',
+  'assets/contemporary-state-links.json',
   'assets/source-register.json',
   'assets/us-state-labels.json',
   'assets/us-states.json',
