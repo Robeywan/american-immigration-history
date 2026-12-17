@@ -97,6 +97,49 @@ img { display: block; max-width: 100%; }
   background: #ffda96;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.site-search { display: flex; justify-content: flex-end; padding-bottom: 14px; }
+.site-search-controls {
+  display: flex;
+  width: min(100%, 38rem);
+  border: 1px solid #e9c6874a;
+  border-radius: 7px;
+  background: var(--white);
+}
+
+.site-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+}
+
+.site-search input::placeholder { color: var(--muted); }
+.site-search button {
+  margin: 3px;
+  padding-inline: 15px;
+  border: 0;
+  border-radius: 4px;
+  background: #ffdc9b;
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.site-search button:hover { background: #ffcf7d; }
+
 .install-app {
   min-height: 42px;
   padding: 7px 13px;
@@ -125,6 +168,19 @@ img { display: block; max-width: 100%; }
 .install-guide p { margin-block: 12px 18px; }
 .install-guide form { text-align: right; }
 .install-guide button { padding: 6px 17px; border: 0; border-radius: 5px; background: var(--green); color: white; }
+
+.archive-results { max-width: 830px; }
+.archive-results-header { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 20px; }
+#archive-search-status { margin-top: 7px; color: var(--muted); overflow-wrap: anywhere; }
+.archive-search-results { display: grid; gap: 12px; }
+.archive-search-card { padding: 16px 20px; overflow-wrap: anywhere; }
+.archive-search-card h2 { margin: 5px 0 8px; font-family: var(--sans); font-size: 1.08rem; font-weight: 650; }
+.archive-search-card a { text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.archive-search-card a:hover { color: var(--green); }
+.archive-search-card .eyebrow { color: var(--green); }
+.archive-search-more { margin-top: 16px; min-height: 42px; padding: 6px 15px; border: 1px solid var(--green); border-radius: 5px; background: var(--green); color: white; }
+.archive-search-more:hover { background: var(--navy); }
+.search-target { scroll-margin-top: 18px; }
 
 main { min-height: calc(100vh - 167px); }
 .page-hero {

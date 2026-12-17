@@ -1,3 +1,13 @@
+let sourceRegisterRequest;
+
+function readSourceRegister() {
+  sourceRegisterRequest ??= fetch("assets/source-register.json").then((response) => {
+    if (!response.ok) throw new Error("Source register unavailable");
+    return response.json();
+  });
+  return sourceRegisterRequest;
+}
+
 (() => {
   const byId = (id) => document.getElementById(id);
   const search = byId("source-search");
@@ -140,9 +150,7 @@
 
   async function loadRegister() {
     try {
-      const response = await fetch("assets/source-register.json");
-      if (!response.ok) throw new Error("Source register unavailable");
-      const { sources, waves } = await response.json();
+      const { sources, waves } = await readSourceRegister();
       const byKey = new Map(sources.map((source) => [source.id, source]));
       sourceEntries = sources.map((source) => ({
         source,

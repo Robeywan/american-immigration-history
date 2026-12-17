@@ -12,10 +12,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script src="pwa.js" defer></script>
-  <script src="app.js?v=4" defer></script>
-  <script src="sources.js" defer></script>
+  <script src="sources.js?v=2" defer></script>
+  <script src="archive-search.js" defer></script>
+  <script src="app.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -33,9 +34,36 @@
       </nav>
       <button class="install-app" id="install-app" type="button" hidden>Install app</button>
     </div>
+    <form class="wrap site-search" id="archive-search-form" role="search" aria-label="Archive">
+      <label class="visually-hidden" for="archive-query">Search the archive</label>
+      <div class="site-search-controls">
+        <input id="archive-query" name="q" type="search" placeholder="Search people, places, events, or years" maxlength="160" required>
+        <button type="submit">Search</button>
+      </div>
+    </form>
   </header>
 
   <main id="main" tabindex="-1">
+    <section class="wrap content-page archive-results" id="search-page" aria-labelledby="search-heading" hidden>
+      <div class="archive-results-header">
+        <div>
+          <h1 id="search-heading" tabindex="-1">Search results</h1>
+          <p id="archive-search-status" role="status"></p>
+        </div>
+        <div class="field" id="archive-search-filter" hidden>
+          <label for="archive-search-kind">Show</label>
+          <select id="archive-search-kind">
+            <option value="all">All results</option>
+            <option value="year">Milestones</option>
+            <option value="state">State Records</option>
+            <option value="source">Sources</option>
+          </select>
+        </div>
+      </div>
+      <div class="archive-search-results" id="archive-search-results"></div>
+      <button class="archive-search-more" id="archive-search-more" type="button" aria-controls="archive-search-results" hidden>Show more results</button>
+    </section>
+
     <section id="state-page" aria-labelledby="state-heading" hidden>
       <div class="page-hero hero-states">
         <img class="hero-photo" src="assets/camp-pendleton-1975.jpg" alt="Rows of tents at Camp Pendleton, California, where Vietnamese refugees were housed in 1975" loading="lazy" decoding="async">

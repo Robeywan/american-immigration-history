@@ -1,11 +1,12 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `american-immigration-history-${scope.pathname}-`;
-const cacheName = `${cachePrefix}4`;
+const cacheName = `${cachePrefix}5`;
 const shellFiles = [
   './',
   'styles.css',
   'app.js',
   'sources.js',
+  'archive-search.js',
   'pwa.js',
   'manifest.webmanifest',
   'assets/emblem.svg',
