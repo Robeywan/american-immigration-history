@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta name="description" content="Explore American immigration history by year and by state, from early colonial encounters through 2026.">
+  <title>American Immigration History</title>
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js" defer></script>
+  <script src="sources.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="#year" aria-label="American Immigration History home">
+        <img src="assets/emblem.svg" width="42" height="42" alt="">
+        <span>American Immigration History</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#year/2026" data-view="year" aria-current="page">Yearly Index</a>
+        <a href="#map" data-view="state">State Record</a>
+        <a href="#about" data-view="about">About the Project</a>
+        <a href="#sources" data-view="sources">Source Index</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="state-page" aria-labelledby="state-heading" hidden>
+      <div class="state-intro">
+        <div class="wrap state-intro-layout">
+          <div class="intro-copy">
+            <p class="eyebrow"><span class="intro-rule" aria-hidden="true"></span> 1521–2026</p>
+            <h1 id="state-heading" tabindex="-1">Immigration by state</h1>
+            <p>Browse the state records for American immigration history.</p>
+          </div>
+          <figure class="archive-photo">
+            <img src="assets/ellis-island-1907.jpg" width="531" height="640" alt="A crowd of newly arrived immigrants outside the main building at Ellis Island">
+            <figcaption>Ellis Island, 1907 <a href="https://www.loc.gov/item/2012646347/" target="_blank" rel="noopener noreferrer">Library of Congress <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="wrap state-workspace">
+        <div class="map-toolbar" role="group" aria-label="State record controls">
+          <div class="field">
+            <label for="map-year">Research year</label>
+            <div class="year-controls">
+              <button class="icon-button" type="button" data-map-step="-1" aria-label="Previous research year">←</button>
+              <select id="map-year" class="date-select"><option>2026</option></select>
+              <button class="icon-button" type="button" data-map-step="1" aria-label="Next research year">→</button>
+            </div>
+          </div>
+          <div class="field state-field">
+            <label for="state-select">State or district</label>
+            <select id="state-select"><option value="">United States · all states</option></select>
+          </div>
+          <a class="arrow-link map-index-link" id="map-year-link" href="#year/2026">Open 2026 in the Yearly Index <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="map-layout">
+          <section class="panel map-panel" aria-labelledby="map-heading">
+            <div class="map-heading">
+              <div><h2 id="map-heading">United States</h2><p>Select a state on the map or from the list above.</p></div>
+              <span class="map-year-label" id="map-caption-year">2026</span>
+            </div>
+            <div id="map-holder" class="map-holder" aria-busy="true">
+              <p class="loading-copy">Loading the state map…</p>
+            </div>
+            <div class="map-key" aria-label="Map legend">
+              <span><i class="key-swatch" aria-hidden="true"></i> Research pending</span>
+              <span><i class="key-swatch key-selected" aria-hidden="true"></i> Selected area</span>
+              <span id="key-available" hidden><i class="key-swatch key-available" aria-hidden="true"></i> Record available</span>
+            </div>
+          </section>
+
+          <aside class="panel state-card" aria-labelledby="state-record-title">
+            <div class="state-card-heading">
+              <p class="eyebrow" id="state-record-year">2026 state record</p>
+              <h2 id="state-record-title">United States</h2>
+              <p class="status" id="state-status" role="status">Research pending</p>
+              <p class="state-description" id="state-description">Choose a state to open its record for 2026.</p>
+            </div>
+            <div class="record-sections" id="state-sections">
+              <details id="state-coverage" hidden>
+                <summary id="state-coverage-title">Places with records</summary>
+                <ul class="record-links" id="state-coverage-links"></ul>
+              </details>
+            </div>
+            <a class="arrow-link state-source-link" href="#sources">Browse the Source Index <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+
+        <div class="map-footnote">Current boundaries locate each record. Alaska and Hawaii are shown as insets. <a href="assets/map-license.txt">Map credit</a></div>
+      </div>
+    </section>
+
+    <section class="wrap content-page" id="year-page" aria-labelledby="year-heading">
+      <div class="page-heading">
+        <div>
+          <h1 id="year-heading" tabindex="-1">Yearly Index</h1>
+          <p>Browse American immigration history one year at a time.</p>
+        </div>
+        <p class="heading-aside" id="year-range">1521–2026</p>
+      </div>
+
+      <div class="index-layout">
+        <aside class="era-sidebar" aria-labelledby="era-heading">
+          <h2 id="era-heading" class="eyebrow">Browse by era</h2>
+          <nav id="era-list" aria-label="Historical eras"></nav>
+        </aside>
+        <div class="index-content">
+          <div class="panel year-browser" role="group" aria-label="Year and decade navigation">
+            <div class="year-browser-top">
+              <div class="field">
+                <label for="index-year">Jump to a year</label>
+                <div class="year-controls">
+                  <button class="icon-button" type="button" data-index-step="-1" aria-label="Previous year">←</button>
+                  <select id="index-year" class="date-select"><option>2026</option></select>
+                  <button class="icon-button" type="button" data-index-step="1" aria-label="Next year">→</button>
+                </div>
+              </div>
+              <div class="decade-controls">
+                <button class="icon-button" id="previous-decade" type="button" aria-label="Previous decade">←</button>
+                <span id="decade-label"></span>
+                <button class="icon-button" id="next-decade" type="button" aria-label="Next decade">→</button>
+              </div>
+            </div>
+            <p id="year-grid-caption" class="year-grid-caption" hidden>Milestones by year</p>
+            <nav id="year-grid" class="year-grid" aria-label="Years in this decade"></nav>
+          </div>
+
+          <section class="year-record" aria-labelledby="year-record-heading">
+            <div class="record-heading">
+              <div>
+                <p id="year-record-era" class="eyebrow"></p>
+                <h2 id="year-record-heading">2026</h2>
+                <p id="year-record-count" class="year-record-count" hidden></p>
+              </div>
+              <a class="arrow-link" id="year-map-link" href="#state/2026">Open state records <span aria-hidden="true">↗</span></a>
+            </div>
+            <div id="year-entries" class="year-entries" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap content-page" id="about-page" aria-labelledby="about-heading" hidden>
+      <div class="page-heading">
+        <div><h1 id="about-heading" tabindex="-1">About the Project</h1><p>An educational archive of immigration in the American colonies and the United States.</p></div>
+      </div>
+      <div class="about-layout">
+        <article class="panel prose-card">
+          <h2>What the archive will cover</h2>
+          <p>The archive follows immigration from abroad, including refugee arrivals, and traces where immigrant communities settled and moved. The Yearly Index research begins with colonial arrivals and settlements. State Record research starts in 1776 and covers arrivals, residence, citizenship, and subsequent moves.</p>
+          <h2>How to read a record</h2>
+          <p>The map uses present-day boundaries to locate places. Historical entries will identify the jurisdiction and date covered by each source. Counts of foreign-born residents, border arrivals, and naturalizations will be labeled by what each source measures.</p>
+          <h2>What’s available now</h2>
+          <p>The Source Index lists the collections and research leads gathered for the archive. A year or state marked “Research pending” is awaiting a sourced entry.</p>
+        </article>
+        <aside class="panel guide-card" aria-labelledby="browse-heading">
+          <h2 id="browse-heading">Explore the archive</h2>
+          <a href="#year/2026"><span>Yearly Index<small>1521–2026</small></span><span aria-hidden="true">→</span></a>
+          <a href="#map"><span>State Record<small>50 states and the District of Columbia</small></span><span aria-hidden="true">→</span></a>
+          <a href="#sources"><span>Source Index<small>Archives, laws, and population records</small></span><span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap content-page" id="sources-page" aria-labelledby="sources-heading" hidden>
+      <div class="page-heading">
+        <div><h1 id="sources-heading" tabindex="-1">Source Index</h1><p>Passenger lists, court files, population tables, and firsthand accounts for tracing immigration and settlement.</p></div>
+      </div>
+      <div class="research-tracks">
+        <section class="panel research-track" aria-labelledby="colonial-track-heading">
+          <p class="eyebrow">1521–1775 · Yearly Index research</p>
+          <h2 id="colonial-track-heading">Colonial chronology</h2>
+          <p>Trace arrivals to places now in the United States. Pair Fischer’s four British migrations with records of other colonial communities and cite the evidence for each dated entry.</p>
+          <button class="arrow-link research-link" type="button" data-research-track="colonial">Browse colonial sources <span aria-hidden="true">→</span></button>
+        </section>
+        <section class="panel research-track" aria-labelledby="state-track-heading">
+          <p class="eyebrow">1776–present · State Record research</p>
+          <h2 id="state-track-heading">State and national records</h2>
+          <p>Start with courts and port collections, then add census and survey data where available. Record where people entered, settled, or moved, using the historical jurisdiction for each event.</p>
+          <button class="arrow-link research-link" type="button" data-research-track="state">Browse state sources <span aria-hidden="true">→</span></button>
+        </section>
+      </div>
+
+      <details class="panel wave-guide">
+        <summary><span>Migration waves and routes</span><span id="wave-count" class="wave-count"></span></summary>
+        <div class="wave-guide-body">
+          <p>Each lead pairs a movement or period with collections to check. Date ranges indicate the research focus for that lead.</p>
+          <div id="wave-groups" class="wave-groups"></div>
+        </div>
+      </details>
+
+      <section class="source-register" aria-labelledby="register-heading">
+        <div class="register-heading">
+          <h2 id="register-heading" tabindex="-1">Source register</h2>
+          <button id="download-register" type="button" class="arrow-link research-link" disabled>Download CSV <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="source-filters" role="group" aria-label="Filter research sources">
+          <div class="field source-search-field"><label for="source-search">Search sources</label><input id="source-search" type="search" placeholder="Source, place, community, or year"></div>
+          <div class="field"><label for="source-track">Research area</label><select id="source-track"><option value="all">All research areas</option><option value="colonial">Colonial chronology</option><option value="state">State and national records</option></select></div>
+          <div class="field"><label for="source-kind">Source type</label><select id="source-kind"><option value="all">All source types</option></select></div>
+        </div>
+        <p id="source-count" class="source-count" role="status" tabindex="-1">Loading the source register…</p>
+        <div id="source-results" class="sources-grid" aria-busy="true"></div>
+        <nav id="source-pagination" class="source-pagination" aria-label="Source register pages" hidden>
+          <button id="source-previous" type="button" aria-controls="source-results" disabled>Previous</button>
+          <span id="source-page-number"></span>
+          <button id="source-next" type="button" aria-controls="source-results" disabled>Next</button>
+        </nav>
+      </section>
+
+      <div class="source-notes">
+        <h2>Reading the records</h2>
+        <p>Passenger manifests document travel through a port. Census nativity tables count residents at the time of the census. Status grants, citizenship proceedings, and refugee destinations each measure their own event.</p>
+        <p>For the early state years, look for port, court, and community records. The federal passenger series begins around 1820, and the historical state nativity tables begin with the 1850 census.</p>
+        <p>To document a move within the United States, look for both a prior and a later place of residence. A census interval or a named case can support a route. Record the dates, geography, coverage, and uncertainty alongside the evidence.</p>
+      </div>
+      <div class="source-notes">
+        <h2>Credits</h2>
+        <p>Ellis Island photograph by Underwood &amp; Underwood, 1907. <a href="https://www.loc.gov/item/2012646347/" target="_blank" rel="noopener noreferrer">Library of Congress catalog record</a></p>
+        <p>Map boundaries from the U.S. Census Bureau via U.S. Atlas. <a href="assets/map-license.txt">Map attribution and license</a></p>
+      </div>
+    </section>
+
+    <noscript><p class="wrap script-notice">Enable JavaScript to browse the map, years, and state records.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-name" href="#year">American Immigration History</a>
+      <span>1521–2026</span>
+      <a href="#sources">Source Index <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
