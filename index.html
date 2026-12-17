@@ -12,9 +12,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script src="pwa.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=2" defer></script>
   <script src="sources.js" defer></script>
 </head>
 <body>
@@ -92,6 +92,10 @@
                 <summary id="state-coverage-title">Places with records</summary>
                 <ul class="record-links" id="state-coverage-links"></ul>
               </details>
+              <details id="state-milestones" open hidden>
+                <summary id="state-milestones-title">Yearly Index milestones</summary>
+                <ul class="record-links" id="state-milestones-list"></ul>
+              </details>
             </div>
             <a class="arrow-link state-source-link" href="#sources">Browse the Source Index <span aria-hidden="true">→</span></a>
           </aside>
@@ -148,6 +152,10 @@
               <a class="arrow-link" id="year-map-link" href="#state/2026">Open state records <span aria-hidden="true">↗</span></a>
             </div>
             <div id="year-entries" class="year-entries" aria-live="polite"></div>
+            <div id="year-more" class="year-more" hidden>
+              <p id="year-visible-count" role="status"></p>
+              <button id="year-more-button" type="button" aria-controls="year-entries"></button>
+            </div>
           </section>
         </div>
       </div>
