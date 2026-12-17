@@ -12,6 +12,90 @@ const eras = [
   { name: "Contemporary Immigration", start: 1990, end: 2026 },
 ];
 
+const photographs = {
+  fortCaroline: {
+    file: "fort-caroline.jpg",
+    alt: "The wooden fort model at Fort Caroline National Memorial on Florida’s St. Johns River",
+    caption: "Fort Caroline National Memorial · National Park Service",
+    source: "https://www.nps.gov/places/foca.htm",
+  },
+  santaFe: {
+    file: "palace-governors.jpg",
+    alt: "The Palace of the Governors in Santa Fe, New Mexico",
+    caption: "Palace of the Governors, Santa Fe · Library of Congress",
+    source: "https://www.loc.gov/item/nm0109/",
+  },
+  castleGarden: {
+    file: "castle-garden.jpg",
+    alt: "Castle Garden and the Battery at the southern tip of Manhattan",
+    caption: "Castle Garden, c. 1895–1910 · Library of Congress",
+    source: "https://www.loc.gov/item/2016807309/",
+  },
+  summitTunnel: {
+    file: "summit-tunnel.jpg",
+    alt: "Railroad laborers near the opening of Summit Tunnel in the Sierra Nevada",
+    caption: "Central Pacific’s Summit Tunnel, c. 1865–1867 · Library of Congress",
+    source: "https://www.loc.gov/item/2005682913/",
+  },
+  ellis: {
+    file: "ellis-arrivals.jpg",
+    alt: "Passengers arriving at Ellis Island",
+    caption: "Arriving at Ellis Island, c. 1915–1920 · Library of Congress",
+    source: "https://www.loc.gov/pictures/item/2014710704/",
+  },
+  angelIsland: {
+    file: "angel-island.jpg",
+    alt: "A desk and chalkboard inside the former immigration station on Angel Island, California",
+    caption: "Angel Island Immigration Station, 2013 · Library of Congress",
+    source: "https://www.loc.gov/item/2013634669/",
+  },
+  campPendleton: {
+    file: "camp-pendleton-1975.jpg",
+    alt: "Rows of tents at Camp Pendleton, California, where Vietnamese refugees were housed in 1975",
+    caption: "Camp Pendleton, 1975 · U.S. Navy",
+    source: "https://commons.wikimedia.org/wiki/File:Tent_city_for_Vietnamese_refugees_at_Camp_Pendleton.jpg",
+  },
+  mariel: {
+    file: "mariel-boatlift.jpg",
+    alt: "A boat carrying Cuban refugees arrives in Key West during the 1980 Mariel Boatlift",
+    caption: "Mariel Boatlift, 1980 · U.S. Coast Guard",
+    source: "https://commons.wikimedia.org/wiki/File:Mariel_Refugees.jpg",
+  },
+  militaryCeremony: {
+    file: "military-naturalization-2004.jpg",
+    alt: "Immigration officials and California’s governor attend a naturalization ceremony for U.S. service members",
+    caption: "Military naturalization ceremony, 2004 · USCIS",
+    source: "https://commons.wikimedia.org/wiki/File:Aguirre_and_Schwarzenegger_welcome_new_citizens_2004-01-30.jpg",
+  },
+  constitutionDay: {
+    file: "constitution-day.jpg",
+    alt: "A group of new U.S. citizens poses after a Constitution Day naturalization ceremony",
+    caption: "Constitution Day naturalization, 2012 · National Archives",
+    source: "https://commons.wikimedia.org/wiki/File:Constitution_Day_Naturalization_Ceremony_(7996948236).jpg",
+  },
+  mcclellan: {
+    file: "citizenship-ceremony.jpg",
+    alt: "New citizens wave small American flags after their naturalization ceremony at McClellan Park, California",
+    caption: "Naturalization ceremony, 2020 · U.S. Air Force",
+    source: "https://www.dvidshub.net/image/6123534/195th-airmans-journey-citizenship",
+  },
+};
+
+const yearPhotographs = [
+  [1606, photographs.fortCaroline],
+  [1775, photographs.santaFe],
+  [1820, photographs.castleGarden],
+  [1881, photographs.summitTunnel],
+  [1923, photographs.ellis],
+  [1964, photographs.angelIsland],
+  [1979, photographs.campPendleton],
+  [1989, photographs.mariel],
+  [2009, photographs.militaryCeremony],
+  [2019, photographs.constitutionDay],
+  [2025, photographs.mcclellan],
+  [2026, photographs.ellis],
+];
+
 const sections = [
   ["population", "Population and origins"],
   ["arrivals", "Arrivals and communities"],
@@ -87,6 +171,25 @@ function setCurrent(element, selected, kind = "true") {
 function setArrowLink(link, url, label) {
   link.href = url;
   link.firstChild.nodeValue = `${label} `;
+}
+
+function setBackdrop(view, photo) {
+  const hero = byId(`${view}-page`).querySelector(".page-hero");
+  const image = hero.querySelector(".hero-photo");
+  const asset = `assets/${photo.file}`;
+  if (image.getAttribute("src") === asset) return;
+
+  image.alt = photo.alt;
+  image.src = asset;
+  setArrowLink(hero.querySelector(".hero-credit"), photo.source, photo.caption);
+}
+
+function stateBackdrop(state, year) {
+  if (state === "NY") return year < 1892 ? photographs.castleGarden : photographs.ellis;
+  if (state === "NM") return photographs.santaFe;
+  if (state === "FL") return year < 1821 ? photographs.fortCaroline : photographs.mariel;
+  if (state === "CA" && year < 1950) return year < 1910 ? photographs.summitTunnel : photographs.angelIsland;
+  return photographs.campPendleton;
 }
 
 function updatePage() {
@@ -170,7 +273,13 @@ function renderYearEntry(entry) {
       row.append(link);
       related.append(row);
     }
-    item.append(related);
+    if (entry.states.length > 5) {
+      const disclosure = make("details", "entry-state-disclosure");
+      disclosure.append(make("summary", "", `State records (${entry.states.length})`), related);
+      item.append(disclosure);
+    } else {
+      item.append(related);
+    }
   }
   return item;
 }
@@ -192,6 +301,7 @@ function pendingMessage(fallback) {
 
 function updateStatePage() {
   const { year, state } = route;
+  setBackdrop("state", stateBackdrop(state, year));
   const place = places.get(state);
   const name = place?.name || "United States";
   const record = stateRecord(year, state);
@@ -271,6 +381,8 @@ function yearSpan(start, end) {
 
 function updateYearPage() {
   const { year } = route;
+  const [, photograph] = yearPhotographs.find(([end]) => year <= end);
+  setBackdrop("year", photograph);
   const era = eras.find(({ start, end }) => year >= start && year <= end);
   const decade = Math.floor(year / 10) * 10;
   const decadeStart = Math.max(firstYear, decade);

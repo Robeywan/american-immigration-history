@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `american-immigration-history-${scope.pathname}-`;
-const cacheName = `${cachePrefix}2`;
+const cacheName = `${cachePrefix}3`;
 const shellFiles = [
   './',
   'styles.css',
@@ -17,6 +17,14 @@ const shellFiles = [
   'assets/citizenship-ceremony.jpg',
   'assets/ellis-inspection.jpg',
   'assets/ellis-island-1907.jpg',
+  'assets/fort-caroline.jpg',
+  'assets/palace-governors.jpg',
+  'assets/castle-garden.jpg',
+  'assets/summit-tunnel.jpg',
+  'assets/angel-island.jpg',
+  'assets/mariel-boatlift.jpg',
+  'assets/military-naturalization-2004.jpg',
+  'assets/constitution-day.jpg',
   'assets/map-license.txt',
   'assets/records.json',
   'assets/contemporary-milestones.json',
