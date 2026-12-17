@@ -1,0 +1,71 @@
+const scope = new URL(self.registration.scope);
+const cachePrefix = `american-immigration-history-${scope.pathname}-`;
+const cacheName = `${cachePrefix}1`;
+const shellFiles = [
+  './',
+  'styles.css',
+  'app.js',
+  'sources.js',
+  'pwa.js',
+  'manifest.webmanifest',
+  'assets/emblem.svg',
+  'assets/app-icon-180.png',
+  'assets/app-icon-192.png',
+  'assets/app-icon-512.png',
+  'assets/ellis-arrivals.jpg',
+  'assets/camp-pendleton-1975.jpg',
+  'assets/citizenship-ceremony.jpg',
+  'assets/ellis-inspection.jpg',
+  'assets/ellis-island-1907.jpg',
+  'assets/map-license.txt',
+  'assets/records.json',
+  'assets/source-register.json',
+  'assets/us-state-labels.json',
+  'assets/us-states.json',
+];
+const root = scope.href;
+const shellURLs = new Set(shellFiles.map((path) => new URL(path, scope).href));
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(cacheName);
+    await cache.addAll([...shellURLs]);
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys
+      .filter((key) => key.startsWith(cachePrefix) && key !== cacheName)
+      .map((key) => caches.delete(key)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET' || request.headers.has('range')) return;
+
+  const url = new URL(request.url);
+  url.search = '';
+  const isHome = request.mode === 'navigate' && url.href === new URL('index.html', scope).href;
+  const key = isHome ? root : url.href;
+  if (!shellURLs.has(key)) return;
+
+  event.respondWith((async () => {
+    const cache = await caches.open(cacheName);
+    let response;
+    try {
+      response = await fetch(request);
+    } catch {
+      return (await cache.match(key)) || Response.error();
+    }
+
+    if (response.status === 200 && !response.redirected) {
+      await cache.put(key, response.clone()).catch(() => {});
+    }
+    return response;
+  })());
+});

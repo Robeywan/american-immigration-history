@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f1">
+  <meta name="theme-color" content="#132d40">
   <meta name="description" content="Explore American immigration history by year and by state, from early colonial encounters through 2026.">
   <title>American Immigration History</title>
   <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/app-icon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="pwa.js" defer></script>
   <script src="app.js" defer></script>
   <script src="sources.js" defer></script>
 </head>
@@ -28,23 +31,20 @@
         <a href="#about" data-view="about">About the Project</a>
         <a href="#sources" data-view="sources">Source Index</a>
       </nav>
+      <button class="install-app" id="install-app" type="button" hidden>Install app</button>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <section id="state-page" aria-labelledby="state-heading" hidden>
-      <div class="state-intro">
-        <div class="wrap state-intro-layout">
-          <div class="intro-copy">
-            <p class="eyebrow"><span class="intro-rule" aria-hidden="true"></span> 1521–2026</p>
-            <h1 id="state-heading" tabindex="-1">Immigration by state</h1>
-            <p>Browse the state records for American immigration history.</p>
-          </div>
-          <figure class="archive-photo">
-            <img src="assets/ellis-island-1907.jpg" width="531" height="640" alt="A crowd of newly arrived immigrants outside the main building at Ellis Island">
-            <figcaption>Ellis Island, 1907 <a href="https://www.loc.gov/item/2012646347/" target="_blank" rel="noopener noreferrer">Library of Congress <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
+      <div class="page-hero hero-states">
+        <img class="hero-photo" src="assets/camp-pendleton-1975.jpg" alt="Rows of tents at Camp Pendleton, California, where Vietnamese refugees were housed in 1975" loading="lazy" decoding="async">
+        <div class="wrap hero-content">
+          <p class="eyebrow">1521–2026</p>
+          <h1 id="state-heading" tabindex="-1">Immigration by state</h1>
+          <p>Explore where people arrived, settled, and moved.</p>
         </div>
+        <a class="hero-credit" href="https://commons.wikimedia.org/wiki/File:Tent_city_for_Vietnamese_refugees_at_Camp_Pendleton.jpg" target="_blank" rel="noopener noreferrer">Camp Pendleton, 1975 · U.S. Navy <span aria-hidden="true">↗</span></a>
       </div>
 
       <div class="wrap state-workspace">
@@ -101,16 +101,18 @@
       </div>
     </section>
 
-    <section class="wrap content-page" id="year-page" aria-labelledby="year-heading">
-      <div class="page-heading">
-        <div>
+    <section id="year-page" aria-labelledby="year-heading">
+      <div class="page-hero hero-years">
+        <img class="hero-photo" src="assets/ellis-arrivals.jpg" alt="Passengers arriving at Ellis Island" fetchpriority="high" decoding="async">
+        <div class="wrap hero-content">
+          <p class="eyebrow" id="year-range">1521–2026</p>
           <h1 id="year-heading" tabindex="-1">Yearly Index</h1>
           <p>Browse American immigration history one year at a time.</p>
         </div>
-        <p class="heading-aside" id="year-range">1521–2026</p>
+        <a class="hero-credit" href="https://www.loc.gov/pictures/item/2014710704/" target="_blank" rel="noopener noreferrer">Arriving at Ellis Island, c. 1915–1920 · Library of Congress <span aria-hidden="true">↗</span></a>
       </div>
 
-      <div class="index-layout">
+      <div class="wrap content-page index-layout">
         <aside class="era-sidebar" aria-labelledby="era-heading">
           <h2 id="era-heading" class="eyebrow">Browse by era</h2>
           <nav id="era-list" aria-label="Historical eras"></nav>
@@ -151,32 +153,49 @@
       </div>
     </section>
 
-    <section class="wrap content-page" id="about-page" aria-labelledby="about-heading" hidden>
-      <div class="page-heading">
-        <div><h1 id="about-heading" tabindex="-1">About the Project</h1><p>An educational archive of immigration in the American colonies and the United States.</p></div>
+    <section id="about-page" aria-labelledby="about-heading" hidden>
+      <div class="page-hero hero-about">
+        <img class="hero-photo" src="assets/citizenship-ceremony.jpg" alt="New citizens wave small American flags after their naturalization ceremony at McClellan Park, California" loading="lazy" decoding="async">
+        <div class="wrap hero-content">
+          <h1 id="about-heading" tabindex="-1">About the Project</h1>
+          <p>An educational archive of immigration in the American colonies and the United States.</p>
+        </div>
+        <a class="hero-credit" href="https://www.dvidshub.net/image/6123534/195th-airmans-journey-citizenship" target="_blank" rel="noopener noreferrer">Naturalization ceremony, 2020 · U.S. Air Force <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="about-layout">
+      <div class="wrap content-page about-layout">
         <article class="panel prose-card">
           <h2>What the archive will cover</h2>
-          <p>The archive follows immigration from abroad, including refugee arrivals, and traces where immigrant communities settled and moved. The Yearly Index research begins with colonial arrivals and settlements. State Record research starts in 1776 and covers arrivals, residence, citizenship, and subsequent moves.</p>
+          <p>The archive follows immigration from abroad, including refugee arrivals, and traces where immigrant communities settled and moved. The Yearly Index begins with colonial arrivals and settlements. The State Record uses present-day locations to connect evidence about arrivals, residence, citizenship, and subsequent moves.</p>
           <h2>How to read a record</h2>
           <p>The map uses present-day boundaries to locate places. Historical entries will identify the jurisdiction and date covered by each source. Counts of foreign-born residents, border arrivals, and naturalizations will be labeled by what each source measures.</p>
           <h2>What’s available now</h2>
           <p>The Source Index lists the collections and research leads gathered for the archive. A year or state marked “Research pending” is awaiting a sourced entry.</p>
         </article>
-        <aside class="panel guide-card" aria-labelledby="browse-heading">
-          <h2 id="browse-heading">Explore the archive</h2>
-          <a href="#year/2026"><span>Yearly Index<small>1521–2026</small></span><span aria-hidden="true">→</span></a>
-          <a href="#map"><span>State Record<small>50 states and the District of Columbia</small></span><span aria-hidden="true">→</span></a>
-          <a href="#sources"><span>Source Index<small>Archives, laws, and population records</small></span><span aria-hidden="true">→</span></a>
+        <aside class="about-aside">
+          <section class="panel guide-card" aria-labelledby="browse-heading">
+            <h2 id="browse-heading">Explore the archive</h2>
+            <a href="#year/2026"><span>Yearly Index<small>1521–2026</small></span><span aria-hidden="true">→</span></a>
+            <a href="#map"><span>State Record<small>50 states and the District of Columbia</small></span><span aria-hidden="true">→</span></a>
+            <a href="#sources"><span>Source Index<small>Archives, laws, and population records</small></span><span aria-hidden="true">→</span></a>
+          </section>
+          <figure class="archive-photo">
+            <img src="assets/ellis-island-1907.jpg" width="531" height="640" alt="A crowd of newly arrived immigrants outside the main building at Ellis Island" loading="lazy" decoding="async">
+            <figcaption>Ellis Island, 1907 · <a href="https://www.loc.gov/item/2012646347/" target="_blank" rel="noopener noreferrer">Library of Congress <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
         </aside>
       </div>
     </section>
 
-    <section class="wrap content-page" id="sources-page" aria-labelledby="sources-heading" hidden>
-      <div class="page-heading">
-        <div><h1 id="sources-heading" tabindex="-1">Source Index</h1><p>Passenger lists, court files, population tables, and firsthand accounts for tracing immigration and settlement.</p></div>
+    <section id="sources-page" aria-labelledby="sources-heading" hidden>
+      <div class="page-hero hero-sources">
+        <img class="hero-photo" src="assets/ellis-inspection.jpg" alt="People line up at the registration desk at Ellis Island" loading="lazy" decoding="async">
+        <div class="wrap hero-content">
+          <h1 id="sources-heading" tabindex="-1">Source Index</h1>
+          <p>Passenger lists, court files, population tables, and firsthand accounts for tracing immigration and settlement.</p>
+        </div>
+        <a class="hero-credit" href="https://www.loc.gov/pictures/item/97501640/" target="_blank" rel="noopener noreferrer">Ellis Island registration desk, c. 1907–1917 · Library of Congress <span aria-hidden="true">↗</span></a>
       </div>
+      <div class="wrap content-page">
       <div class="research-tracks">
         <section class="panel research-track" aria-labelledby="colonial-track-heading">
           <p class="eyebrow">1521–1775 · Yearly Index research</p>
@@ -225,10 +244,17 @@
         <p>For the early state years, look for port, court, and community records. The federal passenger series begins around 1820, and the historical state nativity tables begin with the 1850 census.</p>
         <p>To document a move within the United States, look for both a prior and a later place of residence. A census interval or a named case can support a route. Record the dates, geography, coverage, and uncertainty alongside the evidence.</p>
       </div>
-      <div class="source-notes">
-        <h2>Credits</h2>
-        <p>Ellis Island photograph by Underwood &amp; Underwood, 1907. <a href="https://www.loc.gov/item/2012646347/" target="_blank" rel="noopener noreferrer">Library of Congress catalog record</a></p>
-        <p>Map boundaries from the U.S. Census Bureau via U.S. Atlas. <a href="assets/map-license.txt">Map attribution and license</a></p>
+      <div class="source-notes" id="photo-credits">
+        <h2>Photo and map credits</h2>
+        <ul>
+          <li>Bain News Service photographed arrivals at Ellis Island around 1915–1920 and the registration desk around 1907–1917. The Library of Congress lists no known publication restrictions. <a href="https://www.loc.gov/pictures/item/2014710704/">Arrivals</a> · <a href="https://www.loc.gov/pictures/item/97501640/">Registration desk</a></li>
+          <li>The U.S. Navy photographed the camp for Vietnamese refugees at Camp Pendleton in 1975. U.S. public domain. <a href="https://commons.wikimedia.org/wiki/File:Tent_city_for_Vietnamese_refugees_at_Camp_Pendleton.jpg">Photograph and rights record</a></li>
+          <li>Forest Decker photographed the 2020 naturalization ceremony at McClellan Park, California, for the U.S. Air Force. U.S. public domain. <a href="https://www.dvidshub.net/image/6123534/195th-airmans-journey-citizenship">Photograph and rights record</a></li>
+          <li>Underwood &amp; Underwood photographed Ellis Island in 1907. <a href="https://www.loc.gov/item/2012646347/">Library of Congress catalog record</a></li>
+          <li>The installed app uses an AI-generated illustration of a steamboat at a harbor as its icon.</li>
+          <li>Map boundaries come from the U.S. Census Bureau via U.S. Atlas. <a href="assets/map-license.txt">Map attribution and license</a></li>
+        </ul>
+      </div>
       </div>
     </section>
 
@@ -242,5 +268,11 @@
       <a href="#sources">Source Index <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
+
+  <dialog class="install-guide" id="install-guide" aria-labelledby="install-guide-title">
+    <h2 id="install-guide-title">Install American Immigration History</h2>
+    <p>In Chrome or Edge, open the browser menu and look for <strong>Install</strong>. On an iPhone or iPad, open this site in Safari, tap <strong>Share</strong>, and choose <strong>Add to Home Screen</strong>.</p>
+    <form method="dialog"><button type="submit">Done</button></form>
+  </dialog>
 </body>
 </html>

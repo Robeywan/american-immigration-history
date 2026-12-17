@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "American Immigration History",
+  "short_name": "Immigration History",
+  "description": "Explore the history of immigration in the American colonies and the United States by year and by state.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f4e9",
+  "theme_color": "#132d40",
+  "icons": [
+    { "src": "./assets/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
