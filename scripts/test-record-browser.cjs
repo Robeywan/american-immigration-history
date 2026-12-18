@@ -91,6 +91,9 @@ async function checkInteractive(browser, url) {
     await page.goto(url + "/state/1991/#state-KY");
     await page.locator(".us-map").waitFor();
     await page.locator("#state-record-title").filter({ hasText: /^Kentucky$/ }).waitFor();
+    await page.goto(url + "/sources/page/3/");
+    await page.locator("#source-page-number").filter({ hasText: /^Page 3 of / }).waitFor();
+    assert.equal(await page.locator("#source-results .source-card").count(), 10);
   } finally {
     await context.close();
   }

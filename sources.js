@@ -23,9 +23,12 @@ function readSourceRegister() {
   const pageNumber = byId("source-page-number");
   const previousPage = byId("source-previous");
   const nextPage = byId("source-next");
+  const requested = window.location.pathname.match(/^\/sources\/(?:(colonial|state)\/)?(?:page\/(\d+)\/)?$/);
+  const requestedTrack = requested?.[1] ?? container.dataset.sourceTrack;
+  const requestedPage = requested ? Number(requested[2] ?? 1) : Number(container.dataset.sourcePage);
   let sourceEntries;
   let dynamic = false;
-  let pageIndex = Number(container.dataset.sourcePage) - 1;
+  let pageIndex = requestedPage - 1;
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
@@ -172,8 +175,11 @@ function readSourceRegister() {
       }));
       const kinds = [...new Set(sources.map((source) => source.kind))].sort();
       for (const kind of kinds) kindFilter.add(new Option(kind, kind));
-      trackFilter.value = container.dataset.sourceTrack;
+      trackFilter.value = requestedTrack;
       byId("source-filters").hidden = false;
+      if (requestedPage !== Number(container.dataset.sourcePage) || requestedTrack !== container.dataset.sourceTrack) {
+        updateResults();
+      }
 
       const wavePanel = document.querySelector(".wave-guide");
       const populateWaves = () => {

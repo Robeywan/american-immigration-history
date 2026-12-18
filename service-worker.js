@@ -6,6 +6,7 @@ const shellFiles = [
   'year/',
   'state/',
   'sources/',
+  'sources/guides/',
   'about/',
   'styles.css',
   'app.js',
@@ -73,6 +74,7 @@ self.addEventListener('fetch', (event) => {
   const isYearPage = isNavigation && /^year\/\d{4}\/(?:index\.html)?$/.test(relativePath);
   const isStatePage = isNavigation && /^state\/\d{4}\/(?:index\.html)?$/.test(relativePath);
   const isSourcePage = isNavigation && /^sources\/(?:[a-z0-9-]+\/)+$/.test(relativePath);
+  const isSourceListing = isSourcePage && /^sources\/(?:(?:colonial|state)\/)?(?:page\/\d+\/)?$/.test(relativePath);
   const isHome = isNavigation && relativePath === 'index.html';
   const key = isHome ? root : url.href;
   if (!shellURLs.has(key) && !isYearPage && !isStatePage && !isSourcePage) return;
@@ -83,7 +85,8 @@ self.addEventListener('fetch', (event) => {
     try {
       response = await fetch(request);
     } catch {
-      return (await cache.match(key)) || ((isYearPage || isStatePage) && await cache.match(root)) || Response.error();
+      const fallback = isYearPage || isStatePage ? root : isSourceListing ? new URL("sources/", scope).href : null;
+      return (await cache.match(key)) || (fallback && await cache.match(fallback)) || Response.error();
     }
 
     if (response.status === 200 && !response.redirected) {
