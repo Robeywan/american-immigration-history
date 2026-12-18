@@ -9,8 +9,18 @@ Add verified content to `assets/records.json`. Each entry has a `title`, a `summ
 - `years[year]` holds an array of milestones for the Yearly Index. An optional `when` label records a sourced day, month, season, or date qualifier.
 - `states[year][postalAbbreviation]` holds the State Record for a year and area. Use `US` for a national record and `DC` for the District of Columbia. A record can have a `summary` and arrays of entries under `population`, `arrivals`, `policy`, and `sources`.
 
-Omitted entries appear as research pending. Record the source period, historical jurisdiction, definition, and denominator with quantitative entries where applicable. Update `lastYear`, the final era's end, and the visible date range in `index.html` when extending the index.
+Omitted entries appear as research pending. Record the source period, historical jurisdiction, definition, and denominator with quantitative entries where applicable. When extending the index, update the final era and photo range in `year-data.js` and the labels used by the other sections in `index.html`.
 
 The Source Index reads `assets/source-register.json`. Each entry identifies the institution, evidence type, dates, places, and a proposed use. Give each source a stable `id` and assign it to `colonial`, `state`, or both. Migration leads refer to those IDs in their `sources` arrays. The search controls and CSV export read from the same file.
 
-Serve this directory over HTTP to preview. There is no build step. Source credits are in the site’s Source Index and `assets/map-license.txt`.
+### Milestone URLs
+
+The Yearly Index publishes a complete HTML timeline at `/year/<year>/`. Each milestone has a permanent anchor, and `/year/` links to every year. Today’s approved source data also drives the JSON indexes and XML sitemap.
+
+Keep the existing `id` when editing a milestone. For older records without an explicit `id`, copy the ID from the record’s published URL before changing its title. The ID follows `#milestone-<year>-`. For new milestones or years, run `node scripts/build-yearly-index.cjs . --register-permalinks` and include the updated `scripts/milestone-ids.json` in the change. The build checks previously published IDs.
+
+## Build and preview
+
+Run `node scripts/build-yearly-index.cjs . <empty-output-directory>` to generate the public site, then `node scripts/test-yearly-index.cjs . <output-directory>` to check the artifact. Run `node scripts/preview-yearly-index.cjs <output-directory>` to serve it locally. Add `--no-scripts` to the preview command to read and navigate the archive with JavaScript blocked.
+
+GitHub Actions builds and checks the archive from the repository root before deploying to GitHub Pages. Source credits are in the site’s Source Index and `assets/map-license.txt`.

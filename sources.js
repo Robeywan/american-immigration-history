@@ -1,7 +1,7 @@
 let sourceRegisterRequest;
 
 function readSourceRegister() {
-  sourceRegisterRequest ??= fetch("assets/source-register.json").then((response) => {
+  sourceRegisterRequest ??= fetch("/assets/source-register.json").then((response) => {
     if (!response.ok) throw new Error("Source register unavailable");
     return response.json();
   });

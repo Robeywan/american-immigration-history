@@ -1,100 +1,8 @@
-const firstYear = 1521;
-const lastYear = 2026;
-const siteTitle = document.title;
-const eras = [
-  { name: "Early Colonial Encounters", start: 1521, end: 1606 },
-  { name: "Colonial America", start: 1607, end: 1775 },
-  { name: "The Early Republic", start: 1776, end: 1820 },
-  { name: "Nineteenth-Century Arrivals", start: 1821, end: 1881 },
-  { name: "Restrictions and Arrivals", start: 1882, end: 1923 },
-  { name: "The Quota Era", start: 1924, end: 1964 },
-  { name: "Immigration Reform", start: 1965, end: 1989 },
-  { name: "Contemporary Immigration", start: 1990, end: 2026 },
-];
-
-const photographs = {
-  fortCaroline: {
-    file: "fort-caroline.jpg",
-    alt: "The wooden fort model at Fort Caroline National Memorial on Florida’s St. Johns River",
-    caption: "Fort Caroline National Memorial · National Park Service",
-    source: "https://www.nps.gov/places/foca.htm",
-  },
-  santaFe: {
-    file: "palace-governors.jpg",
-    alt: "The Palace of the Governors in Santa Fe, New Mexico",
-    caption: "Palace of the Governors, Santa Fe · Library of Congress",
-    source: "https://www.loc.gov/item/nm0109/",
-  },
-  castleGarden: {
-    file: "castle-garden.jpg",
-    alt: "Castle Garden and the Battery at the southern tip of Manhattan",
-    caption: "Castle Garden, c. 1895–1910 · Library of Congress",
-    source: "https://www.loc.gov/item/2016807309/",
-  },
-  summitTunnel: {
-    file: "summit-tunnel.jpg",
-    alt: "Railroad laborers near the opening of Summit Tunnel in the Sierra Nevada",
-    caption: "Central Pacific’s Summit Tunnel, c. 1865–1867 · Library of Congress",
-    source: "https://www.loc.gov/item/2005682913/",
-  },
-  ellis: {
-    file: "ellis-arrivals.jpg",
-    alt: "Passengers arriving at Ellis Island",
-    caption: "Arriving at Ellis Island, c. 1915–1920 · Library of Congress",
-    source: "https://www.loc.gov/pictures/item/2014710704/",
-  },
-  angelIsland: {
-    file: "angel-island.jpg",
-    alt: "A desk and chalkboard inside the former immigration station on Angel Island, California",
-    caption: "Angel Island Immigration Station, 2013 · Library of Congress",
-    source: "https://www.loc.gov/item/2013634669/",
-  },
-  campPendleton: {
-    file: "camp-pendleton-1975.jpg",
-    alt: "Rows of tents at Camp Pendleton, California, where Vietnamese refugees were housed in 1975",
-    caption: "Camp Pendleton, 1975 · U.S. Navy",
-    source: "https://commons.wikimedia.org/wiki/File:Tent_city_for_Vietnamese_refugees_at_Camp_Pendleton.jpg",
-  },
-  mariel: {
-    file: "mariel-boatlift.jpg",
-    alt: "A boat carrying Cuban refugees arrives in Key West during the 1980 Mariel Boatlift",
-    caption: "Mariel Boatlift, 1980 · U.S. Coast Guard",
-    source: "https://commons.wikimedia.org/wiki/File:Mariel_Refugees.jpg",
-  },
-  militaryCeremony: {
-    file: "military-naturalization-2004.jpg",
-    alt: "Immigration officials and California’s governor attend a naturalization ceremony for U.S. service members",
-    caption: "Military naturalization ceremony, 2004 · USCIS",
-    source: "https://commons.wikimedia.org/wiki/File:Aguirre_and_Schwarzenegger_welcome_new_citizens_2004-01-30.jpg",
-  },
-  constitutionDay: {
-    file: "constitution-day.jpg",
-    alt: "A group of new U.S. citizens poses after a Constitution Day naturalization ceremony",
-    caption: "Constitution Day naturalization, 2012 · National Archives",
-    source: "https://commons.wikimedia.org/wiki/File:Constitution_Day_Naturalization_Ceremony_(7996948236).jpg",
-  },
-  mcclellan: {
-    file: "citizenship-ceremony.jpg",
-    alt: "New citizens wave small American flags after their naturalization ceremony at McClellan Park, California",
-    caption: "Naturalization ceremony, 2020 · U.S. Air Force",
-    source: "https://www.dvidshub.net/image/6123534/195th-airmans-journey-citizenship",
-  },
-};
-
-const yearPhotographs = [
-  [1606, photographs.fortCaroline],
-  [1775, photographs.santaFe],
-  [1820, photographs.castleGarden],
-  [1881, photographs.summitTunnel],
-  [1923, photographs.ellis],
-  [1964, photographs.angelIsland],
-  [1979, photographs.campPendleton],
-  [1989, photographs.mariel],
-  [2009, photographs.militaryCeremony],
-  [2019, photographs.constitutionDay],
-  [2025, photographs.mcclellan],
-  [2026, photographs.ellis],
-];
+const {
+  firstYear, lastYear, entriesPerPage, eras, photographs, yearSpan, yearWindow,
+  milestoneCount, milestoneAnchor, yearUrl, yearBackdrop, mergeYears,
+} = yearArchive;
+const siteTitle = "American Immigration History";
 
 const sections = [
   ["population", "Population and origins"],
@@ -107,21 +15,22 @@ const byId = (id) => document.getElementById(id);
 const navLinks = [...document.querySelectorAll(".site-nav a")];
 const views = ["state", "year", "about", "sources", "search"];
 const mapYear = byId("map-year");
+const yearPage = byId("year-page");
 const indexYear = byId("index-year");
+let renderedYear = Number(yearPage.dataset.publishedYear);
 const stateSelect = byId("state-select");
 const mapHolder = byId("map-holder");
 const yearGrid = byId("year-grid");
 const yearEntryList = byId("year-entries");
 const yearMore = byId("year-more");
 const yearMoreButton = byId("year-more-button");
-const entriesPerPage = 25;
-const monthNames = "january february march april may june july august september october november december".split(" ");
-const seasonOrder = { winter: 16, spring: 112, summer: 208, autumn: 304, fall: 304 };
 const stateSections = new Map();
 const mapLinks = new Map();
 const places = new Map();
 let records;
 let recordsFailed = false;
+let recordsRequest;
+let mapRequest;
 let route;
 let currentYear = lastYear;
 let currentState = "";
@@ -143,10 +52,6 @@ function svgElement(tag, attributes, text) {
   return element;
 }
 
-function yearUrl(year, milestone = "") {
-  return `#year/${year}${milestone ? `/${milestone}` : ""}`;
-}
-
 function stateUrl(year, state, entry = "") {
   const place = state || (entry ? "US" : "");
   return `#state/${year}${place ? `/${place}` : ""}${entry ? `/${entry}` : ""}`;
@@ -154,16 +59,32 @@ function stateUrl(year, state, entry = "") {
 
 function parseRoute() {
   const fragment = window.location.hash.slice(1);
-  const [view, yearSegment, stateSegment = "", stateEntry = ""] = fragment.split("/");
+  const [view, yearSegment, placeSegment = "", stateEntry = ""] = fragment.split("/");
   if (view === "search") return { view, query: archiveSearch.decodeQuery(fragment.slice(7)) };
-  const parsedYear = Number(yearSegment);
-  const year = /^\d{4}$/.test(yearSegment) && parsedYear >= firstYear && parsedYear <= lastYear ? parsedYear : lastYear;
-  if (view === "year") return { view, year, milestone: stateSegment };
   if (view === "about" || view === "sources") return { view };
   if (view === "map") return { view: "state", year: lastYear, state: "" };
-  const state = stateSegment.toUpperCase();
-  if (view === "state") return { view, year, state: places.has(state) ? state : "", stateEntry };
-  return { view: "year", year: lastYear };
+
+  if (view === "state" || (view === "year" && yearSegment)) {
+    const requested = Number(yearSegment);
+    const year = /^\d{4}$/.test(yearSegment) && requested >= firstYear && requested <= lastYear ? requested : lastYear;
+    const state = placeSegment.toUpperCase();
+    if (view === "state") return { view, year, state: places.has(state) ? state : "", stateEntry };
+    return { view, year, milestone: /^[a-z0-9-]+$/.test(placeSegment) ? placeSegment : "" };
+  }
+
+  const path = window.location.pathname;
+  const pathYear = Number(path.match(/^\/year\/(\d{4})(?:\/(?:index\.html)?)?$/)?.[1]);
+  if (/^\/year\/(?:index\.html)?$/.test(path)) return { view: "year", directory: true };
+  const year = pathYear >= firstYear && pathYear <= lastYear ? pathYear : lastYear;
+  const anchorPrefix = "milestone-" + year + "-";
+  return { view: "year", year, milestone: fragment.startsWith(anchorPrefix) ? fragment.slice(anchorPrefix.length) : "" };
+}
+
+function redirectOldYearLink() {
+  if (!window.location.hash.startsWith("#year/") || !window.location.hash.split("/")[1]) return false;
+  const { year, milestone } = parseRoute();
+  window.location.replace(yearUrl(year, milestone));
+  return true;
 }
 
 function setCurrent(element, selected, kind = "true") {
@@ -179,7 +100,7 @@ function setArrowLink(link, url, label) {
 function setBackdrop(view, photo) {
   const hero = byId(`${view}-page`).querySelector(".page-hero");
   const image = hero.querySelector(".hero-photo");
-  const asset = `assets/${photo.file}`;
+  const asset = `/assets/${photo.file}`;
   if (image.getAttribute("src") === asset) return;
 
   image.alt = photo.alt;
@@ -201,37 +122,30 @@ function updatePage() {
   if (route.view === "state") currentState = route.state;
   for (const name of views) byId(`${name}-page`).hidden = name !== route.view;
   for (const link of navLinks) setCurrent(link, link.dataset.view === route.view, "page");
-  navLinks[0].href = yearUrl(currentYear);
-  navLinks[1].href = stateUrl(currentYear, currentState);
+  navLinks[0].href = route.directory ? "/year/" : yearUrl(currentYear);
+  navLinks[1].href = "/" + stateUrl(currentYear, currentState);
 
   if (route.view === "state") updateStatePage();
-  if (route.view === "year") updateYearPage();
+  if (route.view === "year" && !route.directory) updateYearPage();
   if (route.view === "search") archiveSearch.show(route.query, records, places, recordsFailed);
 
-  const pageName = navLinks.find((link) => link.dataset.view === route.view)?.textContent ?? "Search";
-  document.title = route.view === "year" && route.year === lastYear
-    ? siteTitle
-    : `${pageName} | ${siteTitle}`;
+  if (route.view === "year") {
+    document.title = route.directory ? `All years | Yearly Index | ${siteTitle}`
+      : window.location.pathname === "/" && route.year === lastYear ? siteTitle
+      : `${route.year} | Yearly Index | ${siteTitle}`;
+  } else {
+    const pageName = navLinks.find((link) => link.dataset.view === route.view)?.textContent ?? "Search";
+    document.title = `${pageName} | ${siteTitle}`;
+  }
+
+  if (route.view === "state" || route.view === "search") mapRequest ??= loadMap();
+  if (route.view === "state" || route.view === "search" || (route.year && renderedYear !== route.year)) {
+    recordsRequest ??= loadRecords();
+  }
 }
 
 function yearEntries(year) {
   return records?.years?.[year] ?? [];
-}
-
-function milestoneCount(count) {
-  return `${count.toLocaleString("en-US")} ${count === 1 ? "milestone" : "milestones"}`;
-}
-
-function milestoneDateOrder(entry) {
-  const label = entry.when?.toLowerCase() ?? "";
-  const tokens = label.match(/[a-z]+|\d+/g) ?? [];
-  const month = tokens.findIndex((token) => monthNames.includes(token));
-  if (month >= 0) {
-    const day = Number(tokens[month + 1]);
-    return monthNames.indexOf(tokens[month]) * 32 + (day >= 1 && day <= 31 ? day : 16);
-  }
-  if (/^(fiscal year|fy)\b/.test(label)) return 8 * 32 + 30;
-  return seasonOrder[tokens.find((token) => Object.hasOwn(seasonOrder, token))] ?? 400;
 }
 
 function stateRecord(year, state) {
@@ -264,27 +178,32 @@ function renderEntry(entry) {
 
 function renderYearEntry(entry) {
   const { year } = route;
-  const item = renderEntry(entry);
-  if (entry.id) item.id = `milestone-${year}-${entry.id}`;
+  const item = renderEntry({ ...entry, when: entry.when || String(year) });
+  item.id = milestoneAnchor(year, entry.id);
+  const heading = item.querySelector("h3");
+  heading.id = `${item.id}-heading`;
+  item.setAttribute("aria-labelledby", heading.id);
+  const sources = item.querySelector("ul");
+  sources?.setAttribute("aria-label", "Sources");
   if (entry.states?.length) {
     const related = make("ul", "entry-state-links");
     related.setAttribute("aria-label", "Related state records");
     for (const code of entry.states) {
       const row = make("li");
-      const name = places.get(code)?.name || code;
-      const link = make("a", "", `${name} · ${year} record`);
-      link.href = stateUrl(year, code);
+      const link = make("a", "", `${places.get(code)?.name || code} · ${year} record`);
+      link.href = "/" + stateUrl(year, code);
       row.append(link);
       related.append(row);
     }
-    if (entry.states.length > 5) {
-      const disclosure = make("details", "entry-state-disclosure");
-      disclosure.append(make("summary", "", `State records (${entry.states.length})`), related);
-      item.append(disclosure);
-    } else {
-      item.append(related);
-    }
+    item.append(related);
   }
+  const permalink = make("a", "", "Permanent link");
+  permalink.href = yearUrl(year, entry.id);
+  permalink.rel = "bookmark";
+  permalink.setAttribute("aria-label", `Permanent link to ${entry.title}`);
+  const citation = make("p", "entry-permalink");
+  citation.append(permalink);
+  item.append(citation);
   return item;
 }
 
@@ -384,78 +303,91 @@ function updateStatePage() {
   }
 }
 
-function yearSpan(start, end) {
-  return `${start}–${end}`;
+function setYearStep(id, year) {
+  const link = byId(id);
+  const available = year >= firstYear && year <= lastYear;
+  if (available) {
+    link.href = yearUrl(year);
+    link.removeAttribute("aria-disabled");
+    link.removeAttribute("role");
+  } else {
+    link.removeAttribute("href");
+    link.setAttribute("aria-disabled", "true");
+    link.setAttribute("role", "link");
+  }
 }
 
-function updateYearPage() {
-  const { year } = route;
-  const [, photograph] = yearPhotographs.find(([end]) => year <= end);
-  setBackdrop("year", photograph);
+function renderOfflineYear(year) {
   const era = eras.find(({ start, end }) => year >= start && year <= end);
-  const decade = Math.floor(year / 10) * 10;
-  const decadeStart = Math.max(firstYear, decade);
-  const decadeEnd = Math.min(lastYear, decade + 9);
-  indexYear.value = year;
-  updateStepButtons("index", year);
+  const { start, end } = yearWindow(year);
+  setBackdrop("year", yearBackdrop(year));
   for (const link of byId("era-list").children) setCurrent(link, Number(link.dataset.start) === era.start);
-  byId("decade-label").textContent = yearSpan(decadeStart, decadeEnd);
-  byId("previous-decade").disabled = decadeStart === firstYear;
-  byId("next-decade").disabled = decadeEnd === lastYear;
-  if (displayedDecade !== decade) {
-    yearGrid.replaceChildren();
-    for (let cellYear = decadeStart; cellYear <= decadeEnd; cellYear += 1) {
+  setYearStep("previous-year", year - 1);
+  setYearStep("next-year", year + 1);
+  setYearStep("previous-decade", start === firstYear ? start - 1 : Math.max(firstYear, start - 10));
+  setYearStep("next-decade", end + 1);
+  byId("decade-label").textContent = yearSpan(start, end);
+  if (displayedDecade !== start || yearGrid.dataset.loaded !== String(Boolean(records))) {
+    const links = [];
+    for (let cellYear = start; cellYear <= end; cellYear += 1) {
       const link = make("a", "year-cell");
       link.href = yearUrl(cellYear);
       link.dataset.year = cellYear;
-      link.append(make("span", "", cellYear), make("small", "year-cell-count"));
-      yearGrid.append(link);
+      const count = yearEntries(cellYear).length;
+      const countLabel = make("small", "year-cell-count", count.toLocaleString("en-US"));
+      countLabel.hidden = !records;
+      link.classList.toggle("has-record", count > 0);
+      link.setAttribute("aria-label", records ? `${cellYear}, ${milestoneCount(count)}` : String(cellYear));
+      link.append(make("span", "", cellYear), countLabel);
+      links.push(link);
     }
-    displayedDecade = decade;
+    yearGrid.replaceChildren(...links);
+    yearGrid.dataset.loaded = String(Boolean(records));
+    displayedDecade = start;
   }
-  if (entryYear !== year) {
-    entryYear = year;
-    visibleEntries = entriesPerPage;
-  }
-
-  for (const link of yearGrid.children) {
-    const cellYear = Number(link.dataset.year);
-    const count = yearEntries(cellYear).length;
-    const countLabel = link.lastElementChild;
-    countLabel.hidden = !records;
-    countLabel.textContent = count.toLocaleString("en-US");
-    link.classList.toggle("has-record", count > 0);
-    link.setAttribute("aria-label", records ? `${cellYear}, ${milestoneCount(count)}` : String(cellYear));
-    setCurrent(link, cellYear === year, "date");
-  }
+  for (const link of yearGrid.children) setCurrent(link, Number(link.dataset.year) === year, "date");
   byId("year-grid-caption").hidden = !records;
-
   byId("year-record-era").textContent = era.name;
   byId("year-record-heading").textContent = year;
-  const mapLabel = currentState ? `Open ${places.get(currentState).name} state record` : "Open state records";
-  setArrowLink(byId("year-map-link"), stateUrl(year, currentState), mapLabel);
   const entries = yearEntries(year);
-  if (route.milestone) {
-    const matchingEntry = entries.findIndex((entry) => entry.id === route.milestone);
-    if (matchingEntry >= visibleEntries) {
-      visibleEntries = Math.ceil((matchingEntry + 1) / entriesPerPage) * entriesPerPage;
-    }
-  }
-  const selectedCount = byId("year-record-count");
-  selectedCount.hidden = !records;
-  selectedCount.textContent = milestoneCount(entries.length);
+  const count = byId("year-record-count");
+  count.hidden = !records;
+  count.textContent = milestoneCount(entries.length);
+  byId("year-data-link").href = yearUrl(year) + "milestones.json";
   if (entries.length) {
-    yearEntryList.replaceChildren(...entries.slice(0, visibleEntries).map(renderYearEntry));
+    yearEntryList.replaceChildren(...entries.map(renderYearEntry));
   } else {
     const empty = make("article", "panel year-empty");
     const emptyTitle = recordsFailed ? "Records unavailable" : records ? "Research pending" : "Loading records";
     empty.append(make("h3", "", emptyTitle), make("p", "", pendingMessage(`The archive has no milestones dated to ${year} yet.`)));
     yearEntryList.replaceChildren(empty);
   }
-  updateYearMore(entries.length);
+  if (records) renderedYear = year;
 }
 
-function updateYearMore(total) {
+function updateYearPage() {
+  const { year, milestone } = route;
+  if (entryYear !== year) {
+    entryYear = year;
+    visibleEntries = entriesPerPage;
+  }
+  if (renderedYear !== year) renderOfflineYear(year);
+  indexYear.value = year;
+  const state = places.get(currentState);
+  const mapLabel = state ? `Open ${state.name} state record` : "Open state records";
+  setArrowLink(byId("year-map-link"), "/" + stateUrl(year, state?.abbr), mapLabel);
+  if (milestone) {
+    const target = byId(milestoneAnchor(year, milestone));
+    const index = Array.from(yearEntryList.children).indexOf(target);
+    if (index >= visibleEntries) visibleEntries = Math.ceil((index + 1) / entriesPerPage) * entriesPerPage;
+  }
+  showYearEntries();
+}
+
+function showYearEntries() {
+  const entries = [...yearEntryList.getElementsByClassName("entry")];
+  for (const [index, entry] of entries.entries()) entry.hidden = index >= visibleEntries;
+  const total = entries.length;
   const shown = Math.min(visibleEntries, total);
   const more = Math.min(entriesPerPage, total - shown);
   yearMore.hidden = total <= entriesPerPage;
@@ -466,7 +398,7 @@ function updateYearMore(total) {
 
 function focusRecordEntry() {
   let item;
-  if (route.view === "year" && route.milestone) item = byId(`milestone-${route.year}-${route.milestone}`);
+  if (route.view === "year" && route.milestone) item = byId(milestoneAnchor(route.year, route.milestone));
   if (route.view === "state" && route.stateEntry) item = byId(`state-entry-${route.stateEntry}`);
   const heading = item?.querySelector("h3");
   if (!heading) return false;
@@ -498,50 +430,24 @@ function setupYearControls(select, group, getUrl) {
 }
 
 function setupIndex() {
-  setupYearControls(indexYear, "index", yearUrl);
-  const eraList = byId("era-list");
-  for (const era of eras) {
-    const link = make("a", "era-link", era.name);
-    link.href = yearUrl(era.start);
-    link.dataset.start = era.start;
-    const metadata = make("small", "era-meta");
-    const count = make("span", "era-count");
-    count.id = `era-${era.start}-count`;
-    count.hidden = true;
-    metadata.append(make("span", "", yearSpan(era.start, era.end)), count);
-    link.append(metadata);
-    eraList.append(link);
-  }
+  if (!indexYear) return;
+  const options = document.createDocumentFragment();
+  for (let year = firstYear; year <= lastYear; year += 1) options.append(new Option(year, year));
+  indexYear.replaceChildren(options);
+  indexYear.addEventListener("change", () => { window.location.assign(yearUrl(Number(indexYear.value))); });
+  indexYear.hidden = false;
+  byId("index-year-label").hidden = false;
 
-  function stepDecade(step) {
-    const target = Math.floor(route.year / 10) * 10 + step * 10;
-    window.location.hash = yearUrl(Math.max(firstYear, Math.min(lastYear, target)));
-  }
-
-  byId("previous-decade").addEventListener("click", () => stepDecade(-1));
-  byId("next-decade").addEventListener("click", () => stepDecade(1));
   yearMoreButton.addEventListener("click", () => {
-    const entries = yearEntries(route.year);
     const firstNew = visibleEntries;
     visibleEntries += entriesPerPage;
-    yearEntryList.append(...entries.slice(firstNew, visibleEntries).map(renderYearEntry));
-    updateYearMore(entries.length);
+    showYearEntries();
     const heading = yearEntryList.children[firstNew]?.querySelector("h3");
     if (heading) {
       heading.tabIndex = -1;
       heading.focus();
     }
   });
-}
-
-function updateEraCounts() {
-  for (const { start, end } of eras) {
-    let total = 0;
-    for (let year = start; year <= end; year += 1) total += yearEntries(year).length;
-    const count = byId(`era-${start}-count`);
-    count.textContent = milestoneCount(total);
-    count.hidden = false;
-  }
 }
 
 function setupStateRecords() {
@@ -592,7 +498,7 @@ function drawStateMap(geometry, labelData) {
 }
 
 async function readAsset(file) {
-  const response = await fetch(`assets/${file}`);
+  const response = await fetch(`/assets/${file}`);
   if (!response.ok) throw new Error(`Could not load ${file}`);
   return response.json();
 }
@@ -610,21 +516,6 @@ async function loadMap() {
   }
 }
 
-function assignMilestoneIds(years) {
-  for (const entries of Object.values(years)) {
-    const usedIds = new Set(entries.map((entry) => entry.id).filter(Boolean));
-    for (const entry of entries) {
-      if (entry.id) continue;
-      const slug = entry.title.normalize("NFKD").toLowerCase().replace(/\p{M}/gu, "")
-        .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "milestone";
-      let id = slug;
-      for (let suffix = 2; usedIds.has(id); suffix += 1) id = `${slug}-${suffix}`;
-      usedIds.add(id);
-      entry.id = id;
-    }
-  }
-}
-
 async function loadRecords() {
   try {
     const [base, additions, stateLinks] = await Promise.all([
@@ -632,29 +523,17 @@ async function loadRecords() {
       readAsset("contemporary-milestones.json").catch(() => ({})),
       readAsset("contemporary-state-links.json").catch(() => ({})),
     ]);
-    for (const [year, entries] of Object.entries(additions)) {
-      base.years[year] = [...(base.years[year] ?? []), ...entries]
-        .sort((left, right) => milestoneDateOrder(left) - milestoneDateOrder(right));
-    }
-    for (const [year, links] of Object.entries(stateLinks)) {
-      for (const entry of base.years[year] ?? []) {
-        const linked = links[entry.title];
-        if (!linked) continue;
-        entry.id ||= linked.id;
-        entry.states = [...new Set([...(entry.states ?? []), ...linked.states])];
-      }
-    }
-    assignMilestoneIds(base.years);
+    base.years = mergeYears(base.years, additions, stateLinks);
     records = base;
   } catch {
     recordsFailed = true;
   }
-  if (records) updateEraCounts();
   updatePage();
   focusRecordEntry();
 }
 
 window.addEventListener("hashchange", () => {
+  if (redirectOldYearLink()) return;
   const previous = route;
   updatePage();
   if (!focusRecordEntry() && (route.view !== previous.view || (route.view === "search" && route.query !== previous.query))) {
@@ -668,8 +547,9 @@ document.querySelector(".skip-link").addEventListener("click", (event) => {
   byId("main").focus();
 });
 
-setupIndex();
-setupStateRecords();
-updatePage();
-loadMap();
-loadRecords();
+if (!redirectOldYearLink()) {
+  setupIndex();
+  setupStateRecords();
+  updatePage();
+  focusRecordEntry();
+}

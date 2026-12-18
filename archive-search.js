@@ -74,7 +74,7 @@ const archiveSearch = (() => {
               label: `State Record · ${place} · ${date}`,
               description: entry.summary,
               context: [place, code, year, ...(entry.sources ?? []).map((source) => source.title)].join(" "),
-              href: stateUrl(year, code === "US" ? "" : code, `${section}-${position + 1}`),
+              href: "/" + stateUrl(year, code === "US" ? "" : code, `${section}-${position + 1}`),
             }));
           }
         }
@@ -215,5 +215,6 @@ const archiveSearch = (() => {
     showResults(true);
   });
 
+  form.hidden = false;
   return { decodeQuery, show };
 })();

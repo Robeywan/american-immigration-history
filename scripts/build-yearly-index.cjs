@@ -1,0 +1,339 @@
+const assert = require("node:assert/strict");
+const { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } = require("node:fs");
+const { join, resolve } = require("node:path");
+
+const origin = "https://americanimmigrationhistory.com";
+const siteName = "American Immigration History";
+const directoryUrl = "/year/";
+const directoryDataUrl = "/year/index.json";
+const idsFile = join(__dirname, "milestone-ids.json");
+const escapeCharacters = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+const escape = (value) => String(value).replace(/[&<>"']/g, (character) => escapeCharacters[character]);
+const readJson = (file) => JSON.parse(readFileSync(file, "utf8"));
+const jsonBlock = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
+const range = (start, end) => Array.from({ length: end - start + 1 }, (_, index) => start + index);
+
+function publicSource(source, title) {
+  assert.ok(typeof source.title === "string" && source.title.trim(), "Missing source title for " + title);
+  const url = new URL(source.url);
+  assert.ok(url.protocol === "https:" && !url.username && !url.password, "Invalid public citation for " + title);
+  return { title: source.title, url: source.url };
+}
+
+function readArchive(source) {
+  const archive = require(join(source, "year-data.js"));
+  const asset = (name) => readJson(join(source, "assets", name + ".json"));
+  const { years: baseYears } = asset("records");
+  const additions = asset("contemporary-milestones");
+  const links = asset("contemporary-state-links");
+  const places = new Map(asset("us-states").map(({ abbr, name }) => [abbr, name]));
+  const { firstYear, lastYear, milestoneAnchor, yearUrl } = archive;
+  for (const year of [...Object.keys(baseYears), ...Object.keys(additions), ...Object.keys(links)]) {
+    assert.ok(/^\d{4}$/.test(year) && +year >= firstYear && +year <= lastYear, "Update the Yearly Index range for " + year);
+  }
+
+  const years = archive.mergeYears(baseYears, additions, links);
+  const entries = new Map();
+  for (const year of range(firstYear, lastYear)) {
+    const ids = new Set();
+    entries.set(year, years[year].map((entry) => {
+      const { id, title, summary } = entry;
+      assert.ok(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) && !ids.has(id), "Duplicate or invalid milestone ID in " + year + ": " + id);
+      assert.ok(title?.trim() && summary?.trim() && entry.sources?.length, "Incomplete milestone in " + year + ": " + title);
+      ids.add(id);
+
+      const relatedStateRecords = (entry.states ?? []).map((code) => {
+        assert.ok(places.has(code), "Unknown State Record location " + code + " in " + year);
+        return { code, name: places.get(code), url: origin + "/#state/" + year + "/" + code };
+      });
+      return {
+        id,
+        anchor: milestoneAnchor(year, id),
+        url: origin + yearUrl(year, id),
+        year,
+        dateLabel: entry.when || String(year),
+        title,
+        summary,
+        sources: entry.sources.map((item) => publicSource(item, title)),
+        relatedStateRecords,
+      };
+    }));
+  }
+
+  const eras = archive.eras.map((era) => ({
+    ...era,
+    milestones: range(era.start, era.end).reduce((total, year) => total + entries.get(year).length, 0),
+  }));
+  return { ...archive, eras, entries };
+}
+
+function checkPermanentIds(entries, refresh) {
+  const locked = existsSync(idsFile) ? readJson(idsFile) : {};
+  const updated = Object.fromEntries([...entries].map(([year, items]) => [year, items.map(({ id }) => id).sort()]));
+  for (const [year, ids] of Object.entries(locked)) {
+    const present = new Set(updated[year]);
+    for (const id of ids) {
+      assert.ok(present.has(id), "Published permalink disappeared in " + year + ": " + id + ". Preserve the original id on the edited record.");
+    }
+  }
+  if (refresh) {
+    const lines = Object.entries(updated).map(([year, ids]) => '  "' + year + '": ' + JSON.stringify(ids));
+    writeFileSync(idsFile, "{\n" + lines.join(",\n") + "\n}\n");
+    return;
+  }
+  assert.deepEqual(Object.keys(updated), Object.keys(locked), "Register new years with --register-permalinks.");
+  for (const [year, ids] of Object.entries(updated)) {
+    assert.deepEqual(ids, locked[year], "Register new milestone permalinks in " + year + " with --register-permalinks.");
+  }
+}
+
+function eraNavigation(archive, year) {
+  return archive.eras.map((era) => {
+    const current = year >= era.start && year <= era.end ? ' aria-current="true"' : "";
+    const href = year ? archive.yearUrl(era.start) : directoryUrl + "#era-" + era.start;
+    return `<a class="era-link" href="${href}" data-start="${era.start}"${current}>
+      ${escape(era.name)}<small class="era-meta"><span>${archive.yearSpan(era.start, era.end)}</span>
+      <span class="era-count">${archive.milestoneCount(era.milestones)}</span></small></a>`;
+  }).join("\n");
+}
+
+function yearCell(archive, year, selected) {
+  const count = archive.entries.get(year).length;
+  const current = selected ? ' aria-current="date"' : "";
+  const className = count ? "year-cell has-record" : "year-cell";
+  return `<a class="${className}" href="${archive.yearUrl(year)}" data-year="${year}" aria-label="${year}, ${archive.milestoneCount(count)}"${current}>
+    <span>${year}</span><small class="year-cell-count">${count.toLocaleString("en-US")}</small></a>`;
+}
+
+function stepLink(id, label, symbol, year, archive) {
+  const destination = year >= archive.firstYear && year <= archive.lastYear
+    ? `href="${archive.yearUrl(year)}"`
+    : 'role="link" aria-disabled="true"';
+  return `<a id="${id}" class="icon-button" aria-label="${label}" ${destination}>${symbol}</a>`;
+}
+
+function hero(archive, year) {
+  const { file, alt, source, caption } = archive.yearBackdrop(year ?? archive.lastYear);
+  return `
+      <div class="page-hero hero-years">
+        <img class="hero-photo" src="/assets/` + escape(file) + '" alt="' + escape(alt) + `" fetchpriority="high" decoding="async">
+        <div class="wrap hero-content">
+          <p class="eyebrow" id="year-range">` + archive.yearSpan(archive.firstYear, archive.lastYear) + `</p>
+          <h1 id="year-heading" tabindex="-1">Yearly Index</h1>
+          <p>Browse American immigration history one year at a time.</p>
+        </div>
+        <a class="hero-credit" href="` + escape(source) + '" target="_blank" rel="noopener noreferrer">' + escape(caption) + ` <span aria-hidden="true">↗</span></a>
+      </div>`;
+}
+
+function renderYearControls(archive, year) {
+  const { start, end } = archive.yearWindow(year);
+  return `
+          <div class="panel year-browser" role="group" aria-label="Year and decade navigation">
+            <div class="year-browser-top">
+              <div class="field">
+                <label for="index-year" id="index-year-label" hidden>Jump to a year</label>
+                <div class="year-controls">`
+                  + stepLink("previous-year", "Previous year", "←", year - 1, archive)
+                  + '<select id="index-year" class="date-select" hidden></select>'
+                  + stepLink("next-year", "Next year", "→", year + 1, archive) + `
+                  <a class="all-years-link" href="/year/">All years</a>
+                </div>
+              </div>
+              <div class="decade-controls">`
+                + stepLink("previous-decade", "Previous decade", "←", start === archive.firstYear ? start - 1 : Math.max(archive.firstYear, start - 10), archive)
+                + '<span id="decade-label">' + archive.yearSpan(start, end) + "</span>"
+                + stepLink("next-decade", "Next decade", "→", end + 1, archive) + `
+              </div>
+            </div>
+            <p id="year-grid-caption" class="year-grid-caption">Milestones by year</p>
+            <nav id="year-grid" class="year-grid" aria-label="Years in this decade">`
+              + range(start, end).map((cellYear) => yearCell(archive, cellYear, year === cellYear)).join("\n") + `
+            </nav>
+          </div>`;
+}
+
+function milestoneCard(entry) {
+  const { anchor, dateLabel, title, summary, year } = entry;
+  const citations = entry.sources.map(({ title, url }) => `<li><a href="${escape(url)}">${escape(title)}</a></li>`).join("");
+  const stateLinks = entry.relatedStateRecords.map(({ name, code }) => (
+    `<li><a href="/#state/${year}/${code}">${escape(name)} · ${year} record</a></li>`
+  )).join("");
+  const related = stateLinks ? `<ul class="entry-state-links" aria-label="Related state records">${stateLinks}</ul>` : "";
+  const permalink = entry.url.slice(origin.length);
+  return `<article class="panel entry" id="${anchor}" aria-labelledby="${anchor}-heading">
+    <p class="entry-date">${escape(dateLabel)}</p>
+    <h3 id="${anchor}-heading">${escape(title)}</h3>
+    <p class="entry-summary">${escape(summary)}</p>
+    <ul class="entry-sources" aria-label="Sources">${citations}</ul>
+    ${related}
+    <p class="entry-permalink"><a rel="bookmark" aria-label="Permanent link to ${escape(title)}" href="${permalink}">Permanent link</a></p>
+  </article>`;
+}
+
+function yearRecord(archive, year) {
+  const { name } = archive.eras.find(({ start, end }) => year >= start && year <= end);
+  const entries = archive.entries.get(year);
+  const cards = entries.length ? entries.map(milestoneCard).join("\n")
+    : '<article class="panel year-empty"><h3>Research pending</h3><p>The archive has no milestones dated to ' + year + " yet.</p></article>";
+  return `
+          <section class="year-record" aria-labelledby="year-record-heading">
+            <div class="record-heading">
+              <div>
+                <p id="year-record-era" class="eyebrow">` + escape(name) + `</p>
+                <h2 id="year-record-heading">` + year + `</h2>
+                <p id="year-record-count" class="year-record-count">` + archive.milestoneCount(entries.length) + `</p>
+              </div>
+              <div class="year-record-links">
+                <a class="arrow-link" id="year-map-link" href="/#state/` + year + `">Open state records <span aria-hidden="true">↗</span></a>
+                <a class="year-data-link" id="year-data-link" href="/year/` + year + `/milestones.json">Milestone data (JSON)</a>
+              </div>
+            </div>
+            <div id="year-entries" class="year-entries">` + cards + `</div>
+            <div id="year-more" class="year-more" hidden>
+              <p id="year-visible-count" role="status"></p>
+              <button id="year-more-button" type="button" aria-controls="year-entries"></button>
+            </div>
+          </section>`;
+}
+
+function directory(archive) {
+  const groups = archive.eras.map(({ start, end, name, milestones }) => `
+            <section class="year-directory-era" id="era-` + start + '" aria-labelledby="era-heading-' + start + `">
+              <h3 id="era-heading-` + start + '">' + escape(name) + `</h3>
+              <p class="year-grid-caption">` + archive.yearSpan(start, end) + " · " + archive.milestoneCount(milestones) + `</p>
+              <ul class="year-grid year-directory-grid">`
+                + range(start, end).map((year) => "<li>" + yearCell(archive, year, false) + "</li>").join("\n") + `
+              </ul>
+            </section>`).join("\n");
+  return `
+          <section class="panel year-browser year-directory" aria-labelledby="directory-heading">
+            <div class="record-heading">
+              <h2 id="directory-heading">All years</h2>
+              <a class="year-data-link" href="` + directoryDataUrl + `">Year index data (JSON)</a>
+            </div>` + groups + `
+          </section>`;
+}
+
+function yearlySection(archive, year) {
+  return '<section id="year-page" aria-labelledby="year-heading"' + (year ? ' data-published-year="' + year + '"' : "") + ">"
+    + hero(archive, year) + `
+      <div class="wrap content-page index-layout">
+        <aside class="era-sidebar" aria-labelledby="era-heading">
+          <h2 id="era-heading" class="eyebrow">Browse by era</h2>
+          <nav id="era-list" aria-label="Historical eras">` + eraNavigation(archive, year) + `</nav>
+        </aside>
+        <div class="index-content">`
+          + (year ? renderYearControls(archive, year) + yearRecord(archive, year) : directory(archive)) + `
+        </div>
+      </div>
+    </section>`;
+}
+
+function schemaFor(archive, canonical, title, description, year) {
+  const site = origin + "/#archive";
+  const page = { "@type": "CollectionPage", "@id": canonical, url: canonical, name: title, description, isPartOf: { "@id": site } };
+  const graph = [{ "@type": "WebSite", "@id": site, url: origin + "/", name: siteName }, page];
+  if (year) {
+    const articleNodes = archive.entries.get(year).map((entry) => ({
+      "@type": "Article", "@id": entry.url, url: entry.url, headline: entry.title, description: entry.summary,
+      identifier: entry.anchor, temporalCoverage: String(year), isPartOf: { "@id": origin + archive.yearUrl(year) },
+      citation: entry.sources.map(({ title, url }) => ({ "@type": "CreativeWork", name: title, url })),
+      ...(entry.relatedStateRecords.length ? {
+        mentions: entry.relatedStateRecords.map(({ name }) => ({ "@type": "Place", name })),
+      } : {}),
+    }));
+    page.mainEntity = {
+      "@type": "ItemList", numberOfItems: articleNodes.length,
+      itemListElement: articleNodes.map((entry, index) => ({ "@type": "ListItem", position: index + 1, item: { "@id": entry["@id"] } })),
+    };
+    graph.push(...articleNodes);
+  } else {
+    page.mainEntity = {
+      "@type": "ItemList", numberOfItems: archive.entries.size,
+      itemListElement: [...archive.entries.keys()].map((indexedYear, index) => ({
+        "@type": "ListItem", position: index + 1, name: String(indexedYear), url: origin + archive.yearUrl(indexedYear),
+      })),
+    };
+  }
+  return { "@context": "https://schema.org", "@graph": graph };
+}
+
+function renderPage(template, archive, url, year) {
+  const canonical = origin + url;
+  const name = url === "/" ? siteName : year ? year + " | Yearly Index | " + siteName : "All years | Yearly Index | " + siteName;
+  const description = year && url !== "/"
+    ? "Read the American immigration history milestones for " + year + ", with dates, explanations, and sources."
+    : "Explore American immigration history by year, from " + archive.firstYear + " to " + archive.lastYear + ".";
+  const head = '<meta name="description" content="' + escape(description) + '">\n  <title>' + escape(name) + "</title>"
+    + '\n  <link rel="canonical" href="' + canonical + '">\n  <script type="application/ld+json">'
+    + jsonBlock(schemaFor(archive, canonical, name, description, year)) + "</script>";
+  return template
+    .replace("<!-- YEARLY_INDEX_METADATA -->", () => head)
+    .replace("<!-- YEARLY_INDEX -->", () => yearlySection(archive, year))
+    .replace('href="/#state" data-view="state"', 'href="/#state/' + (year ?? archive.lastYear) + '" data-view="state"');
+}
+
+function copyPublicFiles(source, output, archive) {
+  const rootFiles = ["app.js", "archive-search.js", "manifest.webmanifest", "pwa.js", "service-worker.js", "sources.js", "styles.css", "year-data.js"];
+  const assets = new Set([
+    "app-icon-180.png", "app-icon-192.png", "app-icon-512.png", "emblem.svg", "map-license.txt",
+    "ellis-inspection.jpg", "ellis-island-1907.jpg", "records.json", "contemporary-milestones.json",
+    "contemporary-state-links.json", "source-register.json", "us-states.json", "us-state-labels.json",
+    ...Object.values(archive.photographs).map((photo) => photo.file),
+  ]);
+  mkdirSync(join(output, "assets"), { recursive: true });
+  for (const file of rootFiles) copyFileSync(join(source, file), join(output, file));
+  for (const file of assets) copyFileSync(join(source, "assets", file), join(output, "assets", file));
+  if (existsSync(join(source, "CNAME"))) copyFileSync(join(source, "CNAME"), join(output, "CNAME"));
+  writeFileSync(join(output, ".nojekyll"), "");
+}
+
+function build(source, output, archive) {
+  const template = readFileSync(join(source, "index.html"), "utf8");
+  for (const marker of ["<!-- YEARLY_INDEX_METADATA -->", "<!-- YEARLY_INDEX -->"]) {
+    assert.equal(template.split(marker).length, 2, "Missing or duplicate template marker " + marker);
+  }
+  mkdirSync(output, { recursive: true });
+  assert.equal(readdirSync(output).length, 0, "Build into an empty directory.");
+  copyPublicFiles(source, output, archive);
+
+  const write = (file, contents) => writeFileSync(join(output, file), contents);
+  const writeJson = (file, data) => write(file, JSON.stringify(data, null, 2) + "\n");
+  const indexYears = [];
+  mkdirSync(join(output, "year"), { recursive: true });
+  write("index.html", renderPage(template, archive, "/", archive.lastYear));
+  write("year/index.html", renderPage(template, archive, directoryUrl));
+  for (const [year, milestones] of archive.entries) {
+    const url = archive.yearUrl(year);
+    const era = archive.eras.find(({ start, end }) => year >= start && year <= end);
+    const folder = "year/" + year + "/";
+    mkdirSync(join(output, folder), { recursive: true });
+    write(folder + "index.html", renderPage(template, archive, url, year));
+    writeJson(folder + "milestones.json", { year, url: origin + url, era: era.name, milestones });
+    indexYears.push({ year, url: origin + url, data: origin + url + "milestones.json", milestones: milestones.length, era: era.name });
+  }
+
+  writeJson("year/index.json", { url: origin + directoryUrl, eras: archive.eras, years: indexYears });
+  const urls = [origin + "/", origin + directoryUrl, ...indexYears.map(({ url }) => url)];
+  const locations = urls.map((url) => "  <url><loc>" + escape(url) + "</loc></url>").join("\n");
+  write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + locations + "\n</urlset>\n");
+  const existingRobots = existsSync(join(source, "robots.txt")) ? readFileSync(join(source, "robots.txt"), "utf8").trimEnd() : "";
+  const sitemap = "Sitemap: " + origin + "/sitemap.xml";
+  const robots = existingRobots.split(/\r?\n/).includes(sitemap) ? existingRobots
+    : [existingRobots, sitemap].filter(Boolean).join("\n\n");
+  write("robots.txt", robots + "\n");
+  console.log("Built " + archive.entries.size + " year pages and " + indexYears.reduce((total, year) => total + year.milestones, 0) + " milestone permalinks.");
+}
+
+if (require.main === module) {
+  const [sourceArg, outputArg] = process.argv.slice(2);
+  assert.ok(sourceArg && outputArg, "Usage: node scripts/build-yearly-index.cjs <public-source> <empty-output-directory|--register-permalinks>");
+  const source = resolve(sourceArg);
+  const archive = readArchive(source);
+  const refresh = outputArg === "--register-permalinks";
+  checkPermanentIds(archive.entries, refresh);
+  if (!refresh) build(source, resolve(outputArg), archive);
+}
+
+module.exports = { readArchive };

@@ -44,7 +44,7 @@
   updateInstallButton();
 
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./service-worker.js').catch((error) => {
+    navigator.serviceWorker.register('/service-worker.js').catch((error) => {
       console.warn('Could not enable offline browsing.', error);
     });
   });
