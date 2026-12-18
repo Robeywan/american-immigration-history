@@ -1,0 +1,11 @@
+{
+  "name": "wcag-release-checks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser and HTML accessibility checks for generated websites",
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "parse5": "7.3.0",
+    "playwright": "1.66.1"
+  }
+}

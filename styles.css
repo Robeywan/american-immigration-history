@@ -758,3 +758,6 @@ select {
   .footer-inner { flex-wrap: wrap; padding-block: 12px; gap: 6px 16px; }
   .footer-name { flex-basis: 100%; }
 }
+
+/* Accessibility */
+.entry-sources li > a, .source-downloads > a { display: inline-block; min-height: 26px; min-width: 24px; max-width: 100%; overflow-wrap: anywhere; }

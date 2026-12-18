@@ -1,0 +1,8 @@
+{
+  "root": "_site",
+  "sampleLimit": 8,
+  "redirect": false,
+  "immigration": true,
+  "probes": [],
+  "paths": []
+}

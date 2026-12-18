@@ -1,0 +1,25 @@
+# Accessibility release review
+
+Use the [W3C WCAG 2.2 Recommendation](https://www.w3.org/TR/WCAG22/) as the acceptance standard. Evaluate all applicable Level A and AA criteria across complete pages and processes. [W3C's testing guidance](https://www.w3.org/WAI/test-evaluate/) can help plan an evaluation.
+
+## Run the checks on each change
+
+1. From the project root, run `npm ci --prefix .wcag` and `node .wcag/node_modules/playwright/cli.js install chromium` with Node 22 or newer. On Windows the runner can also use installed Edge. An explicit WCAG_BROWSER path selects another compatible Chromium binary.
+2. Generate the website using its normal build first. Run `node .wcag/check.cjs` against the configured output. To add routes, use `node .wcag/check.cjs path/to/output page.html folder/index.html`. Keep route names relative to the output. Add permanent coverage to `config.json`. Add keyboard probes for interactive states with file, selector, key or text, expected visible selector in expect, name and optional dismiss key. Include each new template and changed flow. Test private flows with authorized fixtures outside the published build.
+3. Set WCAG_REPORT to a private file path outside the web root to retain details. Review every error, violation, warning and incomplete rule. Never publish logs or private fixtures. Fix at the source and rerun the full release checks. Stop on missing output, failures, test errors or unresolved barriers. Keep proof of review with release notes.
+
+The check parses HTML files for language, title, image alternatives and zoom restrictions. It scans a sample of generated layouts and specified paths with Playwright and axe-core at 1366, 768 and 320 CSS pixels and tests initial keyboard focus and overflow. Network access is confined to the loopback server. A worker, signed-in state, external embed, live API, full offline cache, or closed dialog may behave differently. Test those separately in their real environments. File counts for documents and media do not establish accessibility. Review pages that share a layout for content-specific issues.
+
+## Human checks before release
+
+- **Keyboard and focus.** Use Tab, Shift+Tab, arrows, Space, Enter and Escape from the start. Follow skip links. Open, operate and close menus, dialogs, maps and date selectors. Check focus visibility against every background and sticky element, order, restoration and escape from all controls. Check optional shortcuts.
+- **Screen readers.** Use NVDA with Firefox or Edge and VoiceOver with Safari or TalkBack with Chrome. Navigate landmarks, headings, links, lists, tables and forms. Check names match visible wording. Confirm expanded, selected and pressed states and that errors and updated results are announced once. Read page titles, language changes and citations.
+- **Reading and display.** Try both device orientations, a real tablet and phone, 200% text, 400% browser zoom, 320 CSS pixels and WCAG text spacing. Ensure no lost content, clipped controls or page-wide horizontal scrolling. Review contrast on images, gradients, focus, hover and selected states. Verify 4.5 to 1 for normal text, 3 to 1 for large text and required non-text cues where applicable. Use forced colors and grayscale. Always pair color with a non-color cue.
+- **Touch and motion.** Check targets at 24 by 24 CSS pixels or verify an applicable spacing or other exception. Provide equivalent single-pointer and keyboard actions for dragging, path gestures and pinching. Check cancellation, reduced motion, timeouts, animation pause and flashing content.
+- **Maps, timelines and data.** Compare every filter, search, empty state, selection and detail panel with the equivalent list, table or text path. Test zoom, keyboard panning, sorting, pagination, direct links and saved views. Verify historical dates, uncertainty, citations, place names and approved geographic precision. Check that private records remain private.
+- **Content and media.** Compare image alternatives and long descriptions against the source. Check decoration, transcripts, captions, audio description and playback controls. For documents verify tags, language, meaningful reading order, text alternatives, headings, table headers, keyboard links and an accessible equivalent when needed.
+- **Complete processes.** Try each step of contact, search, sign-in, recovery, input, validation and submission with test data, including failures. Confirm predictable navigation, consistent help, correction, no unnecessary repeat entry and password manager or paste support. Check any existing no-script and offline reading paths. Never send real forms in tests.
+
+## Review record
+
+Record date, build or commit, reviewer, page and state, affected criteria, browser and assistive technology, device, steps, expected and actual behavior, evidence, disposition and retest. Mark each pass, fail, untested or not applicable with rationale. Record outstanding human work and any third-party limitations. A successful automated check is only partial evidence.
