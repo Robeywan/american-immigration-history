@@ -335,10 +335,10 @@ function renderOfflineYear(year) {
       link.dataset.year = cellYear;
       const count = yearEntries(cellYear).length;
       const countLabel = make("small", "year-cell-count", count.toLocaleString("en-US"));
+      countLabel.append(make("span", "visually-hidden", count === 1 ? " milestone" : " milestones"));
       countLabel.hidden = !records;
       link.classList.toggle("has-record", count > 0);
-      link.setAttribute("aria-label", records ? `${cellYear}, ${milestoneCount(count)}` : String(cellYear));
-      link.append(make("span", "", cellYear), countLabel);
+      link.append(make("span", "", cellYear), " ", countLabel);
       links.push(link);
     }
     yearGrid.replaceChildren(...links);

@@ -101,8 +101,8 @@ function yearCell(archive, year, selected) {
   const count = archive.entries.get(year).length;
   const current = selected ? ' aria-current="date"' : "";
   const className = count ? "year-cell has-record" : "year-cell";
-  return `<a class="${className}" href="${archive.yearUrl(year)}" data-year="${year}" aria-label="${year}, ${archive.milestoneCount(count)}"${current}>
-    <span>${year}</span><small class="year-cell-count">${count.toLocaleString("en-US")}</small></a>`;
+  return `<a class="${className}" href="${archive.yearUrl(year)}" data-year="${year}"${current}>
+    <span>${year}</span> <small class="year-cell-count">${count.toLocaleString("en-US")}<span class="visually-hidden"> ${count === 1 ? "milestone" : "milestones"}</span></small></a>`;
 }
 
 function stepLink(id, label, symbol, year, archive) {

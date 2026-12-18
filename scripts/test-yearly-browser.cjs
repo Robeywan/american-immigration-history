@@ -35,7 +35,7 @@ async function verify() {
     assert.equal(await page.evaluate(() => document.activeElement.id), "main");
     await page.getByRole("link", { name: "All years", exact: true }).press("Enter");
     await page.waitForURL(url + "/year/");
-    await page.getByRole("link", { name: /^1521, / }).press("Enter");
+    await page.getByRole("link", { name: /^1521\b/ }).press("Enter");
     await page.waitForURL(url + "/year/1521/");
     assert.ok(await page.locator("#year-entries [rel=bookmark]").first().isVisible());
     await page.goto(url + permalink);
