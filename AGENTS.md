@@ -18,3 +18,18 @@ These permanent standards apply to all current and future work on americanimmigr
 ## Public data and privacy
 
 Never expose private information, restricted research, or sensitive geographical data. Apply this rule to HTML, metadata, structured data, exports, indexes, sitemaps, source maps, media metadata, caches, test fixtures, logs, and public commits. Publish only approved public fields, and omit or generalize sensitive locations where appropriate. Keep existing security controls and publication boundaries in force when improving access for people or automated systems.
+
+<!-- wcag22-aa:start -->
+## Mandatory website standard — WCAG 2.2 Level AA
+
+Apply [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) to every existing and future website. Meet every applicable Level A and AA success criterion across full pages, all responsive variations, and complete user journeys. This covers every task affecting new or existing pages, articles, features, data and database views, content imports, templates, components, styles, assets, publications, fixes, redesigns and expansions. Preserve historical accuracy, provenance, privacy, security, functionality, branding and visual identity. Resolve barriers at their source, including shared templates and generators. Never invent descriptions or facts.
+
+- Use semantic HTML, page language, descriptive titles, meaningful headings, landmarks, links, table headers, labels and instructions. Verify screen-reader names, roles, states, errors and status announcements. Support accessible authentication and error recovery.
+- Ensure keyboard-only operation, skip navigation, logical focus order, visible and unobscured focus, no traps, predictable menus and dialogs, and focus restoration. Support mobile and tablet use, both orientations, sufficiently sized or spaced targets and alternatives to dragging and complex gestures.
+- Test text and non-text contrast, color-independent meaning, readability, text spacing, 200% text resizing and reflow at 320 CSS pixels. Respect zoom, forced colors and motion preferences. Make timed and moving content controllable.
+- Give images accurate contextual alternatives and mark decoration appropriately. Provide equivalent accessible documents, captions, transcripts and audio description as applicable. Make interactive maps, charts, historical timelines, search, filtering, forms and controls independently usable by keyboard and assistive technology. Provide equivalent text, lists or tables with the same approved information and actions.
+- For each website task, maintain and run automated accessibility tests against the final rendered output before completion and publication. Cover new content, shared layouts, changed paths and interactive states at desktop and narrow widths. Integrate checks into builds and release workflows. Fail on violations and test errors. Fix regressions, regenerate affected output and retest. Never silently skip or weaken checks.
+- Perform appropriate human checks including keyboard, screen readers, touch, zoom, focus order, alternative accuracy and full workflows. Record scope, tools, results, unresolved issues and human checks still needed. Keep unverified work explicitly incomplete. Never claim conformance on automated results alone.
+
+For each new or newly encountered website and shared website starter, preserve existing instructions, add this section to its AGENTS.md and any effective override, and install or adapt the accessibility checks before delivery. Reuse the shared WCAG-2.2-AA starter under Codex Projects/Tools when available. Keep tests, internal records and private data outside public assets.
+<!-- wcag22-aa:end -->

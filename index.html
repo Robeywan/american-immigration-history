@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.css?v=10">
   <script src="/pwa.js?v=2" defer></script>
   <script src="/year-data.js" defer></script>
   <script src="/record-data.js" defer></script>
@@ -35,7 +35,7 @@
       </nav>
       <button class="install-app" id="install-app" type="button" hidden>Install app</button>
     </div>
-    <form class="wrap site-search" id="archive-search-form" role="search" aria-label="Archive" hidden>
+    <form class="wrap site-search" id="archive-search-form" role="search" aria-label="Archive" method="get" action="https://immigration-search.robeys-atlas.workers.dev/search/">
       <label class="visually-hidden" for="archive-query">Search the archive</label>
       <div class="site-search-controls">
         <input id="archive-query" name="q" type="search" placeholder="Search people, places, events, or years" maxlength="160" required>

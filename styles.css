@@ -72,6 +72,7 @@ img { display: block; max-width: 100%; }
 }
 
 .brand img { flex: none; background: #ffe9b6; padding: 2px; border-radius: 50%; }
+.brand span { overflow-wrap: anywhere; }
 
 .site-nav { display: flex; align-items: center; gap: clamp(13px, 2vw, 31px); }
 .site-nav a {
@@ -181,6 +182,65 @@ img { display: block; max-width: 100%; }
 .archive-search-more { margin-top: 16px; min-height: 42px; padding: 6px 15px; border: 1px solid var(--green); border-radius: 5px; background: var(--green); color: white; }
 .archive-search-more:hover { background: var(--navy); }
 .search-target { scroll-margin-top: 18px; }
+
+.archive-html-search .archive-search-form {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 20px 12px;
+}
+
+.archive-search-form .archive-query-field { flex: 1 1 17rem; min-width: 0; }
+.archive-search-form .field > label {
+  font-size: .875rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.archive-search-form input,
+.archive-search-form select {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 11px;
+  border: 1px solid var(--muted);
+  border-radius: 5px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.archive-search-submit {
+  min-height: 44px;
+  padding: 6px 15px;
+  border: 1px solid var(--green);
+  border-radius: 5px;
+  background: var(--green);
+  color: white;
+  font-weight: 650;
+}
+
+.archive-search-submit:hover { background: var(--navy); }
+.archive-html-search .archive-search-results { margin: 16px 0 0; padding: 0; list-style: none; }
+.archive-html-search .archive-search-card h2 a { display: inline-block; min-height: 24px; }
+.archive-html-search .archive-search-card .year-data-link { min-height: 32px; display: inline-flex; align-items: center; }
+.archive-search-pagination, .archive-search-indexes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.archive-search-pagination a, .archive-search-indexes a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+  text-underline-offset: 3px;
+}
 
 main { min-height: calc(100vh - 167px); }
 .page-hero {
@@ -650,7 +710,7 @@ select {
   .wrap { width: calc(100% - 38px); }
   .brand { font-size: 25px; }
   .brand img { width: 37px; height: 37px; }
-  .site-nav { width: 100%; justify-content: space-between; gap: 8px; }
+  .site-nav { width: 100%; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
   .site-nav a { font-size: .7rem; letter-spacing: .045em; }
   h1 { font-size: clamp(2.55rem, 8.6vw, 4rem); }
   .page-hero { min-height: 239px; padding-block: 38px 63px; }

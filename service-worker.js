@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `american-immigration-history-${scope.pathname}-`;
-const cacheName = `${cachePrefix}7`;
+const cacheName = `${cachePrefix}8`;
 const shellFiles = [
   './',
   'year/',

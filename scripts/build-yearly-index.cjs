@@ -12,6 +12,7 @@ const {
 const {
   readSources, checkSourceIds, sourceCard, pageControls, guideList, sourceDetail, sourcePageMetadata, sourceCsv,
 } = require("./build-sources.cjs");
+const { writeSearchIndex } = require("./build-search-index.cjs");
 
 const directoryUrl = "/year/";
 const directoryDataUrl = "/year/index.json";
@@ -363,6 +364,7 @@ function build(source, output, archive, stateIndex, sourceIndex) {
     guides: sourceIndex.guides.map((guide) => ({ ...guide, url: origin + guide.url })),
   });
   write("sources/source-register.csv", sourceCsv(sourceIndex));
+  writeSearchIndex(output, archive, stateIndex, sourceIndex);
 
   const about = archivePage("/about/", "About the Project | " + siteName,
     "Learn about the scope, research methods, and organization of the American Immigration History archive.", "AboutPage");
