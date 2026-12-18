@@ -7,7 +7,7 @@ const archiveSearch = (() => {
   const results = document.getElementById("archive-search-results");
   const more = document.getElementById("archive-search-more");
   const pageSize = 15;
-  const stateSections = ["population", "arrivals", "policy"];
+  const stateSections = recordArchive.stateSections.map(([key]) => key);
   let activeQuery;
   let request = 0;
   let recordsIndexed;
@@ -64,7 +64,7 @@ const archiveSearch = (() => {
         const place = code === "US" ? "United States" : places.get(code)?.name || code;
         const group = `${year}/${code}`;
         for (const section of stateSections) {
-          for (const [position, entry] of (record[section] ?? []).entries()) {
+          for (const entry of record[section] ?? []) {
             const date = entry.when || year;
             entries.push(index({
               kind: "state",
@@ -74,7 +74,7 @@ const archiveSearch = (() => {
               label: `State Record · ${place} · ${date}`,
               description: entry.summary,
               context: [place, code, year, ...(entry.sources ?? []).map((source) => source.title)].join(" "),
-              href: "/" + stateUrl(year, code === "US" ? "" : code, `${section}-${position + 1}`),
+              href: recordArchive.stateEntryUrl(year, code, section, entry),
             }));
           }
         }
@@ -83,16 +83,27 @@ const archiveSearch = (() => {
     return entries;
   }
 
-  function registerIndex(sources) {
-    return sources.map((source) => index({
+  function registerIndex({ sources, waves }) {
+    const citations = sources.map((source) => index({
       kind: "source",
       year: 0,
       title: source.title,
       label: `Source · ${source.institution} · ${source.period}`,
       description: source.summary,
       context: [source.kind, source.geography, source.use].join(" "),
-      href: source.url,
+      href: recordArchive.sourceUrl(source.id),
+      originalUrl: source.url,
     }));
+    const guides = waves.map((wave) => index({
+      kind: "source",
+      year: 0,
+      title: wave.title,
+      label: `Migration guide · ${wave.period}`,
+      description: wave.summary,
+      context: wave.geography,
+      href: recordArchive.waveUrl(wave),
+    }));
+    return [...citations, ...guides];
   }
 
   function rank(entries, query) {
@@ -126,16 +137,21 @@ const archiveSearch = (() => {
     const link = document.createElement("a");
     link.href = entry.href;
     link.textContent = entry.title;
-    if (entry.kind === "source") {
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-    }
     heading.append(link);
     article.append(label, heading);
     if (entry.description) {
       const description = document.createElement("p");
       description.textContent = entry.description;
       article.append(description);
+    }
+    if (entry.originalUrl) {
+      const original = document.createElement("a");
+      original.className = "year-data-link";
+      original.href = entry.originalUrl;
+      original.textContent = "Open original source";
+      original.target = "_blank";
+      original.rel = "noopener noreferrer";
+      article.append(original);
     }
     return article;
   }
@@ -183,7 +199,7 @@ const archiveSearch = (() => {
       placeCount = places.size;
     }
     if (register && register !== sourcesIndexed) {
-      sourceEntries = registerIndex(register.sources);
+      sourceEntries = registerIndex(register);
       sourcesIndexed = register;
     }
     unavailable = [];

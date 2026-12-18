@@ -41,7 +41,7 @@ test("The landing page, directory and sitemap expose every year through canonica
   const index = readJson("year/index.json");
   assert.equal(index.years.length, archive.entries.size);
   const sitemap = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-  assert.deepEqual(sitemap, [origin + "/", origin + "/year/", ...index.years.map(({ url }) => url)]);
+  assert.deepEqual(sitemap.slice(0, index.years.length + 2), [origin + "/", origin + "/year/", ...index.years.map(({ url }) => url)]);
   assert.ok(read("robots.txt").includes("Sitemap: " + origin + "/sitemap.xml"));
 
   for (const [year, entries] of archive.entries) {
@@ -86,7 +86,7 @@ test("All milestone links, explanations, citations, and State Record links are p
         assert.ok(card.includes('<a href="' + htmlText(source.url) + '">' + htmlText(source.title) + "</a>"), entry.title);
       }
       for (const { code, name } of entry.relatedStateRecords) {
-        assert.ok(card.includes('href="/#state/' + year + "/" + code + '">' + htmlText(name)), entry.title);
+        assert.ok(card.includes('href="/state/' + year + "/#state-" + code + '">' + htmlText(name)), entry.title);
       }
 
       const article = articles[index];

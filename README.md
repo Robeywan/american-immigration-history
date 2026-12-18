@@ -19,8 +19,16 @@ The Yearly Index publishes a complete HTML timeline at `/year/<year>/`. Each mil
 
 Keep the existing `id` when editing a milestone. For older records without an explicit `id`, copy the ID from the record’s published URL before changing its title. The ID follows `#milestone-<year>-`. For new milestones or years, run `node scripts/build-yearly-index.cjs . --register-permalinks` and include the updated `scripts/milestone-ids.json` in the change. The build checks previously published IDs.
 
+### State Records and sources
+
+Every State Record year is listed at `/state/`. The year page offers the interactive map, the table of archive entries by place and category, and the complete record text and citations. Each place and individual table entry has its own permanent link within that year page. The JSON link on each page provides the same public records, date labels, sources, and related milestones.
+
+Preserve the ID portion of State Record entry links when changing titles. Use the part after `#state-<code>-<category>-` as the entry’s explicit `id`. Register new links with `node scripts/build-yearly-index.cjs . --register-state-permalinks` and include the updated `scripts/state-entry-ids.json`.
+
+The Source Index serves up to ten cards per page. It links to a permanent source page for each source and a permanent anchor for each migration guide. The index offers public JSON and a CSV download. Keep each source’s existing `id`. To rename a migration guide, set its `id` to the existing anchor without the `wave-` prefix. Register new links with `node scripts/build-yearly-index.cjs . --register-source-permalinks` and include the updated `scripts/source-permalinks.json`.
+
 ## Build and preview
 
-Run `node scripts/build-yearly-index.cjs . <empty-output-directory>` to generate the public site, then `node scripts/test-yearly-index.cjs . <output-directory>` to check the artifact. Run `node scripts/preview-yearly-index.cjs <output-directory>` to serve it locally. Add `--no-scripts` to the preview command to read and navigate the archive with JavaScript blocked.
+Run `node scripts/build-yearly-index.cjs . <empty-output-directory>` to generate the public site, then `node scripts/test-yearly-index.cjs . <output-directory>` to check the yearly milestones. Run `node scripts/test-record-access.cjs . <output-directory>` to check State Records, sources, and the complete sitemap. Run `node scripts/preview-yearly-index.cjs <output-directory>` to serve it locally. Add `--no-scripts` to the preview command to read and navigate the archive with JavaScript blocked.
 
 GitHub Actions builds and checks the archive from the repository root before deploying to GitHub Pages. Source credits are in the site’s Source Index and `assets/map-license.txt`.

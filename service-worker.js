@@ -1,12 +1,16 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `american-immigration-history-${scope.pathname}-`;
-const cacheName = `${cachePrefix}6`;
+const cacheName = `${cachePrefix}7`;
 const shellFiles = [
   './',
   'year/',
+  'state/',
+  'sources/',
+  'about/',
   'styles.css',
   'app.js',
   'year-data.js',
+  'record-data.js',
   'sources.js',
   'archive-search.js',
   'pwa.js',
@@ -67,9 +71,11 @@ self.addEventListener('fetch', (event) => {
   const isNavigation = request.mode === 'navigate';
   const relativePath = url.pathname.slice(scope.pathname.length);
   const isYearPage = isNavigation && /^year\/\d{4}\/(?:index\.html)?$/.test(relativePath);
+  const isStatePage = isNavigation && /^state\/\d{4}\/(?:index\.html)?$/.test(relativePath);
+  const isSourcePage = isNavigation && /^sources\/(?:[a-z0-9-]+\/)+$/.test(relativePath);
   const isHome = isNavigation && relativePath === 'index.html';
   const key = isHome ? root : url.href;
-  if (!shellURLs.has(key) && !isYearPage) return;
+  if (!shellURLs.has(key) && !isYearPage && !isStatePage && !isSourcePage) return;
 
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
@@ -77,7 +83,7 @@ self.addEventListener('fetch', (event) => {
     try {
       response = await fetch(request);
     } catch {
-      return (await cache.match(key)) || (isYearPage && await cache.match(root)) || Response.error();
+      return (await cache.match(key)) || ((isYearPage || isStatePage) && await cache.match(root)) || Response.error();
     }
 
     if (response.status === 200 && !response.redirected) {

@@ -3,19 +3,17 @@ const {
   milestoneCount, milestoneAnchor, yearUrl, yearBackdrop, mergeYears,
 } = yearArchive;
 const siteTitle = "American Immigration History";
-
-const sections = [
-  ["population", "Population and origins"],
-  ["arrivals", "Arrivals and communities"],
-  ["policy", "Policy and citizenship"],
-  ["sources", "Sources for this record"],
-];
+const publishedTitle = document.title;
+const {
+  stateSections: sections, stateUrl, placeAnchor, stateEntryAnchor, stateEntryUrl, legacyStateEntryAnchor,
+} = recordArchive;
 
 const byId = (id) => document.getElementById(id);
 const navLinks = [...document.querySelectorAll(".site-nav a")];
 const views = ["state", "year", "about", "sources", "search"];
 const mapYear = byId("map-year");
 const yearPage = byId("year-page");
+const publishedStateYear = Number(byId("state-page").dataset.publishedStateYear);
 const indexYear = byId("index-year");
 let renderedYear = Number(yearPage.dataset.publishedYear);
 const stateSelect = byId("state-select");
@@ -31,6 +29,7 @@ let records;
 let recordsFailed = false;
 let recordsRequest;
 let mapRequest;
+let mapFailed = false;
 let route;
 let currentYear = lastYear;
 let currentState = "";
@@ -52,38 +51,54 @@ function svgElement(tag, attributes, text) {
   return element;
 }
 
-function stateUrl(year, state, entry = "") {
-  const place = state || (entry ? "US" : "");
-  return `#state/${year}${place ? `/${place}` : ""}${entry ? `/${entry}` : ""}`;
+function archiveYear(value) {
+  const year = Number(value);
+  return /^\d{4}$/.test(value) && year >= firstYear && year <= lastYear ? year : lastYear;
 }
 
 function parseRoute() {
   const fragment = window.location.hash.slice(1);
-  const [view, yearSegment, placeSegment = "", stateEntry = ""] = fragment.split("/");
-  if (view === "search") return { view, query: archiveSearch.decodeQuery(fragment.slice(7)) };
-  if (view === "about" || view === "sources") return { view };
-  if (view === "map") return { view: "state", year: lastYear, state: "" };
-
-  if (view === "state" || (view === "year" && yearSegment)) {
-    const requested = Number(yearSegment);
-    const year = /^\d{4}$/.test(yearSegment) && requested >= firstYear && requested <= lastYear ? requested : lastYear;
-    const state = placeSegment.toUpperCase();
-    if (view === "state") return { view, year, state: places.has(state) ? state : "", stateEntry };
-    return { view, year, milestone: /^[a-z0-9-]+$/.test(placeSegment) ? placeSegment : "" };
+  if (fragment === "search" || fragment.startsWith("search/")) {
+    return { view: "search", query: archiveSearch.decodeQuery(fragment.slice(7)) };
   }
 
   const path = window.location.pathname;
-  const pathYear = Number(path.match(/^\/year\/(\d{4})(?:\/(?:index\.html)?)?$/)?.[1]);
+  if (/^\/state\/(?:index\.html)?$/.test(path)) return { view: "state", directory: true };
+  const stateYear = path.match(/^\/state\/(\d{4})(?:\/(?:index\.html)?)?$/)?.[1];
+  if (stateYear) {
+    const year = archiveYear(stateYear);
+    const stateTarget = /^(?:legacy-)?state-[A-Z]{2}(?:-[a-z0-9-]+)?$/.test(fragment) ? fragment : "";
+    const code = stateTarget.match(/state-([A-Z]{2})/)?.[1];
+    const state = code && code !== "US" && (places.has(code) || byId(placeAnchor(code))) ? code : "";
+    const table = new URLSearchParams(window.location.search).get("view") === "table";
+    return { view: "state", year, state, stateTarget, table };
+  }
+  if (path.startsWith("/sources/")) return { view: "sources" };
+  if (/^\/about\/(?:index\.html)?$/.test(path)) return { view: "about" };
+
   if (/^\/year\/(?:index\.html)?$/.test(path)) return { view: "year", directory: true };
-  const year = pathYear >= firstYear && pathYear <= lastYear ? pathYear : lastYear;
+  const year = archiveYear(path.match(/^\/year\/(\d{4})(?:\/(?:index\.html)?)?$/)?.[1]);
   const anchorPrefix = "milestone-" + year + "-";
   return { view: "year", year, milestone: fragment.startsWith(anchorPrefix) ? fragment.slice(anchorPrefix.length) : "" };
 }
 
-function redirectOldYearLink() {
-  if (!window.location.hash.startsWith("#year/") || !window.location.hash.split("/")[1]) return false;
-  const { year, milestone } = parseRoute();
-  window.location.replace(yearUrl(year, milestone));
+function redirectOldLink() {
+  const [view, yearSegment, stateSegment = "", entry = ""] = window.location.hash.slice(1).split("/");
+  const year = archiveYear(yearSegment);
+  let target;
+  if (view === "year" && yearSegment) {
+    target = yearUrl(year, /^[a-z0-9-]+$/.test(stateSegment) ? stateSegment : "");
+  } else if (view === "state" || view === "map") {
+    const code = /^[a-z]{2}$/i.test(stateSegment) ? stateSegment.toUpperCase() : "";
+    const position = entry.match(/^(population|arrivals|policy|sources)-(\d+)$/);
+    target = position
+      ? stateUrl(year) + "#" + legacyStateEntryAnchor(code, position[1], position[2])
+      : stateUrl(year, code);
+  } else if (view === "sources" || view === "about") {
+    target = "/" + view + "/";
+  }
+  if (!target) return false;
+  window.location.replace(target);
   return true;
 }
 
@@ -119,13 +134,13 @@ function stateBackdrop(state, year) {
 function updatePage() {
   route = parseRoute();
   if (route.year) currentYear = route.year;
-  if (route.view === "state") currentState = route.state;
-  for (const name of views) byId(`${name}-page`).hidden = name !== route.view;
+  if (route.view === "state") currentState = route.state ?? "";
+  for (const name of views) byId(name + "-page").hidden = name !== route.view;
   for (const link of navLinks) setCurrent(link, link.dataset.view === route.view, "page");
-  navLinks[0].href = route.directory ? "/year/" : yearUrl(currentYear);
-  navLinks[1].href = "/" + stateUrl(currentYear, currentState);
+  navLinks[0].href = route.view === "year" && route.directory ? "/year/" : yearUrl(currentYear);
+  navLinks[1].href = route.view === "state" && route.directory ? "/state/" : stateUrl(currentYear, currentState);
 
-  if (route.view === "state") updateStatePage();
+  if (route.view === "state" && !route.directory) updateStatePage();
   if (route.view === "year" && !route.directory) updateYearPage();
   if (route.view === "search") archiveSearch.show(route.query, records, places, recordsFailed);
 
@@ -133,13 +148,15 @@ function updatePage() {
     document.title = route.directory ? `All years | Yearly Index | ${siteTitle}`
       : window.location.pathname === "/" && route.year === lastYear ? siteTitle
       : `${route.year} | Yearly Index | ${siteTitle}`;
+  } else if (route.view === "state") {
+    document.title = `${route.directory ? "All years" : route.year} | State Record | ${siteTitle}`;
   } else {
-    const pageName = navLinks.find((link) => link.dataset.view === route.view)?.textContent ?? "Search";
-    document.title = `${pageName} | ${siteTitle}`;
+    document.title = route.view === "search" ? `Search | ${siteTitle}` : publishedTitle;
   }
 
-  if (route.view === "state" || route.view === "search") mapRequest ??= loadMap();
-  if (route.view === "state" || route.view === "search" || (route.year && renderedYear !== route.year)) {
+  const showMap = route.view === "state" && !route.directory && !byId("state-map").hidden;
+  if (showMap || route.view === "search") mapRequest ??= loadMap();
+  if (showMap || route.view === "search" || (route.view === "year" && route.year && renderedYear !== route.year)) {
     recordsRequest ??= loadRecords();
   }
 }
@@ -191,7 +208,7 @@ function renderYearEntry(entry) {
     for (const code of entry.states) {
       const row = make("li");
       const link = make("a", "", `${places.get(code)?.name || code} · ${year} record`);
-      link.href = "/" + stateUrl(year, code);
+      link.href = stateUrl(year, code);
       row.append(link);
       related.append(row);
     }
@@ -224,22 +241,47 @@ function pendingMessage(fallback) {
 
 function updateStatePage() {
   const { year, state } = route;
+  const table = byId("state-table");
+  const tableMode = Boolean(route.table && table);
+  byId("state-map").hidden = tableMode;
+  byId("state-map-note").hidden = tableMode;
+  byId("state-location-control").hidden = tableMode;
+  if (table) table.hidden = !tableMode && !mapFailed;
+
+  const showMap = byId("state-map-link");
+  const showTable = byId("state-table-link");
+  showMap.href = stateUrl(year, state) + (state ? "" : "#state-map");
+  showMap.hidden = false;
+  showTable.href = stateUrl(year, "", true);
+  showTable.hidden = !table;
+  setCurrent(showMap, !tableMode);
+  setCurrent(showTable, tableMode);
+  byId("state-year-data").hidden = !table;
+  byId("state-year-data").href = stateUrl(year) + "records.json";
+  byId("map-year-label").hidden = false;
+  mapYear.hidden = false;
+  mapYear.value = year;
+  setStateStep("map-previous", year - 1, state, tableMode);
+  setStateStep("map-next", year + 1, state, tableMode);
+  setArrowLink(byId("map-year-link"), yearUrl(year), `Open ${year} in the Yearly Index`);
+  if (tableMode) return;
+
   setBackdrop("state", stateBackdrop(state, year));
   const place = places.get(state);
   const name = place?.name || "United States";
   const record = stateRecord(year, state);
   const available = hasStateRecord(record);
   const district = state === "DC" ? "district" : "state";
-  mapYear.value = year;
   stateSelect.value = state;
-  updateStepButtons("map", year);
   byId("map-caption-year").textContent = year;
   byId("state-record-year").textContent = `${year} ${state ? `${district} record` : "national record"}`;
   byId("state-record-title").textContent = name;
+  const bookmark = byId("state-map-bookmark");
+  bookmark.href = stateUrl(year, state || "US");
+  bookmark.setAttribute("aria-label", `Permanent link to ${name} in ${year}`);
   byId("state-description").textContent = record?.summary || (place
     ? `Immigration records for ${name} in ${year}.`
     : "Choose a state to open its record for this year.");
-  setArrowLink(byId("map-year-link"), yearUrl(year), `Open ${year} in the Yearly Index`);
 
   const relatedMilestones = state ? yearEntries(year).filter((entry) => entry.states?.includes(state)) : [];
   byId("state-milestones").hidden = !relatedMilestones.length;
@@ -295,8 +337,15 @@ function updateStatePage() {
     content.replaceChildren(...(entries.length
       ? entries.map((entry, index) => {
         const item = renderEntry(entry);
-        item.id = `state-entry-${key}-${index + 1}`;
+        const anchor = stateEntryAnchor(state, key, entry);
+        item.id = publishedStateYear === year ? "map-" + anchor : anchor;
         item.classList.add("search-target");
+        if (publishedStateYear !== year) {
+          const alias = make("span", "legacy-entry-anchor");
+          alias.id = legacyStateEntryAnchor(state, key, index + 1);
+          item.prepend(alias);
+        }
+        item.append(stateBookmark(stateEntryUrl(year, state, key, entry), entry.title));
         return item;
       })
       : [make("p", "section-empty", pendingMessage("No sourced entries have been added."))]));
@@ -304,10 +353,18 @@ function updateStatePage() {
 }
 
 function setYearStep(id, year) {
+  setStepLink(id, year, yearUrl(year));
+}
+
+function setStateStep(id, year, state, table) {
+  setStepLink(id, year, stateUrl(year, state, table));
+}
+
+function setStepLink(id, year, href) {
   const link = byId(id);
   const available = year >= firstYear && year <= lastYear;
   if (available) {
-    link.href = yearUrl(year);
+    link.href = href;
     link.removeAttribute("aria-disabled");
     link.removeAttribute("role");
   } else {
@@ -375,7 +432,7 @@ function updateYearPage() {
   indexYear.value = year;
   const state = places.get(currentState);
   const mapLabel = state ? `Open ${state.name} state record` : "Open state records";
-  setArrowLink(byId("year-map-link"), "/" + stateUrl(year, state?.abbr), mapLabel);
+  setArrowLink(byId("year-map-link"), stateUrl(year, state?.abbr), mapLabel);
   if (milestone) {
     const target = byId(milestoneAnchor(year, milestone));
     const index = Array.from(yearEntryList.children).indexOf(target);
@@ -399,8 +456,11 @@ function showYearEntries() {
 function focusRecordEntry() {
   let item;
   if (route.view === "year" && route.milestone) item = byId(milestoneAnchor(route.year, route.milestone));
-  if (route.view === "state" && route.stateEntry) item = byId(`state-entry-${route.stateEntry}`);
-  const heading = item?.querySelector("h3");
+  if (route.view === "state" && route.stateTarget) {
+    item = byId(route.stateTarget);
+    if (item?.classList.contains("legacy-entry-anchor")) item = item.closest("tr, article");
+  }
+  const heading = item?.querySelector("h3, h5");
   if (!heading) return false;
 
   const disclosure = item.closest("details");
@@ -411,21 +471,21 @@ function focusRecordEntry() {
   return true;
 }
 
-function updateStepButtons(group, year) {
-  document.querySelector(`[data-${group}-step="-1"]`).disabled = year === firstYear;
-  document.querySelector(`[data-${group}-step="1"]`).disabled = year === lastYear;
+function stateBookmark(href, title) {
+  const link = make("a", "", "Permanent link");
+  link.href = href;
+  link.rel = "bookmark";
+  link.setAttribute("aria-label", "Permanent link to " + title);
+  const paragraph = make("p", "entry-permalink");
+  paragraph.append(link);
+  return paragraph;
 }
 
-function setupYearControls(select, group, getUrl) {
-  const options = document.createDocumentFragment();
-  for (let year = firstYear; year <= lastYear; year += 1) options.append(new Option(year, year));
-  select.replaceChildren(options);
-  select.addEventListener("change", () => { window.location.hash = getUrl(Number(select.value)); });
-  for (const button of document.querySelectorAll(`[data-${group}-step]`)) {
-    button.addEventListener("click", () => {
-      const step = Number(button.getAttribute(`data-${group}-step`));
-      window.location.hash = getUrl(route.year + step);
-    });
+function selectState(code) {
+  const href = stateUrl(route.year, code);
+  if (href !== window.location.pathname + window.location.search + window.location.hash) {
+    window.history.pushState(null, "", href);
+    updatePage();
   }
 }
 
@@ -451,8 +511,13 @@ function setupIndex() {
 }
 
 function setupStateRecords() {
-  setupYearControls(mapYear, "map", (year) => stateUrl(year, route.state));
-  stateSelect.addEventListener("change", () => { window.location.hash = stateUrl(route.year, stateSelect.value); });
+  const options = document.createDocumentFragment();
+  for (let year = firstYear; year <= lastYear; year += 1) options.append(new Option(year, year));
+  mapYear.replaceChildren(options);
+  mapYear.addEventListener("change", () => {
+    window.location.assign(stateUrl(Number(mapYear.value), route.state, route.table));
+  });
+  stateSelect.addEventListener("change", () => selectState(stateSelect.value));
   for (const [key, label] of sections) {
     const details = make("details");
     const summary = make("summary", "", label);
@@ -493,6 +558,12 @@ function drawStateMap(geometry, labelData) {
     mapLinks.set(abbr, link);
   }
 
+  map.addEventListener("click", (event) => {
+    const link = event.target.closest("a[data-state]");
+    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    selectState(link.dataset.state);
+  });
   map.append(paths);
   mapHolder.replaceChildren(map);
 }
@@ -508,8 +579,9 @@ async function loadMap() {
     const [geometry, labels] = await Promise.all([readAsset("us-states.json"), readAsset("us-state-labels.json")]);
     drawStateMap(geometry, labels);
     updatePage();
-    focusRecordEntry();
   } catch {
+    mapFailed = true;
+    if (byId("state-table") && route.view === "state") byId("state-table").hidden = false;
     mapHolder.replaceChildren(make("p", "loading-copy", "The state map could not be loaded. Try reloading the page."));
   } finally {
     mapHolder.removeAttribute("aria-busy");
@@ -529,11 +601,11 @@ async function loadRecords() {
     recordsFailed = true;
   }
   updatePage();
-  focusRecordEntry();
+  if (route.view === "year" || (route.view === "state" && publishedStateYear !== route.year)) focusRecordEntry();
 }
 
 window.addEventListener("hashchange", () => {
-  if (redirectOldYearLink()) return;
+  if (redirectOldLink()) return;
   const previous = route;
   updatePage();
   if (!focusRecordEntry() && (route.view !== previous.view || (route.view === "search" && route.query !== previous.query))) {
@@ -547,7 +619,7 @@ document.querySelector(".skip-link").addEventListener("click", (event) => {
   byId("main").focus();
 });
 
-if (!redirectOldYearLink()) {
+if (!redirectOldLink()) {
   setupIndex();
   setupStateRecords();
   updatePage();

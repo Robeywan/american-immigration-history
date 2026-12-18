@@ -2,28 +2,26 @@ const assert = require("node:assert/strict");
 const { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 
-const origin = "https://americanimmigrationhistory.com";
-const siteName = "American Immigration History";
+const {
+  origin, siteName, escape, readJson, range, rootPath, publicSource, archivePage, structuredGraph,
+  metadata, checkPermalinks, permalink,
+} = require("./publication.cjs");
+const {
+  readStateIndex, checkStateIds, stateYearControls, stateViews, stateContent, stateDirectory, statePageMetadata,
+} = require("./build-state-records.cjs");
+const {
+  readSources, checkSourceIds, sourceCard, pageControls, guideList, sourceDetail, sourcePageMetadata, sourceCsv,
+} = require("./build-sources.cjs");
+
 const directoryUrl = "/year/";
 const directoryDataUrl = "/year/index.json";
 const idsFile = join(__dirname, "milestone-ids.json");
-const escapeCharacters = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
-const escape = (value) => String(value).replace(/[&<>"']/g, (character) => escapeCharacters[character]);
-const readJson = (file) => JSON.parse(readFileSync(file, "utf8"));
-const jsonBlock = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
-const range = (start, end) => Array.from({ length: end - start + 1 }, (_, index) => start + index);
 
-function publicSource(source, title) {
-  assert.ok(typeof source.title === "string" && source.title.trim(), "Missing source title for " + title);
-  const url = new URL(source.url);
-  assert.ok(url.protocol === "https:" && !url.username && !url.password, "Invalid public citation for " + title);
-  return { title: source.title, url: source.url };
-}
-
-function readArchive(source) {
+function readArchive(source, base) {
   const archive = require(join(source, "year-data.js"));
   const asset = (name) => readJson(join(source, "assets", name + ".json"));
-  const { years: baseYears } = asset("records");
+  const { years: baseYears } = base ?? asset("records");
+  const { stateUrl } = require(join(source, "record-data.js"));
   const additions = asset("contemporary-milestones");
   const links = asset("contemporary-state-links");
   const places = new Map(asset("us-states").map(({ abbr, name }) => [abbr, name]));
@@ -44,7 +42,7 @@ function readArchive(source) {
 
       const relatedStateRecords = (entry.states ?? []).map((code) => {
         assert.ok(places.has(code), "Unknown State Record location " + code + " in " + year);
-        return { code, name: places.get(code), url: origin + "/#state/" + year + "/" + code };
+        return { code, name: places.get(code), url: origin + stateUrl(year, code) };
       });
       return {
         id,
@@ -68,23 +66,8 @@ function readArchive(source) {
 }
 
 function checkPermanentIds(entries, refresh) {
-  const locked = existsSync(idsFile) ? readJson(idsFile) : {};
   const updated = Object.fromEntries([...entries].map(([year, items]) => [year, items.map(({ id }) => id).sort()]));
-  for (const [year, ids] of Object.entries(locked)) {
-    const present = new Set(updated[year]);
-    for (const id of ids) {
-      assert.ok(present.has(id), "Published permalink disappeared in " + year + ": " + id + ". Preserve the original id on the edited record.");
-    }
-  }
-  if (refresh) {
-    const lines = Object.entries(updated).map(([year, ids]) => '  "' + year + '": ' + JSON.stringify(ids));
-    writeFileSync(idsFile, "{\n" + lines.join(",\n") + "\n}\n");
-    return;
-  }
-  assert.deepEqual(Object.keys(updated), Object.keys(locked), "Register new years with --register-permalinks.");
-  for (const [year, ids] of Object.entries(updated)) {
-    assert.deepEqual(ids, locked[year], "Register new milestone permalinks in " + year + " with --register-permalinks.");
-  }
+  checkPermalinks(idsFile, updated, refresh, "--register-permalinks.");
 }
 
 function eraNavigation(archive, year) {
@@ -156,18 +139,18 @@ function renderYearControls(archive, year) {
 function milestoneCard(entry) {
   const { anchor, dateLabel, title, summary, year } = entry;
   const citations = entry.sources.map(({ title, url }) => `<li><a href="${escape(url)}">${escape(title)}</a></li>`).join("");
-  const stateLinks = entry.relatedStateRecords.map(({ name, code }) => (
-    `<li><a href="/#state/${year}/${code}">${escape(name)} · ${year} record</a></li>`
+  const stateLinks = entry.relatedStateRecords.map(({ name, url }) => (
+    `<li><a href="${rootPath(url)}">${escape(name)} · ${year} record</a></li>`
   )).join("");
   const related = stateLinks ? `<ul class="entry-state-links" aria-label="Related state records">${stateLinks}</ul>` : "";
-  const permalink = entry.url.slice(origin.length);
+  const bookmark = permalink(rootPath(entry.url), title);
   return `<article class="panel entry" id="${anchor}" aria-labelledby="${anchor}-heading">
     <p class="entry-date">${escape(dateLabel)}</p>
     <h3 id="${anchor}-heading">${escape(title)}</h3>
     <p class="entry-summary">${escape(summary)}</p>
     <ul class="entry-sources" aria-label="Sources">${citations}</ul>
     ${related}
-    <p class="entry-permalink"><a rel="bookmark" aria-label="Permanent link to ${escape(title)}" href="${permalink}">Permanent link</a></p>
+    ${bookmark}
   </article>`;
 }
 
@@ -185,7 +168,7 @@ function yearRecord(archive, year) {
                 <p id="year-record-count" class="year-record-count">` + archive.milestoneCount(entries.length) + `</p>
               </div>
               <div class="year-record-links">
-                <a class="arrow-link" id="year-map-link" href="/#state/` + year + `">Open state records <span aria-hidden="true">↗</span></a>
+                <a class="arrow-link" id="year-map-link" href="/state/` + year + `/">Open state records <span aria-hidden="true">↗</span></a>
                 <a class="year-data-link" id="year-data-link" href="/year/` + year + `/milestones.json">Milestone data (JSON)</a>
               </div>
             </div>
@@ -231,9 +214,8 @@ function yearlySection(archive, year) {
 }
 
 function schemaFor(archive, canonical, title, description, year) {
-  const site = origin + "/#archive";
-  const page = { "@type": "CollectionPage", "@id": canonical, url: canonical, name: title, description, isPartOf: { "@id": site } };
-  const graph = [{ "@type": "WebSite", "@id": site, url: origin + "/", name: siteName }, page];
+  const page = archivePage(canonical, title, description);
+  const records = [];
   if (year) {
     const articleNodes = archive.entries.get(year).map((entry) => ({
       "@type": "Article", "@id": entry.url, url: entry.url, headline: entry.title, description: entry.summary,
@@ -247,7 +229,7 @@ function schemaFor(archive, canonical, title, description, year) {
       "@type": "ItemList", numberOfItems: articleNodes.length,
       itemListElement: articleNodes.map((entry, index) => ({ "@type": "ListItem", position: index + 1, item: { "@id": entry["@id"] } })),
     };
-    graph.push(...articleNodes);
+    records.push(...articleNodes);
   } else {
     page.mainEntity = {
       "@type": "ItemList", numberOfItems: archive.entries.size,
@@ -256,26 +238,61 @@ function schemaFor(archive, canonical, title, description, year) {
       })),
     };
   }
-  return { "@context": "https://schema.org", "@graph": graph };
+  return { page, graph: structuredGraph(page, records) };
 }
 
-function renderPage(template, archive, url, year) {
-  const canonical = origin + url;
-  const name = url === "/" ? siteName : year ? year + " | Yearly Index | " + siteName : "All years | Yearly Index | " + siteName;
-  const description = year && url !== "/"
+function yearMetadata(archive, path, year) {
+  const name = path === "/" ? siteName : year ? year + " | Yearly Index | " + siteName : "All years | Yearly Index | " + siteName;
+  const description = year && path !== "/"
     ? "Read the American immigration history milestones for " + year + ", with dates, explanations, and sources."
     : "Explore American immigration history by year, from " + archive.firstYear + " to " + archive.lastYear + ".";
-  const head = '<meta name="description" content="' + escape(description) + '">\n  <title>' + escape(name) + "</title>"
-    + '\n  <link rel="canonical" href="' + canonical + '">\n  <script type="application/ld+json">'
-    + jsonBlock(schemaFor(archive, canonical, name, description, year)) + "</script>";
-  return template
-    .replace("<!-- YEARLY_INDEX_METADATA -->", () => head)
-    .replace("<!-- YEARLY_INDEX -->", () => yearlySection(archive, year))
-    .replace('href="/#state" data-view="state"', 'href="/#state/' + (year ?? archive.lastYear) + '" data-view="state"');
+  return schemaFor(archive, path, name, description, year);
+}
+
+function renderShell(template, archive, stateIndex, sourceIndex, options) {
+  const { view, year, page, graph, listing, sourceBody } = options;
+  const navigationYear = year ?? archive.lastYear;
+  const stateHome = view === "state" && !year;
+  const section = view === "year" ? yearlySection(archive, year) : '<section id="year-page" hidden></section>';
+  let html = template
+    .replace("<!-- ARCHIVE_METADATA -->", () => metadata(page, graph))
+    .replace("<!-- YEARLY_INDEX -->", () => section)
+    .replace("<!-- STATE_YEAR_CONTROLS -->", () => stateYearControls(stateIndex, navigationYear))
+    .replace("<!-- STATE_VIEW_LINKS -->", () => stateHome ? "" : stateViews(stateIndex, navigationYear))
+    .replace("<!-- STATE_CONTENT -->", () => view !== "state" ? "" : year ? stateContent(stateIndex, year) : stateDirectory(stateIndex))
+    .replace('href="/state/2026/" data-view="state"', `href="${stateIndex.stateUrl(navigationYear)}" data-view="state"`)
+    .replace('href="/year/2026/">Open 2026 in the Yearly Index', `href="${archive.yearUrl(navigationYear)}">Open ${navigationYear} in the Yearly Index`)
+    .replace('id="map-caption-year">2026', `id="map-caption-year">${navigationYear}`)
+    .replace(/ data-view="(year|state|about|sources)"(?: aria-current="page")?/g, (match, key) =>
+      ` data-view="${key}"${view === key ? ' aria-current="page"' : ""}`);
+
+  if (view === "state") {
+    const flag = year ? ` data-published-state-year="${year}"` : "";
+    html = html.replace('id="state-page" aria-labelledby="state-heading" hidden', `id="state-page" aria-labelledby="state-heading"${flag}`);
+    if (stateHome) html = html.replace('id="state-toolbar"', 'id="state-toolbar" hidden');
+  }
+  if (view === "about") {
+    html = html.replace('id="about-page" aria-labelledby="about-heading" hidden', 'id="about-page" aria-labelledby="about-heading"');
+  }
+  if (view === "sources") {
+    html = html.replace('id="sources-page" aria-labelledby="sources-heading" hidden', 'id="sources-page" aria-labelledby="sources-heading"');
+  }
+  if (listing) {
+    const { track, page: pageNumber, start, end, count, entries } = listing;
+    const shown = entries.length === 1 ? String(end) : `${start + 1}–${end}`;
+    return html
+      .replace("<!-- SOURCE_INDEX_ATTRIBUTES -->", `data-source-track="${track}" data-source-page="${pageNumber}"`)
+      .replace("<!-- WAVE_COUNT -->", sourceIndex.guides.length + " research leads")
+      .replace("<!-- SOURCE_COUNT -->", `Showing ${shown} of ${count} sources`)
+      .replace("<!-- SOURCE_CARDS -->", () => entries.map((entry) => sourceCard(entry, sourceIndex)).join("\n"))
+      .replace("<!-- SOURCE_PAGINATION -->", () => pageControls(sourceIndex, listing))
+      .replaceAll(/<!-- SOURCE_INDEX_(?:START|END) -->/g, "");
+  }
+  return html.replace(/<!-- SOURCE_INDEX_START -->[\s\S]*?<!-- SOURCE_INDEX_END -->/, () => sourceBody ?? "");
 }
 
 function copyPublicFiles(source, output, archive) {
-  const rootFiles = ["app.js", "archive-search.js", "manifest.webmanifest", "pwa.js", "service-worker.js", "sources.js", "styles.css", "year-data.js"];
+  const rootFiles = ["app.js", "archive-search.js", "manifest.webmanifest", "pwa.js", "record-data.js", "service-worker.js", "sources.js", "styles.css", "year-data.js"];
   const assets = new Set([
     "app-icon-180.png", "app-icon-192.png", "app-icon-512.png", "emblem.svg", "map-license.txt",
     "ellis-inspection.jpg", "ellis-island-1907.jpg", "records.json", "contemporary-milestones.json",
@@ -289,33 +306,68 @@ function copyPublicFiles(source, output, archive) {
   writeFileSync(join(output, ".nojekyll"), "");
 }
 
-function build(source, output, archive) {
+function build(source, output, archive, stateIndex, sourceIndex) {
   const template = readFileSync(join(source, "index.html"), "utf8");
-  for (const marker of ["<!-- YEARLY_INDEX_METADATA -->", "<!-- YEARLY_INDEX -->"]) {
-    assert.equal(template.split(marker).length, 2, "Missing or duplicate template marker " + marker);
-  }
+  const slots = ["ARCHIVE_METADATA", "YEARLY_INDEX", "STATE_CONTENT", "STATE_YEAR_CONTROLS", "STATE_VIEW_LINKS",
+    "SOURCE_INDEX_START", "SOURCE_INDEX_END", "SOURCE_INDEX_ATTRIBUTES", "SOURCE_CARDS", "SOURCE_PAGINATION"];
+  for (const slot of slots) assert.equal(template.split("<!-- " + slot + " -->").length, 2, "Missing or duplicate template marker " + slot);
   mkdirSync(output, { recursive: true });
   assert.equal(readdirSync(output).length, 0, "Build into an empty directory.");
   copyPublicFiles(source, output, archive);
 
   const write = (file, contents) => writeFileSync(join(output, file), contents);
   const writeJson = (file, data) => write(file, JSON.stringify(data, null, 2) + "\n");
-  const indexYears = [];
-  mkdirSync(join(output, "year"), { recursive: true });
-  write("index.html", renderPage(template, archive, "/", archive.lastYear));
-  write("year/index.html", renderPage(template, archive, directoryUrl));
-  for (const [year, milestones] of archive.entries) {
-    const url = archive.yearUrl(year);
-    const era = archive.eras.find(({ start, end }) => year >= start && year <= end);
-    const folder = "year/" + year + "/";
+  const urls = [];
+  const page = (path, view, meta, options = {}) => {
+    const folder = path.slice(1);
     mkdirSync(join(output, folder), { recursive: true });
-    write(folder + "index.html", renderPage(template, archive, url, year));
-    writeJson(folder + "milestones.json", { year, url: origin + url, era: era.name, milestones });
-    indexYears.push({ year, url: origin + url, data: origin + url + "milestones.json", milestones: milestones.length, era: era.name });
-  }
+    write(folder + "index.html", renderShell(template, archive, stateIndex, sourceIndex, { view, ...meta, ...options }));
+    urls.push(origin + path);
+  };
 
+  const indexYears = [];
+  page("/", "year", yearMetadata(archive, "/", archive.lastYear), { year: archive.lastYear });
+  page(directoryUrl, "year", yearMetadata(archive, directoryUrl));
+  for (const [year, milestones] of archive.entries) {
+    const path = archive.yearUrl(year);
+    const era = archive.eras.find(({ start, end }) => year >= start && year <= end);
+    page(path, "year", yearMetadata(archive, path, year), { year });
+    writeJson(path.slice(1) + "milestones.json", { year, url: origin + path, era: era.name, milestones });
+    indexYears.push({ year, url: origin + path, data: origin + path + "milestones.json", milestones: milestones.length, era: era.name });
+  }
   writeJson("year/index.json", { url: origin + directoryUrl, eras: archive.eras, years: indexYears });
-  const urls = [origin + "/", origin + directoryUrl, ...indexYears.map(({ url }) => url)];
+
+  const stateYears = [];
+  page("/state/", "state", statePageMetadata(stateIndex, "/state/"));
+  for (const [year, collection] of stateIndex.collections) {
+    const path = stateIndex.stateUrl(year);
+    page(path, "state", statePageMetadata(stateIndex, path, year), { year });
+    writeJson(path.slice(1) + "records.json", collection);
+    stateYears.push({ year, url: collection.url, data: collection.url + "records.json",
+      entries: collection.count, placesWithRecords: collection.placesWithRecords });
+  }
+  writeJson("state/index.json", { url: origin + "/state/", years: stateYears });
+
+  for (const listing of sourceIndex.pages) {
+    page(listing.path, "sources", sourcePageMetadata(sourceIndex, listing.path, listing), { listing });
+  }
+  for (const entry of sourceIndex.entries) {
+    const path = sourceIndex.sourceUrl(entry.id);
+    page(path, "sources", sourcePageMetadata(sourceIndex, path, null, entry), { sourceBody: sourceDetail(sourceIndex, entry) });
+  }
+  const guides = "/sources/guides/";
+  page(guides, "sources", sourcePageMetadata(sourceIndex, guides), { sourceBody: guideList(sourceIndex) });
+  writeJson("sources/index.json", {
+    reviewed: sourceIndex.reviewed,
+    sources: sourceIndex.entries.map((source) => ({ ...source, recordUrl: origin + sourceIndex.sourceUrl(source.id) })),
+    guides: sourceIndex.guides.map((guide) => ({ ...guide, url: origin + guide.url })),
+  });
+  write("sources/source-register.csv", sourceCsv(sourceIndex));
+
+  const about = archivePage("/about/", "About the Project | " + siteName,
+    "Learn about the scope, research methods, and organization of the American Immigration History archive.", "AboutPage");
+  page("/about/", "about", { page: about, graph: structuredGraph(about) });
+
   const locations = urls.map((url) => "  <url><loc>" + escape(url) + "</loc></url>").join("\n");
   write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + locations + "\n</urlset>\n");
   const existingRobots = existsSync(join(source, "robots.txt")) ? readFileSync(join(source, "robots.txt"), "utf8").trimEnd() : "";
@@ -323,17 +375,34 @@ function build(source, output, archive) {
   const robots = existingRobots.split(/\r?\n/).includes(sitemap) ? existingRobots
     : [existingRobots, sitemap].filter(Boolean).join("\n\n");
   write("robots.txt", robots + "\n");
-  console.log("Built " + archive.entries.size + " year pages and " + indexYears.reduce((total, year) => total + year.milestones, 0) + " milestone permalinks.");
+
+  const totalMilestones = indexYears.reduce((total, year) => total + year.milestones, 0);
+  const totalState = stateYears.reduce((total, year) => total + year.entries, 0);
+  console.log(`Built ${urls.length} archive pages with ${totalMilestones} milestones, ${totalState} State Record entries,
+${sourceIndex.entries.length} source records, and ${sourceIndex.guides.length} migration guides.`);
 }
 
 if (require.main === module) {
   const [sourceArg, outputArg] = process.argv.slice(2);
-  assert.ok(sourceArg && outputArg, "Usage: node scripts/build-yearly-index.cjs <public-source> <empty-output-directory|--register-permalinks>");
+  assert.ok(sourceArg && outputArg, "Usage: node scripts/build-yearly-index.cjs <public-source> <output-directory|--register-permalinks|--register-state-permalinks|--register-source-permalinks>");
   const source = resolve(sourceArg);
-  const archive = readArchive(source);
-  const refresh = outputArg === "--register-permalinks";
-  checkPermanentIds(archive.entries, refresh);
-  if (!refresh) build(source, resolve(outputArg), archive);
+  const base = readJson(join(source, "assets", "records.json"));
+  const archive = readArchive(source, base);
+  const stateIndex = readStateIndex(source, archive, base.states);
+  const sourceIndex = readSources(source);
+  const actions = {
+    "--register-permalinks": () => checkPermanentIds(archive.entries, true),
+    "--register-state-permalinks": () => checkStateIds(stateIndex, true),
+    "--register-source-permalinks": () => checkSourceIds(sourceIndex, true),
+  };
+  if (Object.hasOwn(actions, outputArg)) {
+    actions[outputArg]();
+  } else {
+    checkPermanentIds(archive.entries, false);
+    checkStateIds(stateIndex, false);
+    checkSourceIds(sourceIndex, false);
+    build(source, resolve(outputArg), archive, stateIndex, sourceIndex);
+  }
 }
 
 module.exports = { readArchive };

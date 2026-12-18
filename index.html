@@ -4,19 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#132d40">
-  <!-- YEARLY_INDEX_METADATA -->
+  <!-- ARCHIVE_METADATA -->
   <link rel="icon" href="/assets/emblem.svg" type="image/svg+xml">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/app-icon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=8">
+  <link rel="stylesheet" href="/styles.css?v=9">
   <script src="/pwa.js?v=2" defer></script>
   <script src="/year-data.js" defer></script>
-  <script src="/sources.js?v=3" defer></script>
-  <script src="/archive-search.js?v=2" defer></script>
-  <script src="/app.js?v=6" defer></script>
+  <script src="/record-data.js" defer></script>
+  <script src="/sources.js?v=4" defer></script>
+  <script src="/archive-search.js?v=3" defer></script>
+  <script src="/app.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,9 +29,9 @@
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="/year/" data-view="year" aria-current="page">Yearly Index</a>
-        <a href="/#state" data-view="state">State Record</a>
-        <a href="/#about" data-view="about">About the Project</a>
-        <a href="/#sources" data-view="sources">Source Index</a>
+        <a href="/state/2026/" data-view="state">State Record</a>
+        <a href="/about/" data-view="about">About the Project</a>
+        <a href="/sources/" data-view="sources">Source Index</a>
       </nav>
       <button class="install-app" id="install-app" type="button" hidden>Install app</button>
     </div>
@@ -76,23 +77,22 @@
       </div>
 
       <div class="wrap state-workspace">
-        <div class="map-toolbar" role="group" aria-label="State record controls">
+        <div class="map-toolbar" id="state-toolbar" role="group" aria-label="State record controls">
           <div class="field">
-            <label for="map-year">Research year</label>
+            <label for="map-year" id="map-year-label" hidden>Research year</label>
             <div class="year-controls">
-              <button class="icon-button" type="button" data-map-step="-1" aria-label="Previous research year">←</button>
-              <select id="map-year" class="date-select"><option>2026</option></select>
-              <button class="icon-button" type="button" data-map-step="1" aria-label="Next research year">→</button>
+              <!-- STATE_YEAR_CONTROLS -->
             </div>
           </div>
-          <div class="field state-field">
+          <div class="field state-field" id="state-location-control" hidden>
             <label for="state-select">State or district</label>
             <select id="state-select"><option value="">United States · all states</option></select>
           </div>
           <a class="arrow-link map-index-link" id="map-year-link" href="/year/2026/">Open 2026 in the Yearly Index <span aria-hidden="true">↗</span></a>
         </div>
 
-        <div class="map-layout">
+        <!-- STATE_VIEW_LINKS -->
+        <div class="map-layout" id="state-map" hidden>
           <section class="panel map-panel" aria-labelledby="map-heading">
             <div class="map-heading">
               <div><h2 id="map-heading">United States</h2><p>Select a state on the map or from the list above.</p></div>
@@ -114,6 +114,7 @@
               <h2 id="state-record-title">United States</h2>
               <p class="status" id="state-status" role="status">Research pending</p>
               <p class="state-description" id="state-description">Choose a state to open its record for 2026.</p>
+              <p class="entry-permalink"><a id="state-map-bookmark" href="/state/2026/#state-US" rel="bookmark">Permanent link</a></p>
             </div>
             <div class="record-sections" id="state-sections">
               <details id="state-coverage" hidden>
@@ -125,11 +126,12 @@
                 <ul class="record-links" id="state-milestones-list"></ul>
               </details>
             </div>
-            <a class="arrow-link state-source-link" href="/#sources">Browse the Source Index <span aria-hidden="true">→</span></a>
+            <a class="arrow-link state-source-link" href="/sources/">Browse the Source Index <span aria-hidden="true">→</span></a>
           </aside>
         </div>
 
-        <div class="map-footnote">Current boundaries locate each record. Alaska and Hawaii are shown as insets. <a href="/assets/map-license.txt">Map credit</a></div>
+        <div class="map-footnote" id="state-map-note" hidden>Current boundaries locate each record. Alaska and Hawaii are shown as insets. <a href="/assets/map-license.txt">Map credit</a></div>
+        <!-- STATE_CONTENT -->
       </div>
     </section>
 
@@ -157,8 +159,8 @@
           <section class="panel guide-card" aria-labelledby="browse-heading">
             <h2 id="browse-heading">Explore the archive</h2>
             <a href="/year/2026/"><span>Yearly Index<small>1521–2026</small></span><span aria-hidden="true">→</span></a>
-            <a href="/#state"><span>State Record<small>50 states and the District of Columbia</small></span><span aria-hidden="true">→</span></a>
-            <a href="/#sources"><span>Source Index<small>Archives, laws, and population records</small></span><span aria-hidden="true">→</span></a>
+            <a href="/state/2026/"><span>State Record<small>50 states and the District of Columbia</small></span><span aria-hidden="true">→</span></a>
+            <a href="/sources/"><span>Source Index<small>Archives, laws, and population records</small></span><span aria-hidden="true">→</span></a>
           </section>
           <figure class="archive-photo">
             <img src="/assets/ellis-island-1907.jpg" width="531" height="640" alt="A crowd of newly arrived immigrants outside the main building at Ellis Island" loading="lazy" decoding="async">
@@ -177,46 +179,47 @@
         </div>
         <a class="hero-credit" href="https://www.loc.gov/pictures/item/97501640/" target="_blank" rel="noopener noreferrer">Ellis Island registration desk, c. 1907–1917 · Library of Congress <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="wrap content-page">
+      <!-- SOURCE_INDEX_START -->
+      <div class="wrap content-page" id="source-index-body" <!-- SOURCE_INDEX_ATTRIBUTES -->>
       <div class="research-tracks">
         <section class="panel research-track" aria-labelledby="colonial-track-heading">
           <p class="eyebrow">1521–1775 · Yearly Index research</p>
           <h2 id="colonial-track-heading">Colonial chronology</h2>
           <p>Trace arrivals to places now in the United States. Pair Fischer’s four British migrations with records of other colonial communities and cite the evidence for each dated entry.</p>
-          <button class="arrow-link research-link" type="button" data-research-track="colonial">Browse colonial sources <span aria-hidden="true">→</span></button>
+          <a class="arrow-link research-link" href="/sources/colonial/#register-heading">Browse colonial sources <span aria-hidden="true">→</span></a>
         </section>
         <section class="panel research-track" aria-labelledby="state-track-heading">
           <p class="eyebrow">1776–present · State Record research</p>
           <h2 id="state-track-heading">State and national records</h2>
           <p>Start with courts and port collections, then add census and survey data where available. Record where people entered, settled, or moved, using the historical jurisdiction for each event.</p>
-          <button class="arrow-link research-link" type="button" data-research-track="state">Browse state sources <span aria-hidden="true">→</span></button>
+          <a class="arrow-link research-link" href="/sources/state/#register-heading">Browse state sources <span aria-hidden="true">→</span></a>
         </section>
       </div>
 
       <details class="panel wave-guide">
-        <summary><span>Migration waves and routes</span><span id="wave-count" class="wave-count"></span></summary>
+        <summary><span>Migration waves and routes</span><span class="wave-count"><!-- WAVE_COUNT --></span></summary>
         <div class="wave-guide-body">
           <p>Each lead pairs a movement or period with collections to check. Date ranges indicate the research focus for that lead.</p>
+          <a class="arrow-link" href="/sources/guides/">Browse the migration guide index <span aria-hidden="true">→</span></a>
           <div id="wave-groups" class="wave-groups"></div>
         </div>
       </details>
+      <noscript><a class="arrow-link guide-index-link" href="/sources/guides/">Browse the migration guide index <span aria-hidden="true">→</span></a></noscript>
 
       <section class="source-register" aria-labelledby="register-heading">
         <div class="register-heading">
           <h2 id="register-heading" tabindex="-1">Source register</h2>
-          <button id="download-register" type="button" class="arrow-link research-link" disabled>Download CSV <span aria-hidden="true">↓</span></button>
+          <div class="source-downloads"><a class="arrow-link" href="/sources/source-register.csv" download="immigration-in-america-source-register.csv">Download CSV <span aria-hidden="true">↓</span></a><a class="year-data-link" href="/sources/index.json">Source data (JSON)</a></div>
         </div>
-        <div class="source-filters" role="group" aria-label="Filter research sources">
+        <div class="source-filters" id="source-filters" role="group" aria-label="Filter research sources" hidden>
           <div class="field source-search-field"><label for="source-search">Search sources</label><input id="source-search" type="search" placeholder="Source, place, community, or year"></div>
           <div class="field"><label for="source-track">Research area</label><select id="source-track"><option value="all">All research areas</option><option value="colonial">Colonial chronology</option><option value="state">State and national records</option></select></div>
           <div class="field"><label for="source-kind">Source type</label><select id="source-kind"><option value="all">All source types</option></select></div>
         </div>
-        <p id="source-count" class="source-count" role="status" tabindex="-1">Loading the source register…</p>
-        <div id="source-results" class="sources-grid" aria-busy="true"></div>
-        <nav id="source-pagination" class="source-pagination" aria-label="Source register pages" hidden>
-          <button id="source-previous" type="button" aria-controls="source-results" disabled>Previous</button>
-          <span id="source-page-number"></span>
-          <button id="source-next" type="button" aria-controls="source-results" disabled>Next</button>
+        <p id="source-count" class="source-count" role="status" tabindex="-1"><!-- SOURCE_COUNT --></p>
+        <div id="source-results" class="sources-grid"><!-- SOURCE_CARDS --></div>
+        <nav id="source-pagination" class="source-pagination" aria-label="Source register pages">
+          <!-- SOURCE_PAGINATION -->
         </nav>
       </section>
 
@@ -246,16 +249,15 @@
         </ul>
       </div>
       </div>
+      <!-- SOURCE_INDEX_END -->
     </section>
-
-    <noscript><p class="wrap script-notice">Enable JavaScript to browse the map, years, and state records.</p></noscript>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="footer-name" href="/">American Immigration History</a>
       <span>1521–2026</span>
-      <a href="/#sources">Source Index <span aria-hidden="true">↗</span></a>
+      <a href="/sources/">Source Index <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 
