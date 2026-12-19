@@ -1,0 +1,59 @@
+{
+  "root": "_site",
+  "paths": [
+    "state/2004/?view=table#state-table",
+    "state/2004/#state-NJ-population-estimated-net-international-migration",
+    "sources/page/2/#register-heading",
+    "sources/colonial/page/2/",
+    "sources/state/page/2/",
+    "index.html#search/Freehold%202004",
+    "search/",
+    "search/?q=Ellis+Island&kind=year",
+    "search/?q=Ellis+Island&kind=year&page=2",
+    "search/?q=New+Jersey+2004&kind=state",
+    "search/?q=Castle+Garden&kind=source",
+    "search/?q=zzqxqznzzzzzzzz",
+    "search/?q=%21%21%21",
+    "search/?q=Ellis+Island&preview=unavailable"
+  ],
+  "diagnostic": [
+    "index.html",
+    "about/index.html",
+    "year/index.html",
+    "year/1521/index.html",
+    "year/1892/index.html",
+    "year/2004/index.html",
+    "state/index.html",
+    "state/1521/index.html",
+    "state/2004/index.html",
+    "state/2004/?view=table#state-table",
+    "sources/index.html",
+    "sources/guides/index.html",
+    "sources/record/castle-garden-passenger-destinations/index.html"
+  ],
+  "resize": [
+    "index.html", "about/index.html", "year/index.html",
+    "state/2004/index.html", "state/2004/?view=table#state-table",
+    "sources/index.html", "sources/guides/index.html",
+    "sources/record/castle-garden-passenger-destinations/index.html",
+    "search/?q=Ellis+Island&kind=year", "search/?q=%21%21%21"
+  ],
+  "probes": [
+    {
+      "file": "index.html", "name": "installation dialog", "selector": "#install-app",
+      "key": "Enter", "expect": "#install-guide[open]", "dismiss": "Escape"
+    },
+    {
+      "file": "year/2004/index.html", "name": "show more milestones", "selector": "#year-more-button",
+      "key": "Enter", "expect": "#year-entries .entry:nth-child(26):not([hidden])"
+    },
+    {
+      "file": "state/2004/index.html", "name": "keyboard map selection", "selector": ".map-link[data-state='NJ']",
+      "key": "Enter", "expect": ".map-link[data-state='NJ'][aria-current='location']"
+    },
+    {
+      "file": "sources/index.html", "name": "source filter", "selector": "#source-search",
+      "text": "Albion", "expect": "#source-results a:has-text('Albion')"
+    }
+  ]
+}

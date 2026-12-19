@@ -541,8 +541,8 @@ function drawStateMap(geometry, labelData) {
     const { abbr, name, path } = state;
     places.set(abbr, state);
     stateSelect.add(new Option(name, abbr));
-    const link = svgElement("a", { class: "map-link", href: stateUrl(currentYear, abbr), "aria-label": name, "data-state": abbr });
-    link.append(svgElement("title", {}, name), svgElement("path", { class: "map-shape", d: path }));
+    const link = svgElement("a", { class: "map-link", href: stateUrl(currentYear, abbr), "aria-label": abbr + " · " + name, "data-state": abbr });
+    link.append(svgElement("path", { class: "map-shape", d: path }));
     const { x, y } = labels.get(abbr);
     const calloutY = northeastCallouts.get(abbr);
     if (calloutY) {
@@ -554,7 +554,9 @@ function drawStateMap(geometry, labelData) {
     } else {
       link.append(svgElement("text", { class: "map-text", x, y, "text-anchor": "middle", "dominant-baseline": "central", "aria-hidden": "true" }, abbr));
     }
-    paths.append(link);
+    const region = svgElement("g", {});
+    region.append(svgElement("title", {}, name), link);
+    paths.append(region);
     mapLinks.set(abbr, link);
   }
 

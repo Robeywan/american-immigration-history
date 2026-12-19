@@ -11,13 +11,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&amp;family=Libre+Caslon+Display&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=10">
+  <link rel="stylesheet" href="/styles.css?v=11">
   <script src="/pwa.js?v=2" defer></script>
   <script src="/year-data.js" defer></script>
   <script src="/record-data.js" defer></script>
   <script src="/sources.js?v=4" defer></script>
   <script src="/archive-search.js?v=3" defer></script>
-  <script src="/app.js?v=7" defer></script>
+  <script src="/app.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -101,7 +101,7 @@
             <div id="map-holder" class="map-holder" aria-busy="true">
               <p class="loading-copy">Loading the state map…</p>
             </div>
-            <div class="map-key" aria-label="Map legend">
+            <div class="map-key" role="group" aria-label="Map legend">
               <span><i class="key-swatch" aria-hidden="true"></i> Research pending</span>
               <span><i class="key-swatch key-selected" aria-hidden="true"></i> Selected area</span>
               <span id="key-available" hidden><i class="key-swatch key-available" aria-hidden="true"></i> Record available</span>

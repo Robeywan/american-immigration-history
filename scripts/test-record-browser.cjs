@@ -59,7 +59,7 @@ async function checkInteractive(browser, url) {
     const map = page.locator(".us-map");
     await map.waitFor();
     assert.equal(await map.locator("a.map-link").count(), 51);
-    const mapLink = map.getByRole("link", { name: "New Jersey", exact: true });
+    const mapLink = map.getByRole("link", { name: "NJ · New Jersey", exact: true });
     await mapLink.press("Enter");
     await page.waitForURL(url + statePath + "#state-NJ");
     await page.locator("#state-record-title").filter({ hasText: /^New Jersey$/ }).waitFor();

@@ -33,3 +33,5 @@ Apply [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) to every existing and future
 
 For each new or newly encountered website and shared website starter, preserve existing instructions, add this section to its AGENTS.md and any effective override, and install or adapt the accessibility checks before delivery. Reuse the shared WCAG-2.2-AA starter under Codex Projects/Tools when available. Keep tests, internal records and private data outside public assets.
 <!-- wcag22-aa:end -->
+
+For new website projects on this machine, run the shared installer with Node from "~/Codex Projects/Tools/WCAG-2.2-AA/install.cjs" and supply the project path and its public build folder. Adapt it to the actual build system. For hosted Sites, run the project accessibility release check on the final output before saving or deploying. For CI, make deployment depend on a passing release check. Preserve existing tests, verify coverage for content and interactive states, and document any untested paths.
