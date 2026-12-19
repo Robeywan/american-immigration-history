@@ -48,7 +48,7 @@
       "onboardingSkill": "./skills/archive-research/SKILL.md",
       "review": {
         "commerce": false,
-        "demo_recording_url": "https://raw.githubusercontent.com/Robeywan/american-immigration-history/main/mcp/walkthrough.webm",
+        "demo_recording_url": "https://americanimmigrationhistory.com/assets/plugin-walkthrough.webm",
         "test_cases": {
           "positive": [
             {

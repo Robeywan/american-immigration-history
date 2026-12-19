@@ -304,6 +304,7 @@ function copyPublicFiles(source, output, archive) {
   mkdirSync(join(output, "assets"), { recursive: true });
   for (const file of rootFiles) copyFileSync(join(source, file), join(output, file));
   for (const file of assets) copyFileSync(join(source, "assets", file), join(output, "assets", file));
+  copyFileSync(join(__dirname, "..", "mcp", "walkthrough.webm"), join(output, "assets", "plugin-walkthrough.webm"));
   if (existsSync(join(source, "CNAME"))) copyFileSync(join(source, "CNAME"), join(output, "CNAME"));
   writeFileSync(join(output, ".nojekyll"), "");
 }

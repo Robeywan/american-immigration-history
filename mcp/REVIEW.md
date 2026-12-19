@@ -49,6 +49,6 @@ Verify three permanent links directly in the site. [A 2004 milestone](https://am
 
 ## Independent demonstration
 
-The walkthrough shows anonymous requests to the live MCP service and the resulting archive records, State Records and original citations. [Watch the walkthrough](https://raw.githubusercontent.com/Robeywan/american-immigration-history/main/mcp/walkthrough.webm) or [read the linked transcript](WALKTHROUGH.md).
+The walkthrough shows anonymous requests to the live MCP service and the resulting archive records, State Records and original citations. [Watch the walkthrough](https://americanimmigrationhistory.com/assets/plugin-walkthrough.webm) or [read the linked transcript](WALKTHROUGH.md).
 
 Run `node mcp/demo.mjs` from the repository. It opens an anonymous protocol connection, discovers the tools and reports the current revision. It then retrieves each record type, including exact permanent links and the number of original citations. It also exercises timeline pagination, policy history, state data, coverage, comparisons and one invalid request. The client prints public archive evidence only.
