@@ -40,6 +40,7 @@ jobs:
           node scripts/test-yearly-browser.cjs _site
           node scripts/test-record-browser.cjs _site
           node scripts/test-search-browser.cjs _site
+          node scripts/test-hero-contrast.cjs . _site
       - name: Upload the public site
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
