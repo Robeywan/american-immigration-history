@@ -581,11 +581,11 @@ select {
 .year-cell.has-record .year-cell-count { color: var(--green); font-weight: 650; }
 .year-cell[aria-current] .year-cell-count { color: inherit; }
 .year-record { margin-top: 23px; }
-.record-heading { display: flex; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 10px; }
+.record-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 10px; }
 .record-heading h2 { margin-top: 2px; font-size: 48px; }
 .year-record-count { margin-top: 4px; color: var(--muted); font-size: .875rem; }
 .record-heading .arrow-link { margin-bottom: 6px; text-align: right; }
-.year-record-links { display: grid; justify-items: end; flex-shrink: 0; margin-bottom: 5px; }
+.year-record-links { display: grid; justify-items: end; min-inline-size: 0; margin: 0 0 5px auto; }
 .year-empty { min-height: 124px; border-style: dashed; padding: 21px 22px; }
 .year-empty h3 { font: 400 27px/1.1 var(--serif); }
 .year-empty p { margin-top: 7px; color: var(--muted); font-size: 13px; }
