@@ -1,7 +1,17 @@
 # Privacy for the American Immigration History plugin
 
-The research service accepts search terms, public record identifiers, and filters from your connected client and returns public archive records. It does not require an archive account, API key, or payment. Please use public historical research terms and avoid entering private personal information.
+Effective December 19, 2026.
 
-Cloudflare hosts the service and processes the connection. Its rate limiter uses the connection IP to control abuse. Worker invocation logging is disabled, request query strings are redacted in the configured logs and traces, and the service does not retain raw prompts or request bodies in a database. It retrieves data from the public American Immigration History website. It returns third-party source links for you to open in your browser.
+## Information used to answer a request
 
-Your ChatGPT or other MCP client may process or retain your conversation and tool activity according to its own terms and settings. Contact the project through the [support page](https://github.com/Robeywan/american-immigration-history/blob/main/mcp/SUPPORT.md) for privacy concerns.
+Your connected client sends search terms, public record identifiers and filters. The service uses those inputs to look up published records and provide citations. The service does not collect an archive account, API key or payment information. Keep private personal information out of research questions.
+
+## Hosting and retention
+
+Cloudflare processes network connections and uses the connection IP for rate limiting in 60-second windows. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+The archive service processes tool inputs for the duration of each lookup and does not retain them after the request. Worker invocation logging and tracing are disabled. The public archive host sees the public file paths requested, such as a year’s record file or a search index shard. It does not receive raw search text or the tool request body. If you open an original source link, the source publisher handles that visit under its own terms.
+
+## Your choices and contact
+
+Your ChatGPT or other MCP client may process or retain conversation and tool activity under its own policies and settings. Use your client’s data controls to manage that history or disconnect the plugin. Contact the project through [project support](https://github.com/Robeywan/american-immigration-history/blob/main/mcp/SUPPORT.md) with questions about privacy or data handling.

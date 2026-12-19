@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "american-immigration-history",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read and cite public American immigration history milestones, State Records, sources, and migration research guides.",
   "author": {
     "name": "American Immigration History",
@@ -20,10 +20,10 @@
     "com.openai": {
       "interface": {
         "displayName": "American Immigration History",
-        "shortDescription": "Search and cite the American immigration archive",
+        "shortDescription": "Find and cite archive records",
         "longDescription": "Find sourced American immigration milestones, State Records, policy history, and migration research guides. Open permanent records and original sources for historical timelines, lesson plans, comparisons, and bibliographies.",
         "developerName": "American Immigration History",
-        "category": "Education",
+        "category": "Productivity",
         "capabilities": [
           "Search historical records",
           "Cite original sources",
@@ -31,7 +31,7 @@
         ],
         "websiteURL": "https://americanimmigrationhistory.com/",
         "supportURL": "https://github.com/Robeywan/american-immigration-history/blob/main/mcp/SUPPORT.md",
-        "privacyPolicyURL": "https://github.com/Robeywan/american-immigration-history/blob/main/mcp/PRIVACY.md",
+        "privacyPolicyURL": "https://raw.githubusercontent.com/Robeywan/american-immigration-history/refs/heads/main/mcp/PRIVACY.md",
         "termsOfServiceURL": "https://github.com/Robeywan/american-immigration-history/blob/main/mcp/TERMS.md",
         "defaultPrompt": [
           "Build a sourced timeline of major U.S. immigration laws from 1790 to 1924. Separate passage, implementation and repeal.",
