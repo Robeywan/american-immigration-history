@@ -3,7 +3,7 @@
   "mcpServers": {
     "american-immigration-history": {
       "type": "streamable-http",
-      "url": "https://immigration-history-mcp.robeys-atlas.workers.dev/mcp",
+      "url": "https://mcp.americanimmigrationhistory.wiki/mcp",
       "extensions": {
         "com.openai": {
           "auth": {

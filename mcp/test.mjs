@@ -37,6 +37,14 @@ async function rpc(handler, method, params, { version = "2025-11-25", ...config 
   if (version === "2026-07-28") {
     headers["Mcp-Method"] = method;
     if (method === "tools/call") headers["Mcp-Name"] = params.name;
+    params = {
+      ...params,
+      _meta: {
+        "io.modelcontextprotocol/protocolVersion": version,
+        "io.modelcontextprotocol/clientInfo": { name: "Archive test client", version: "1.0.0" },
+        "io.modelcontextprotocol/clientCapabilities": {},
+      },
+    };
   }
   const response = await handler(new Request(endpoint, {
     method: "POST",
@@ -58,13 +66,27 @@ async function tool(handler, name, args) {
 test("Anonymous MCP clients discover the ten typed read-only tools", async () => {
   const legacy = await rpc(fixture, "initialize", { protocolVersion: "2025-11-25" });
   assert.equal(legacy.payload.result.protocolVersion, "2025-11-25");
+  assert.equal(legacy.payload.result.resultType, undefined);
   const current = await rpc(fixture, "server/discover", {}, { version: "2026-07-28" });
-  assert.equal(current.payload.result.serverInfo.title, "American Immigration History");
+  assert.equal(current.payload.result.resultType, "complete");
+  assert.ok(current.payload.result.supportedVersions.includes("2026-07-28"));
+  assert.equal(current.payload.result._meta["io.modelcontextprotocol/serverInfo"].title, "American Immigration History");
   const listed = await rpc(fixture, "tools/list", {}, { version: "2026-07-28" });
+  assert.equal(listed.payload.result.resultType, "complete");
   assert.equal(listed.payload.result.tools.length, 10);
   assert.ok(listed.payload.result.tools.every(({ annotations, inputSchema, outputSchema }) =>
     annotations.readOnlyHint && !annotations.destructiveHint && inputSchema.type === "object" && outputSchema.type === "object"));
   assert.ok(!listed.payload.result.tools.some(({ name }) => /publish|delete|write|update/.test(name)));
+  const fetched = await rpc(fixture, "tools/call", { name: "status", arguments: {} }, { version: "2026-07-28" });
+  assert.equal(fetched.payload.result.resultType, "complete");
+  assert.equal(fetched.payload.result.structuredContent.stale, false);
+  const malformed = await fixture(new Request(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "MCP-Protocol-Version": "2026-07-28" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "server/discover" }),
+  }));
+  assert.equal(malformed.status, 400);
+  assert.equal((await malformed.json()).error.code, -32020);
 });
 
 test("The release authenticates every published year, State Record collection and source register used by the plugin", async () => {
@@ -107,6 +129,10 @@ test("The research tools preserve chronology, pagination, comparisons, and gaps"
   assert.match(act.policyNote, /repeal/);
   const irish = await tool(fixture, "timeline", { from: 1845, to: 1855, topic: "irish immigration" });
   assert.ok(irish.records.length || /gap|no record/i.test(irish.coverage));
+  const matching = await tool(fixture, "search", { query: "Irish immigration", limit: 6 });
+  const ids = matching.results.map(({ id }) => id);
+  assert.ok(ids.length);
+  assert.equal(ids.length, new Set(ids).size);
   const arrivals = await tool(fixture, "state_history", { year: 2004, place: "US", page: 1, limit: 1 });
   assert.equal(arrivals.state.code, "US");
   assert.equal(arrivals.nextPage, 2);
@@ -155,7 +181,23 @@ test("Validation, fixed origin, limits, and unavailable resources fail without r
   assert.equal(missing.stale, null);
 });
 
-function publish({ summary = "A verified summary.", cite = "https://www.loc.gov/item/existing/", date = "January 1", withdrawn, added } = {}) {
+test("The directory verification token is served only at the requested HTTPS hostname and path", async () => {
+  const challenge = "https://mcp.americanimmigrationhistory.wiki/.well-known/openai-apps-challenge";
+  const env = { OPENAI_APPS_CHALLENGE: "isolated-domain-verification-token" };
+  assert.equal((await fixture(new Request(challenge))).status, 404);
+  const proof = await fixture(new Request(challenge), env);
+  assert.equal(proof.status, 200);
+  assert.equal(proof.headers.get("content-type"), "text/plain; charset=utf-8");
+  assert.equal(await proof.text(), env.OPENAI_APPS_CHALLENGE);
+  const fallback = new URL("/.well-known/openai-apps-challenge", endpoint);
+  assert.equal((await fixture(new Request(fallback), env)).status, 404);
+  assert.equal((await fixture(new Request(challenge.replace("https:", "http:")), env)).status, 404);
+});
+
+function publish({
+  summary = "A verified summary.", cite = "https://www.loc.gov/item/existing/", date = "January 1",
+  withdrawn, added, population = "Published estimate of 250 people.", sourceTitle = "Added source",
+} = {}) {
   const year = 2004;
   const path = "/year/" + year + "/milestones.json";
   const anchor = "milestone-2004-sample";
@@ -173,12 +215,12 @@ function publish({ summary = "A verified summary.", cite = "https://www.loc.gov/
     code: "NJ", name: "New Jersey", year, url: archiveOrigin + "/state/2004/#state-NJ", count: added ? 1 : 0,
     status: added ? "Record available" : "Research pending", relatedMilestones: [],
     sections: [{ key: "population", label: "Population and origins", entries: added ? [{
-      ...event("state-NJ-population-sample", "Sample population entry", summary, cite, date),
+      ...event("state-NJ-population-sample", "Sample population entry", population, cite, date),
       url: archiveOrigin + "/state/2004/#state-NJ-population-sample",
     }] : [] }],
   };
   if (added) sources.sources.push({
-    id: "added-source", title: "Added source", summary, url: cite, recordUrl: archiveOrigin + "/sources/record/added-source/",
+    id: "added-source", title: sourceTitle, summary, url: cite, recordUrl: archiveOrigin + "/sources/record/added-source/",
   });
   const publicFiles = {
     "/year/index.json": JSON.stringify(yearIndex),
@@ -236,7 +278,16 @@ test("A running deployment sees additions, corrected dates, citation-only change
   const added = await tool(handler, "search", { query: "added research" });
   assert.equal(added.results.length, 1);
   assert.equal((await tool(handler, "state_history", { year: 2004, place: "NJ" })).records.length, 1);
-  assert.equal((await tool(handler, "source_search", { query: "added source" })).records.length, 1);
+  const source = (await tool(handler, "source_search", { query: "added source" })).records[0];
+  assert.ok(source.id.endsWith("/sources/record/added-source/"));
+
+  current = publish({ added: true, population: "Published estimate of 275 people.", sourceTitle: "Revised collection title" });
+  const revisedPage = await tool(handler, "fetch", { id: source.id });
+  assert.equal(revisedPage.title, "Revised collection title");
+  assert.equal(revisedPage.url, source.url);
+  assert.equal((await tool(handler, "source_search", { query: "revised collection" })).records[0].id, source.id);
+  const corrected = (await tool(handler, "state_history", { year: 2004, place: "NJ" })).records[0];
+  assert.match(corrected.text, /275 people/);
 
   current = publish({ withdrawn: true });
   assert.equal((await tool(handler, "fetch", { id })).found, false);
@@ -248,18 +299,20 @@ test("A partial publication is retried and inconsistent citations are never retu
   const changed = publish({ cite: "https://www.loc.gov/item/new-citation/" });
   const id = archiveOrigin + "/year/2004/#milestone-2004-sample";
   let manifestReads = 0;
+  let dataFiles = old;
   const inconsistent = createHandler(async (input) => {
     const path = new URL(input).pathname;
     if (path === "/archive-release.json") {
       manifestReads += 1;
       return changed.respond(path);
     }
-    return old.respond(path);
+    return dataFiles.respond(path);
   });
   const failed = await tool(inconsistent, "fetch", { id });
   assert.equal(manifestReads, 2);
   assert.equal(failed.isError, true);
   assert.ok(!failed.citations);
-  const recovered = await tool(createHandler(async (input) => changed.respond(new URL(input).pathname)), "fetch", { id });
+  dataFiles = changed;
+  const recovered = await tool(inconsistent, "fetch", { id });
   assert.match(recovered.citations[0].url, /new-citation/);
 });

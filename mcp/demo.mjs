@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 
-const endpoint = process.argv[2] ?? "https://immigration-history-mcp.robeys-atlas.workers.dev/mcp";
+const endpoint = process.argv[2] ?? "https://mcp.americanimmigrationhistory.wiki/mcp";
 const version = "2025-11-25";
 let sequence = 0;
 
@@ -66,4 +66,4 @@ await call("coverage", { year: 1521, place: "ID", topic: "Idaho" });
 await call("source_search", { query: "Idaho" });
 await call("source_search", { query: "Ellis Island" });
 await call("fetch", { id: "https://example.com/private-research" }, true);
-console.log("Verified all ten tools using an independent anonymous MCP client.");
+console.log(JSON.stringify({ verified: true, message: "All ten tools verified using an independent anonymous MCP client." }));

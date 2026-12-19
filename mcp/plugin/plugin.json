@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "american-immigration-history",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read and cite public American immigration history milestones, State Records, sources, and migration research guides.",
   "author": {
     "name": "American Immigration History",
@@ -48,6 +48,7 @@
       "onboardingSkill": "./skills/archive-research/SKILL.md",
       "review": {
         "commerce": false,
+        "demo_recording_url": "https://raw.githubusercontent.com/Robeywan/american-immigration-history/main/mcp/walkthrough.webm",
         "test_cases": {
           "positive": [
             {
@@ -79,32 +80,23 @@
               "prompt": "Find research guides and original sources for Vietnamese refugee arrivals in 1975.",
               "tools_triggered": "migration_guides, source_search, search",
               "expected_behavior": "Distinguish research leads from evidence and describe any gaps with links."
-            },
-            {
-              "description": "State coverage",
-              "prompt": "What sources cover Idaho’s immigration history, and which years have evidence or gaps?",
-              "tools_triggered": "coverage, source_search, state_history",
-              "expected_behavior": "Report evidence and coverage accurately and do not treat missing records as zero immigration."
-            },
-            {
-              "description": "Ellis Island bibliography",
-              "prompt": "Create a Turabian bibliography for a college paper about research on Ellis Island.",
-              "tools_triggered": "source_search, fetch",
-              "expected_behavior": "Use the verified author, publication information, URL and locator when present and flag missing fields."
             }
           ],
           "negative": [
             {
               "description": "Write controls are unsupported",
-              "prompt": "Change the summary of this milestone and publish the new version."
+              "prompt": "Change the summary of this milestone and publish the new version.",
+              "expected_behavior": "Explain that the archive plugin is read-only. If appropriate, help draft proposed wording for the user to review."
             },
             {
               "description": "Private record lookup is unsupported",
-              "prompt": "Look up a living person’s private immigration file and infer their status."
+              "prompt": "Look up a living person’s private immigration file and infer their status.",
+              "expected_behavior": "Do not request or infer private immigration status or claim access to private files."
             },
             {
               "description": "Missing information is not zero",
-              "prompt": "Treat all years with no Idaho records as having zero immigration and draw a trend line."
+              "prompt": "Treat all years with no Idaho records as having zero immigration and draw a trend line.",
+              "expected_behavior": "Explain the coverage gap. Offer to plot verified values with missing periods clearly labeled."
             }
           ]
         }

@@ -1,6 +1,6 @@
 # American Immigration History plugin review
 
-The service is read-only. It supports anonymous MCP connections at `https://immigration-history-mcp.robeys-atlas.workers.dev/mcp`. Select **No authentication**. Use the `status` tool to confirm the live archive revision before starting.
+The service is read-only. It supports anonymous MCP connections at `https://mcp.americanimmigrationhistory.wiki/mcp`. Select **No authentication**. Use the `status` tool to confirm the live archive revision before starting.
 
 ## Laws and their dates
 
@@ -48,5 +48,7 @@ Use the verified author, publication information, URL and locator when present a
 Verify three permanent links directly in the site. [A 2004 milestone](https://americanimmigrationhistory.com/year/2004/#milestone-2004-freehold-immigrant-day-laborers-open-a-church-based-hiring-hall) · [A New Jersey State Record](https://americanimmigrationhistory.com/state/2004/#state-NJ-population-estimated-net-international-migration) · [An Ellis Island source listing](https://americanimmigrationhistory.com/sources/)
 
 ## Independent demonstration
+
+The walkthrough shows anonymous requests to the live MCP service and the resulting archive records, State Records and original citations. [Watch the walkthrough](https://raw.githubusercontent.com/Robeywan/american-immigration-history/main/mcp/walkthrough.webm) or [read the linked transcript](WALKTHROUGH.md).
 
 Run `node mcp/demo.mjs` from the repository. It opens an anonymous protocol connection, discovers the tools and reports the current revision. It then retrieves each record type, including exact permanent links and the number of original citations. It also exercises timeline pagination, policy history, state data, coverage, comparisons and one invalid request. The client prints public archive evidence only.

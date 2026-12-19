@@ -6,7 +6,7 @@ import {
 const identity = {
   name: "american-immigration-history",
   title: "American Immigration History",
-  version: "1.0.0",
+  version: "1.0.1",
   websiteUrl: "https://americanimmigrationhistory.com/",
 };
 const instructions = [
@@ -166,6 +166,11 @@ export function createHandler(fetcher = fetch) {
       "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store",
       "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer",
     });
+    if (req.method === "GET" && url.protocol === "https:" && url.hostname === "mcp.americanimmigrationhistory.wiki"
+        && url.pathname === "/.well-known/openai-apps-challenge" && env.OPENAI_APPS_CHALLENGE) {
+      headers.set("Content-Type", "text/plain; charset=utf-8");
+      return new Response(env.OPENAI_APPS_CHALLENGE, { headers });
+    }
     const fail = (code, message, statusCode, id) => reply({ id, error: { code, message }, statusCode, headers });
     const origin = req.headers.get("origin");
     if (origin) {
@@ -198,24 +203,32 @@ export function createHandler(fetcher = fetch) {
     }
 
     const version = req.headers.get("MCP-Protocol-Version");
+    const versionInBody = message.params?._meta?.["io.modelcontextprotocol/protocolVersion"];
+    const modern = version === versions[0] || versionInBody === versions[0];
     if (version && !versions.includes(version)) return fail(-32600, "Unsupported MCP protocol version.", 400, id);
-    if (version === versions[0] && (req.headers.get("Mcp-Method") !== message.method
-        || (message.method === "tools/call" && req.headers.get("Mcp-Name") !== message.params?.name))) {
-      return fail(-32600, "Mcp-Method and Mcp-Name must match the request.", 400, id);
-    }
     if (id === undefined) return new Response(null, { status: 202, headers });
+    if (modern && (version !== versionInBody || req.headers.get("Mcp-Method") !== message.method
+        || (message.method === "tools/call" && req.headers.get("Mcp-Name") !== message.params?.name))) {
+      return fail(-32020, "MCP request headers must match the request metadata and operation.", 400, id);
+    }
     if (version) headers.set("MCP-Protocol-Version", version);
+    const succeed = (result) => reply({ id, headers, result: modern ? { resultType: "complete", ...result } : result });
     const capabilities = { tools: { listChanged: false } };
-    if (message.method === "initialize") {
+    if (message.method === "initialize" && !modern) {
       const requested = message.params?.protocolVersion;
       const legacy = versions.slice(1);
-      return reply({ id, headers, result: {
+      return succeed({
         protocolVersion: legacy.includes(requested) ? requested : legacy[0], serverInfo: identity, capabilities, instructions,
-      } });
+      });
     }
-    if (message.method === "server/discover") return reply({ id, headers, result: { serverInfo: identity, capabilities, instructions } });
-    if (message.method === "ping") return reply({ id, headers, result: {} });
-    if (message.method === "tools/list") return reply({ id, headers, result: { tools: definitions.map(({ spec }) => spec) } });
+    if (message.method === "server/discover" && modern) {
+      return succeed({
+        supportedVersions: [...versions], capabilities, instructions,
+        _meta: { "io.modelcontextprotocol/serverInfo": identity },
+      });
+    }
+    if (message.method === "ping") return succeed({});
+    if (message.method === "tools/list") return succeed({ tools: definitions.map(({ spec }) => spec) });
     if (message.method !== "tools/call") return fail(-32601, "This server provides public research tools.", 200, id);
     const tool = toolMap.get(message.params?.name);
     if (!tool) return fail(-32602, "Choose a published research tool.", 200, id);
@@ -232,14 +245,14 @@ export function createHandler(fetcher = fetch) {
     try {
       validate(tool.spec.inputSchema, args, "arguments");
       const found = await withArchive(fetcher, (archive) => tool.handler(archive, args));
-      return reply({ id, headers, result: toolResult(found) });
+      return succeed(toolResult(found));
     } catch (error) {
-      if (error instanceof RangeError) return reply({ id, headers, result: toolResult({ error: error.message }, true) });
+      if (error instanceof RangeError) return succeed(toolResult({ error: error.message }, true));
       const availability = error instanceof ArchiveUnavailable
         ? { error: "The archive is publishing or temporarily unavailable. No verified result can be returned yet.", stale: null,
           checkedAt: new Date().toISOString() }
         : { error: "The archive could not complete this lookup. Try again or use its public indexes." };
-      return reply({ id, headers, result: toolResult(availability, true) });
+      return succeed(toolResult(availability, true));
     }
   };
 }
