@@ -75,6 +75,7 @@ function writeSearchIndex(output, archive, stateIndex, sourceIndex) {
   for (const [path, contents] of files) writeFileSync(join(current, path), contents);
   writeFileSync(join(directory, "index.json"), JSON.stringify({ revision, counts }) + "\n");
   console.log("Indexed " + documents.length.toLocaleString("en-US") + " public archive entries for search.");
+  return { revision, counts };
 }
 
 module.exports = { writeSearchIndex };

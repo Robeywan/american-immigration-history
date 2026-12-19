@@ -101,7 +101,7 @@ test("All milestone links, explanations, citations, and State Record links are p
 });
 
 test("Only release files are published, and the app shell can be cached", () => {
-  for (const sensitivePath of ["AGENTS.md", "scripts", "research", ".git", ".github", "node_modules"]) {
+  for (const sensitivePath of ["AGENTS.md", "scripts", "research", "mcp", ".wcag", ".git", ".github", "node_modules"]) {
     assert.ok(!existsSync(join(build, sensitivePath)), sensitivePath + " must stay out of the site artifact");
   }
   const worker = read("service-worker.js");

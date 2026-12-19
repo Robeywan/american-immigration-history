@@ -1,4 +1,5 @@
 const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
 const { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } = require("node:fs");
 const { join, resolve } = require("node:path");
 
@@ -317,7 +318,13 @@ function build(source, output, archive, stateIndex, sourceIndex) {
   copyPublicFiles(source, output, archive);
 
   const write = (file, contents) => writeFileSync(join(output, file), contents);
-  const writeJson = (file, data) => write(file, JSON.stringify(data, null, 2) + "\n");
+  const publicData = {};
+  const digest = (text) => createHash("sha256").update(text).digest("hex");
+  const writeJson = (file, data) => {
+    const contents = JSON.stringify(data, null, 2) + "\n";
+    write(file, contents);
+    publicData["/" + file] = digest(contents);
+  };
   const urls = [];
   const page = (path, view, meta, options = {}) => {
     const folder = path.slice(1);
@@ -339,6 +346,7 @@ function build(source, output, archive, stateIndex, sourceIndex) {
   writeJson("year/index.json", { url: origin + directoryUrl, eras: archive.eras, years: indexYears });
 
   const stateYears = [];
+  const coverageByPlace = new Map();
   page("/state/", "state", statePageMetadata(stateIndex, "/state/"));
   for (const [year, collection] of stateIndex.collections) {
     const path = stateIndex.stateUrl(year);
@@ -346,8 +354,13 @@ function build(source, output, archive, stateIndex, sourceIndex) {
     writeJson(path.slice(1) + "records.json", collection);
     stateYears.push({ year, url: collection.url, data: collection.url + "records.json",
       entries: collection.count, placesWithRecords: collection.placesWithRecords });
+    for (const { code, name, count } of collection.records) {
+      if (!coverageByPlace.has(code)) coverageByPlace.set(code, { name, yearsWithRecords: [] });
+      if (count) coverageByPlace.get(code).yearsWithRecords.push(year);
+    }
   }
   writeJson("state/index.json", { url: origin + "/state/", years: stateYears });
+  writeJson("state/coverage.json", { places: Object.fromEntries(coverageByPlace) });
 
   for (const listing of sourceIndex.pages) {
     page(listing.path, "sources", sourcePageMetadata(sourceIndex, listing.path, listing), { listing });
@@ -364,7 +377,9 @@ function build(source, output, archive, stateIndex, sourceIndex) {
     guides: sourceIndex.guides.map((guide) => ({ ...guide, url: origin + guide.url })),
   });
   write("sources/source-register.csv", sourceCsv(sourceIndex));
-  writeSearchIndex(output, archive, stateIndex, sourceIndex);
+  const search = writeSearchIndex(output, archive, stateIndex, sourceIndex);
+  const release = { format: 1, search, publicData };
+  write("archive-release.json", JSON.stringify({ ...release, revision: digest(JSON.stringify(release)) }) + "\n");
 
   const about = archivePage("/about/", "About the Project | " + siteName,
     "Learn about the scope, research methods, and organization of the American Immigration History archive.", "AboutPage");

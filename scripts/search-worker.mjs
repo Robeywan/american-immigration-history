@@ -83,7 +83,7 @@ function kindBounds(counts, kind) {
   return [0, offset];
 }
 
-async function findRecords(terms, kind, requestedPage, read) {
+export async function findRecords(terms, kind, requestedPage, read, limit = pageSize) {
   const { revision, counts } = await read(indexRoot + "index.json");
   if (!/^[a-f0-9]{20}$/.test(revision ?? "") || !kindOrder.every((name) => Number.isSafeInteger(counts?.[name]) && counts[name] >= 0)) {
     throw new Error("Invalid public search catalogue.");
@@ -93,10 +93,10 @@ async function findRecords(terms, kind, requestedPage, read) {
   const termIndex = new Map(await Promise.all(buckets.map(async (bucket) => [bucket, await read(path + "terms/" + bucket + ".json")])));
   const lists = terms.map((term) => matchTerm(termIndex.get(termBucket(term)), term));
   const matchedIds = lists.some((list) => list.length === 0) ? [] : findMatches(lists, ...kindBounds(counts, kind));
-  const pages = Math.max(1, Math.ceil(matchedIds.length / pageSize));
+  const pages = Math.max(1, Math.ceil(matchedIds.length / limit));
   const page = Math.min(pages, requestedPage);
-  const offset = (page - 1) * pageSize;
-  const selectedIds = matchedIds.slice(offset, offset + pageSize);
+  const offset = (page - 1) * limit;
+  const selectedIds = matchedIds.slice(offset, offset + limit);
   const chunkOf = (id) => Math.floor(id / recordChunkSize);
   const chunks = [...new Set(selectedIds.map(chunkOf))];
   const recordsByChunk = new Map(await Promise.all(chunks.map(async (chunk) => [chunk, await read(path + "records/" + chunk + ".json")])));

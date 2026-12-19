@@ -31,6 +31,7 @@ jobs:
           node scripts/test-yearly-index.cjs . _site
           node scripts/test-record-access.cjs . _site
           node scripts/test-search.cjs _site
+          node mcp/test.mjs _site
       - name: Install browser test dependencies
         run: |
           npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright@1.66.1 @axe-core/playwright@4.14.1 axe-core@4.14.1
