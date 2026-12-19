@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "american-immigration-history",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Read and cite public American immigration history milestones, State Records, sources, and migration research guides.",
   "author": {
     "name": "American Immigration History",
@@ -23,7 +23,7 @@
         "shortDescription": "Find and cite archive records",
         "longDescription": "Find sourced American immigration milestones, State Records, policy history, and migration research guides. Open permanent records and original sources for historical timelines, lesson plans, comparisons, and bibliographies.",
         "developerName": "American Immigration History",
-        "category": "Productivity",
+        "category": "Education & Research",
         "capabilities": [
           "Search historical records",
           "Cite original sources",
