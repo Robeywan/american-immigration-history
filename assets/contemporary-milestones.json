@@ -301,6 +301,60 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "immigration-appeals-board-weighs-the-validity-of-a-relative-adoption",
+      "when": "February 23, 1990",
+      "title": "Immigration appeals board weighs the validity of a relative adoption",
+      "summary": "In Matter of Marquez, the board looked beyond an adoption decree to establish whether a child qualified as an adopted relative under immigration law. It explained why a bona fide parental relationship mattered when a family petition relied on an adoption by a close relative.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3129",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3129.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-reviews-how-the-united-states-processed-soviet-refugee-applications",
+      "when": "May 9, 1990",
+      "title": "GAO reviews how the United States processed Soviet refugee applications",
+      "summary": "Federal auditors examined how the State Department and the Immigration and Naturalization Service implemented the Lautenberg Amendment for refugees from the Soviet Union. They urged INS supervisors to check the documentation supporting denials of applications covered by the amendment.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Soviet Refugees: Processing and Admittance to the United States",
+          "url": "https://www.gao.gov/products/nsiad-90-158"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-separates-maryland-jail-custody-from-federal-detention",
+      "when": "September 21, 1990",
+      "title": "Immigration appeals board separates Maryland jail custody from federal detention",
+      "summary": "In Matter of Sanchez, the board held that an immigration judge lacked authority under the regulations then in effect to hold a federal bond hearing while the person remained in Maryland state custody. Filing a federal immigration detainer with Maryland had left physical custody with the state.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3139",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3139.pdf"
+        }
+      ],
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "id": "minnesota-s-international-institute-begins-training-immigrants-for-nursing-assistant-jobs",
+      "when": "1990",
+      "title": "Minnesota’s International Institute begins training immigrants for nursing-assistant jobs",
+      "summary": "The International Institute of Minnesota started a nursing-assistant training program to help participants find better employment. The program shows how a refugee and immigrant service agency connected people with an occupational pathway after arrival.",
+      "sources": [
+        {
+          "title": "Minnesota Historical Society, International Institute of Minnesota",
+          "url": "https://www.mnhs.org/mnopedia/search/index/group/international-institute-minnesota"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
     }
   ],
   "1991": [
@@ -640,6 +694,30 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-addresses-bona-fide-marriages-formed-during-immigration-proceedings",
+      "when": "January 10, 1991",
+      "title": "Appeals board addresses bona fide marriages formed during immigration proceedings",
+      "summary": "In Matter of Fuentes, the board ruled that a marriage entered after proceedings began could support a visa petition if the required evidence showed the couple married in good faith. It also identified when issuance of the charging paperwork started proceedings for that provision.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3140",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3140.pdf"
+        }
+      ]
+    },
+    {
+      "id": "senate-holds-its-consultation-on-refugee-admissions-for-fiscal-1992",
+      "when": "September 24, 1991",
+      "title": "Senate holds its consultation on refugee admissions for fiscal 1992",
+      "summary": "The Senate Judiciary Committee heard from the State Department, the Immigration and Naturalization Service, and the Office of Refugee Resettlement. The hearing documented congressional consultation before the president set refugee admissions for the following fiscal year.",
+      "sources": [
+        {
+          "title": "U.S. Senate Judiciary Committee, hearing record and witness list",
+          "url": "https://www.judiciary.senate.gov/committee-activity/hearings/us-refugee-programs-for-1992-annual-refugee-consultations"
+        }
+      ]
     }
   ],
   "1992": [
@@ -977,6 +1055,30 @@
         {
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
+        }
+      ]
+    },
+    {
+      "id": "federal-auditors-document-barriers-in-amerasian-resettlement-from-vietnam",
+      "when": "November 16, 1992",
+      "title": "Federal auditors document barriers in Amerasian resettlement from Vietnam",
+      "summary": "The review of the Amerasian Homecoming Act found that many eligible people and relatives had been processed. It also identified costs for applicants trying to reach interviews and uncertainty about continued registration in Vietnam.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Amerasian Resettlement, PEMD-93-10R",
+          "url": "https://www.gao.gov/products/pemd-93-10r"
+        }
+      ]
+    },
+    {
+      "id": "gao-studies-nonimmigrant-employment-in-h-1-and-l-1-categories",
+      "when": "April 28, 1992",
+      "title": "GAO studies nonimmigrant employment in H-1 and L-1 categories",
+      "summary": "Federal auditors examined temporary employment through the H-1 specialty category and the L-1 intracompany transfer category. They drew attention to the limits of data on workers and employers as Congress assessed the effects of temporary worker programs.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration and the Labor Market, PEMD-92-17",
+          "url": "https://www.gao.gov/products/pemd-92-17"
         }
       ]
     }
@@ -1422,6 +1524,69 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-limits-immigration-sponsorship-through-an-adopted-child-s-birth-family",
+      "when": "September 29, 1993",
+      "title": "Appeals board limits immigration sponsorship through an adopted child’s birth family",
+      "summary": "In Matter of Li, the board concluded that an adoption recognized by federal immigration law ended the birth-parent relationship for the sponsorship question in that case. The same legal relationship prevented the adopted person from sponsoring a birth sibling through their shared parent.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3207",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3207.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-reports-gaps-in-federal-and-state-estimates-of-immigration-related-program-costs",
+      "when": "September 29, 1993",
+      "title": "GAO reports gaps in federal and state estimates of immigration-related program costs",
+      "summary": "In testimony to Congress, federal auditors found major gaps in cost data across public programs and states. The testimony explained why available spending figures on selected programs could not establish a national total or a full fiscal impact.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Benefits for Illegal Aliens, T-HRD-93-33",
+          "url": "https://www.gao.gov/products/t-hrd-93-33"
+        }
+      ]
+    },
+    {
+      "id": "minnesota-resettles-refugees-displaced-by-civil-wars-in-bosnia-liberia-and-somalia",
+      "when": "1993",
+      "title": "Minnesota resettles refugees displaced by civil wars in Bosnia, Liberia and Somalia",
+      "summary": "The Minnesota Historical Society places arrivals from all three conflicts in the state’s 1993 resettlement history. The new arrivals marked a shift toward serving people displaced by a wider range of conflicts.",
+      "sources": [
+        {
+          "title": "Minnesota Historical Society, International Institute of Minnesota",
+          "url": "https://www.mnhs.org/mnopedia/search/index/group/international-institute-minnesota"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "appeals-board-grants-asylum-to-a-haitian-church-activist",
+      "when": "May 25, 1993",
+      "title": "Appeals board grants asylum to a Haitian church activist",
+      "summary": "In Matter of D-V-, the board found that soldiers had targeted an activist for her political and religious work. Its decision recognized that sexual violence can constitute persecution when the harm is connected to a protected ground.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3252",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3252.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-examines-the-federal-response-to-migrant-smuggling-by-organized-networks",
+      "when": "June 30, 1993",
+      "title": "GAO examines the federal response to migrant smuggling by organized networks",
+      "summary": "Federal auditors testified on the administration’s 1993 enforcement plan and its effect on Immigration and Naturalization Service operations. The testimony identified detention, removal and case-processing limits that the plan left unresolved.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration Enforcement testimony, T-GGD-93-39",
+          "url": "https://www.gao.gov/products/t-ggd-93-39"
+        }
+      ]
     }
   ],
   "1994": [
@@ -1820,6 +1985,49 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-applies-guyanese-family-law-to-a-u-s-visa-petition",
+      "when": "February 9, 1994",
+      "title": "Appeals board applies Guyanese family law to a U.S. visa petition",
+      "summary": "In Matter of Goorahoo, the board concluded that a son could qualify under the family preference provision despite his parents’ unmarried status. Its reading of Guyanese law was later reconsidered in Matter of Rowe in 2006.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3216",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3216.pdf"
+        },
+        {
+          "title": "Board of Immigration Appeals, Matter of Rowe",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3536.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-requires-counsel-to-disclose-disciplinary-restrictions",
+      "when": "June 22, 1994",
+      "title": "Immigration appeals board requires counsel to disclose disciplinary restrictions",
+      "summary": "In Matter of Sparrow, the board held that attorneys signing an immigration appearance form had to disclose relevant disciplinary action from other jurisdictions. The decision explained why a lawyer’s membership in one bar could not by itself establish eligibility to appear.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3237",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3237.pdf"
+        }
+      ]
+    },
+    {
+      "id": "refugee-family-services-begins-as-a-program-in-atlanta",
+      "when": "1994",
+      "title": "Refugee Family Services begins as a program in Atlanta",
+      "summary": "Save the Children introduced Refugee Family Services in Atlanta. The program focused on longer-term needs and developed services for women and young people as well as opportunities for refugees to participate in civic life.",
+      "sources": [
+        {
+          "title": "New American Pathways, organizational history",
+          "url": "https://newamericanpathways.org/about/"
+        }
+      ],
+      "states": [
+        "GA"
       ]
     }
   ],
@@ -2250,6 +2458,60 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-an-ended-marriage-in-a-joint-residence-petition",
+      "when": "January 10, 1995",
+      "title": "Appeals board considers an ended marriage in a joint residence petition",
+      "summary": "In Matter of Tee, the board held that a couple’s joint petition to remove conditions on residence could not be approved through that procedure once their marriage had ended. The question concerned the joint petition provision of the marriage-based immigration law.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3240",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3240.pdf"
+        }
+      ]
+    },
+    {
+      "id": "federal-resettlement-rule-revises-how-refugees-can-receive-employment-and-medical-assistance",
+      "when": "June 28, 1995",
+      "title": "Federal resettlement rule revises how refugees can receive employment and medical assistance",
+      "summary": "The Office of Refugee Resettlement revised rules for employment services, medical assistance and state funding. One change let refugees who took jobs keep medical assistance for the rest of their eligibility period, with other insurance payments taken into account.",
+      "sources": [
+        {
+          "title": "Federal Register, Refugee Resettlement Program final rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1995-06-28/html/95-15701.htm"
+        }
+      ]
+    },
+    {
+      "id": "a-lao-refugee-association-establishes-a-resettlement-service-in-columbus",
+      "when": "1995",
+      "title": "A Lao refugee association establishes a resettlement service in Columbus",
+      "summary": "The Buddhamamaka Society established Community Refugee and Immigration Services after two local resettlement offices closed. A grant from the Columbus Foundation and a Franklin County contract helped fund its first services.",
+      "sources": [
+        {
+          "title": "Community Refugee and Immigration Services, organizational history",
+          "url": "https://www.crisohio.org/about"
+        }
+      ],
+      "states": [
+        "OH"
+      ]
+    },
+    {
+      "id": "kentucky-refugee-ministries-is-selected-to-serve-haitian-and-cuban-arrivals",
+      "when": "1995",
+      "title": "Kentucky Refugee Ministries is selected to serve Haitian and Cuban arrivals",
+      "summary": "Kentucky Refugee Ministries records that it was selected to resettle Haitian and Cuban cases in 1995. The designation brought a local organization in Louisville into the resettlement of people arriving from the Caribbean.",
+      "sources": [
+        {
+          "title": "Kentucky Refugee Ministries, Resettlement History",
+          "url": "https://kyrm.org/about/resettlement-history/"
+        }
+      ],
+      "states": [
+        "KY"
       ]
     }
   ],
@@ -2705,6 +2967,60 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-a-custody-hearing-for-a-visa-waiver-program-entrant",
+      "when": "January 17, 1996",
+      "title": "Appeals board considers a custody hearing for a Visa Waiver Program entrant",
+      "summary": "In its amended Matter of Gallardo decision, the board held that admission under the pilot program did not itself foreclose a bond hearing after INS issued the charging notice and the person sought protection. The decision interpreted the procedure as it existed in 1996.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3263",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3263.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-explains-the-evidence-threshold-for-reopening-proceedings",
+      "when": "June 14, 1996",
+      "title": "Appeals board explains the evidence threshold for reopening proceedings",
+      "summary": "Matter of L-O-G- explained that new and existing facts could justify reopening when they showed a reasonable likelihood of success. The board distinguished allowing a hearing to develop the record from proving the underlying request conclusively.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3281",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3281.pdf"
+        }
+      ]
+    },
+    {
+      "id": "refugee-resettlement-partners-establish-a-new-agency-in-boise",
+      "when": "1996",
+      "title": "Refugee resettlement partners establish a new agency in Boise",
+      "summary": "Mountain States Group, Episcopal Migration Ministries and Idaho’s Episcopal diocese created the Mountain State Refugee Resettlement Program. The program initially served a small number of people, primarily refugees from the former Yugoslavia.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "minnesota-immigration-legal-aid-program-becomes-an-independent-nonprofit",
+      "when": "1996",
+      "title": "Minnesota immigration legal aid program becomes an independent nonprofit",
+      "summary": "Oficina Legal separated from Southern Minnesota Regional Legal Services after federal restrictions affected legal aid offices. The organization later took the name Immigrant Law Center of Minnesota as its clients’ backgrounds broadened.",
+      "sources": [
+        {
+          "title": "Immigrant Law Center of Minnesota, Mission and History",
+          "url": "https://www.ilcm.org/mission-history"
+        }
+      ],
+      "states": [
+        "MN"
       ]
     }
   ],
@@ -3178,6 +3494,73 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-examines-political-motive-in-an-asylum-claim-involving-extortion",
+      "when": "February 20, 1997",
+      "title": "Appeals board examines political motive in an asylum claim involving extortion",
+      "summary": "Matter of T-M-B- explained that an asylum applicant could establish a persecutor’s motive through evidence supporting a reasonable inference. The board denied the claim before it because the record pointed to a financial motive for the extortion.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3307",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3307.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-separates-asylum-office-and-immigration-judge-authority",
+      "when": "March 13, 1997",
+      "title": "Appeals board separates asylum office and immigration judge authority",
+      "summary": "Matter of P-L-P- addressed which office could hear an asylum application under the regulations then in effect. The board concluded that service of the charging notice transferred authority to the immigration judge, even when the asylum application came earlier.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3314",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3314.pdf"
+        }
+      ]
+    },
+    {
+      "id": "federal-auditors-report-uneven-immigration-application-processing-among-ins-offices",
+      "when": "May 20, 1997",
+      "title": "Federal auditors report uneven immigration application processing among INS offices",
+      "summary": "GAO compared how Immigration and Naturalization Service field units handled selected applications. The report examined differences in processing steps and workloads among offices administering the same national programs.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Alien Applications, GGD-97-47",
+          "url": "https://www.gao.gov/products/ggd-97-47"
+        }
+      ]
+    },
+    {
+      "id": "city-university-of-new-york-starts-its-immigration-legal-assistance-program",
+      "when": "1997",
+      "title": "City University of New York starts its immigration legal assistance program",
+      "summary": "CUNY’s Citizenship and Immigration Project began by helping students complete naturalization applications. The university-based program, now called Citizenship Now!, expanded to provide free legal assistance to New Yorkers beyond its campuses.",
+      "sources": [
+        {
+          "title": "City University of New York, Citizenship Now! About Us",
+          "url": "https://www.cuny.edu/about/administration/offices/communications-marketing/citizenship-now/about/"
+        },
+        {
+          "title": "City University of New York, chancellor’s account of the 1997 launch",
+          "url": "https://www.cuny.edu/about/chancellor/letters/07-20-22-thank-you-allan-wernick/"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "tahirih-justice-center-begins-serving-immigrant-survivors-of-gender-based-violence",
+      "when": "1997",
+      "title": "Tahirih Justice Center begins serving immigrant survivors of gender-based violence",
+      "summary": "Layli Miller-Muro founded Tahirih after working on an asylum case involving gender-based persecution. The organization developed legal and social services for immigrant survivors who faced overlapping safety and immigration concerns.",
+      "sources": [
+        {
+          "title": "Tahirih Justice Center, About Us",
+          "url": "https://www.tahirih.org/about-us/"
+        }
+      ]
     }
   ],
   "1998": [
@@ -3578,6 +3961,45 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-addresses-corroboration-in-an-asylum-case-involving-a-refugee-camp",
+      "when": "March 13, 1998",
+      "title": "Appeals board addresses corroboration in an asylum case involving a refugee camp",
+      "summary": "In Matter of M-D-, the board concluded that a claimant had not met the burden of proof after failing to provide evidence the board expected to be reasonably available. It identified identity, nationality and the asserted connection to a refugee camp as disputed parts of the record.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3339",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol21/3339.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-the-effect-of-advance-parole-on-a-returning-asylum-applicant",
+      "when": "July 9, 1998",
+      "title": "Appeals board considers the effect of advance parole on a returning asylum applicant",
+      "summary": "In Matter of G-A-C-, the board addressed an applicant who left with prior permission and returned on parole while an asylum claim was pending. It upheld use of the exclusion procedure then in place after the immigration agency denied the application.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3354",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3354.pdf"
+        }
+      ]
+    },
+    {
+      "id": "boise-s-resettlement-program-begins-a-matching-grant-program",
+      "when": "1998",
+      "title": "Boise’s resettlement program begins a matching-grant program",
+      "summary": "The Mountain State Refugee Resettlement Program began its Match Grant effort as the number of people it served grew. The change shows how a new local resettlement provider expanded beyond its initial caseload.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
       ]
     }
   ],
@@ -4040,6 +4462,72 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-allows-a-changed-country-conditions-claim-to-proceed-after-a-missed-hearing",
+      "when": "July 23, 1999",
+      "title": "Appeals board allows a changed-country-conditions claim to proceed after a missed hearing",
+      "summary": "Matter of A-N- & R-M-N- addressed reopening an earlier exclusion case to seek asylum. The board ruled that a showing of materially changed conditions could support reopening under the general requirements without also proving a reasonable cause for missing the earlier hearing.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3406",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3406.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-clarifies-how-children-can-accompany-a-surviving-spouse",
+      "when": "December 1, 1999",
+      "title": "Appeals board clarifies how children can accompany a surviving spouse",
+      "summary": "In Matter of Minkova, the board explained how a child could benefit through a widow or widower’s immigration petition. It distinguished the child’s derivative classification from a separate petition filed directly for the child.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3421",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3421.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-assesses-workplace-verification-and-enforcement-after-the-1986-reform-law",
+      "when": "April 2, 1999",
+      "title": "GAO assesses workplace verification and enforcement after the 1986 reform law",
+      "summary": "Auditors reviewed how immigration and labor agencies tried to enforce restrictions on unauthorized employment. The report evaluated the work eligibility paperwork system, pilot verification programs and coordination with labor offices.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, workplace immigration enforcement, GGD-99-33",
+          "url": "https://www.gao.gov/products/ggd-99-33"
+        }
+      ]
+    },
+    {
+      "id": "idaho-resettlement-program-takes-the-name-agency-for-new-americans",
+      "when": "1999",
+      "title": "Idaho resettlement program takes the name Agency for New Americans",
+      "summary": "The Mountain State Refugee Resettlement Program changed its name as its staff and services expanded in Boise. Its institutional history describes how a small program became a more established local resettlement provider.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "a-columbus-nonprofit-restores-immigrant-services-on-the-city-s-west-side",
+      "when": "1999",
+      "title": "A Columbus nonprofit restores immigrant services on the city’s west side",
+      "summary": "The City of Columbus and United Way selected Community Refugee and Immigration Services to open a second office in the Hilltop area. The organization also became an independent nonprofit that year while maintaining ties to the Lao refugee association that founded it.",
+      "sources": [
+        {
+          "title": "Community Refugee and Immigration Services, organizational history",
+          "url": "https://www.crisohio.org/about"
+        }
+      ],
+      "states": [
+        "OH"
+      ]
     }
   ],
   "2000": [
@@ -4476,6 +4964,48 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-explains-when-time-in-the-country-stops-counting-toward-relief",
+      "when": "February 23, 2000",
+      "title": "Appeals board explains when time in the country stops counting toward relief",
+      "summary": "In Matter of Mendoza-Sandino, the board applied the stop-time provision to an earlier charging notice. It concluded that additional time in the United States after service of the notice did not count toward the physical-presence requirement in that deportation case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3426",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3426.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-new-york-youthful-offender-findings-from-convictions",
+      "when": "September 12, 2000",
+      "title": "Appeals board distinguishes New York youthful-offender findings from convictions",
+      "summary": "In Matter of Devison, later amended in January 2001, the board compared New York’s youthful-offender procedure with the federal juvenile delinquency framework. It held that the state adjudication at issue did not qualify as a criminal conviction for federal immigration purposes.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3435",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3435.pdf"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "colorado-foundation-starts-a-statewide-immigrant-and-refugee-family-initiative",
+      "when": "2000",
+      "title": "Colorado foundation starts a statewide immigrant and refugee family initiative",
+      "summary": "The Colorado Trust launched the Supporting Immigrant and Refugee Families Initiative. It concentrated grants on organizations helping newcomers adjust and use local services, including programs involving language support.",
+      "sources": [
+        {
+          "title": "The Colorado Trust, Supporting Immigrant and Refugee Families Initiative report",
+          "url": "https://www.coloradotrust.org/wp-content/uploads/2015/03/ImmigrantIntegrationReport4_04.pdf#page=7"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
     }
   ],
   "2001": [
@@ -4810,6 +5340,45 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-weighs-a-citizen-child-s-hardship-in-a-suspension-case",
+      "when": "May 4, 2001",
+      "title": "Appeals board weighs a citizen child’s hardship in a suspension case",
+      "summary": "Matter of Kao and Lin emphasized careful consideration of hardship to a U.S. citizen child when a parent sought suspension of deportation. It illustrates how the earlier extreme-hardship standard applied to an immigrant family’s circumstances.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3446",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3446.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-interprets-the-higher-hardship-standard-for-cancellation-of-removal",
+      "when": "May 4, 2001",
+      "title": "Appeals board interprets the higher hardship standard for cancellation of removal",
+      "summary": "In Matter of Monreal, the board explained the more demanding hardship threshold Congress created for some cancellation cases. It considered whether the harm to a qualifying relative went substantially beyond the consequences families would ordinarily face from removal.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3447",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3447.pdf"
+        }
+      ]
+    },
+    {
+      "id": "a-columbus-nonprofit-becomes-ohio-s-church-world-service-resettlement-affiliate",
+      "when": "2001",
+      "title": "A Columbus nonprofit becomes Ohio’s Church World Service resettlement affiliate",
+      "summary": "Community Refugee and Immigration Services took on reception and placement for refugees arriving from abroad as a Church World Service affiliate. It also opened an office on Columbus’s north side near a growing refugee population.",
+      "sources": [
+        {
+          "title": "Community Refugee and Immigration Services, organizational history",
+          "url": "https://www.crisohio.org/about"
+        }
+      ],
+      "states": [
+        "OH"
       ]
     }
   ],
@@ -5199,6 +5768,57 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-clarifies-when-the-deadline-for-filing-an-appeal-begins",
+      "when": "May 2, 2002",
+      "title": "Appeals board clarifies when the deadline for filing an appeal begins",
+      "summary": "In Matter of Jean, the board measured the appeal period from the final disposition in the immigration case. It also limited the use of its discretionary certification power to exceptional circumstances.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3472",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3472.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-grants-cancellation-in-a-case-involving-a-sole-support-parent",
+      "when": "September 19, 2002",
+      "title": "Appeals board grants cancellation in a case involving a sole-support parent",
+      "summary": "In Matter of Recinas, the board considered the combined effects of limited resources, lack of immediate family in the destination country and a parent’s role as sole provider. It concluded that the circumstances met the hardship threshold for the qualifying children in that case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3479",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3479.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-testifies-on-the-federal-strategy-for-immigration-enforcement-within-the-country",
+      "when": "June 19, 2002",
+      "title": "GAO testifies on the federal strategy for immigration enforcement within the country",
+      "summary": "Federal auditors assessed an INS strategy that addressed workplace enforcement, document fraud, smuggling and other priorities. The testimony provided Congress with a review of how the federal government organized enforcement away from the international border.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration Enforcement, GAO-02-861T",
+          "url": "https://www.gao.gov/products/gao-02-861t"
+        }
+      ]
+    },
+    {
+      "id": "a-boise-agency-records-a-sharp-drop-in-its-own-refugee-arrivals",
+      "when": "2002",
+      "title": "A Boise agency records a sharp drop in its own refugee arrivals",
+      "summary": "Idaho’s Agency for New Americans reported serving 47 arrivals in 2002, down from 153 in 2001, amid interruptions to refugee processing after September 11. Its figures describe the agency’s caseload and do not cover every refugee arriving in Idaho.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
     }
   ],
   "2003": [
@@ -5576,6 +6196,60 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-preserves-a-way-to-raise-claims-of-ineffective-immigration-counsel",
+      "when": "February 12, 2003",
+      "title": "Appeals board preserves a way to raise claims of ineffective immigration counsel",
+      "summary": "In Matter of Assaad, the board considered whether a criminal-law precedent displaced its procedure for raising inadequate representation in immigration proceedings. It retained the immigration framework associated with Matter of Lozada.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3487",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3487.pdf"
+        }
+      ]
+    },
+    {
+      "id": "the-new-immigrant-survey-starts-interviewing-a-national-cohort",
+      "when": "June 2003",
+      "title": "The New Immigrant Survey starts interviewing a national cohort",
+      "summary": "Researchers began the baseline interviews of new lawful permanent residents and members of their families. The longitudinal study recorded employment, education, health and other aspects of settlement that are unavailable in basic admission totals.",
+      "sources": [
+        {
+          "title": "Inter-university Consortium for Political and Social Research, New Immigrant Survey series",
+          "url": "https://www.icpsr.umich.edu/sites/ICPSR/news/introducing-the-new-immigrant-survey-nis-series"
+        }
+      ]
+    },
+    {
+      "id": "a-philadelphia-center-opens-to-help-immigrants-enter-the-region-s-economy",
+      "when": "2003",
+      "title": "A Philadelphia center opens to help immigrants enter the region’s economy",
+      "summary": "The organization now called the Welcoming Center began as the Pennsylvania Immigrant Resource Center. It linked immigrant residents with work and business resources in the Philadelphia area.",
+      "sources": [
+        {
+          "title": "The Welcoming Center, About Us",
+          "url": "https://welcomingcenter.org/about-2/"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "boise-refugee-agency-starts-a-microenterprise-program",
+      "when": "2003",
+      "title": "Boise refugee agency starts a microenterprise program",
+      "summary": "Agency for New Americans launched a program to help refugees develop small businesses. Its history traces the initiative to later economic opportunity programs and records that the agency also began a women’s employment program that year.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
       ]
     }
   ],
@@ -6020,6 +6694,51 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-examines-california-s-stalking-law-in-determining-immigration-consequences",
+      "when": "March 11, 2004",
+      "title": "Appeals board examines California’s stalking law in determining immigration consequences",
+      "summary": "In Matter of Malta, the board considered the specific California stalking provision that applied when a protective order was in effect. Applying the federal definitions used at the time, it classified the offense as a crime of violence for immigration purposes.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3498",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3498.pdf"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "minnesota-s-international-institute-records-more-than-2-300-refugee-resettlements",
+      "when": "2004",
+      "title": "Minnesota’s International Institute records more than 2,300 refugee resettlements",
+      "summary": "The institute reported resettling 2,316 people in Minnesota that year. More than half were Hmong refugees from Wat Tham Krabok in Thailand, according to the Minnesota Historical Society’s account of the institution.",
+      "sources": [
+        {
+          "title": "Minnesota Historical Society, International Institute of Minnesota",
+          "url": "https://www.mnhs.org/mnopedia/search/index/group/international-institute-minnesota"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "a-columbus-resettlement-nonprofit-gains-federal-recognition-to-represent-immigrants",
+      "when": "2004",
+      "title": "A Columbus resettlement nonprofit gains federal recognition to represent immigrants",
+      "summary": "Community Refugee and Immigration Services obtained Board of Immigration Appeals recognition. That designation enabled the nonprofit to represent clients through its authorized staff before federal immigration agencies and in immigration proceedings.",
+      "sources": [
+        {
+          "title": "Community Refugee and Immigration Services, account of its BIA recognition",
+          "url": "https://www.crisohio.org/about"
+        }
+      ],
+      "states": [
+        "OH"
+      ]
     }
   ],
   "2005": [
@@ -6458,6 +7177,57 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-considers-bond-after-a-positive-credible-fear-screening",
+      "when": "May 4, 2005",
+      "title": "Appeals board considers bond after a positive credible-fear screening",
+      "summary": "Matter of X-K- treated a person screened for expedited removal and later placed in regular removal proceedings as eligible for an immigration bond hearing under the rules at issue. The decision addressed what could happen after the initial credible-fear screening.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3510",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3510.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-states-how-it-reinstates-voluntary-departure-time",
+      "when": "May 9, 2005",
+      "title": "Appeals board states how it reinstates voluntary-departure time",
+      "summary": "In Matter of A-M-, the board explained that it would generally reinstate the period for voluntary departure originally granted by the immigration judge. A shorter period required reasons specific to the case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3511",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3511.pdf"
+        }
+      ]
+    },
+    {
+      "id": "indianapolis-organizes-a-study-of-what-newcomers-need",
+      "when": "2005",
+      "title": "Indianapolis organizes a study of what newcomers need",
+      "summary": "Amy Peterson led a research group focused on the needs of immigrants in Indianapolis. The work preceded the Immigrant Welcome Center’s effort to connect newcomers with local services through community volunteers.",
+      "sources": [
+        {
+          "title": "Indiana Historical Society, Indianapolis’s Immigrant Welcome Center",
+          "url": "https://indianahistory.org/wp-content/uploads/Indianapolis-A-City-of-Immigrants.pdf#page=60"
+        }
+      ],
+      "states": [
+        "IN"
+      ]
+    },
+    {
+      "id": "gao-releases-a-review-of-the-uscis-benefits-backlog-and-decision-quality",
+      "when": "December 21, 2005",
+      "title": "GAO releases a review of the USCIS benefits backlog and decision quality",
+      "summary": "The report examined the backlog of immigration applications and how the agency reviewed the quality of its decisions. Federal auditors recommended clearer measures for tracking the work and changes in adjudication quality.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration Benefits, GAO-06-20",
+          "url": "https://www.gao.gov/products/gao-06-20"
+        }
+      ]
     }
   ],
   "2006": [
@@ -6883,6 +7653,49 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-explains-when-a-judge-may-reopen-a-hearing-after-background-checks",
+      "when": "February 23, 2006",
+      "title": "Appeals board explains when a judge may reopen a hearing after background checks",
+      "summary": "In Matter of Alcantara-Perez, the board considered a case sent back to an immigration judge for security and background checks. When the checks produced new information relevant to eligibility, the judge could decide whether another hearing was needed.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3526",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3526.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-revisits-the-effect-of-guyanese-family-law-on-citizenship",
+      "when": "June 29, 2006",
+      "title": "Appeals board revisits the effect of Guyanese family law on citizenship",
+      "summary": "In Matter of Rowe, the board overturned its 1994 reading of Guyanese family law. It held that paternity in the case had not been established by the method specified in the citizenship law, which affected whether the claimant could derive citizenship from a parent.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3536",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3536.pdf"
+        },
+        {
+          "title": "Board of Immigration Appeals, Matter of Goorahoo",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol20/3216.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kentucky-refugee-ministries-opens-a-family-center-in-louisville",
+      "when": "2006",
+      "title": "Kentucky Refugee Ministries opens a Family Center in Louisville",
+      "summary": "The Louisville resettlement agency added a Family Center to its local operations. Its organizational timeline places the opening sixteen years after the nonprofit began welcoming refugees to the city.",
+      "sources": [
+        {
+          "title": "Kentucky Refugee Ministries, Resettlement History",
+          "url": "https://kyrm.org/about/resettlement-history/"
+        }
+      ],
+      "states": [
+        "KY"
+      ]
     }
   ],
   "2007": [
@@ -7244,6 +8057,33 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-explains-how-coercion-can-establish-persecution-in-reproductive-asylum-cases",
+      "when": "May 9, 2007",
+      "title": "Appeals board explains how coercion can establish persecution in reproductive asylum cases",
+      "summary": "In Matter of T-Z-, the board analyzed when threats for refusing an abortion could make the procedure forced. It also explained that severe economic deprivation or similar nonphysical harm could count as persecution in appropriate circumstances.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3564",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3564.pdf"
+        }
+      ]
+    },
+    {
+      "id": "new-jersey-creates-an-advisory-panel-on-immigrant-integration",
+      "when": "August 6, 2007",
+      "title": "New Jersey creates an advisory panel on immigrant integration",
+      "summary": "Governor Jon Corzine’s Executive Order 78 created a panel to recommend ways to improve access to education, job training, housing, health care and language services. The order directed the panel to take public testimony and make its recommendations public.",
+      "sources": [
+        {
+          "title": "State of New Jersey, Executive Order No. 78",
+          "url": "https://www.nj.gov/infobank/circular/eojsc78.htm"
+        }
+      ],
+      "states": [
+        "NJ"
+      ]
     }
   ],
   "2008": [
@@ -7549,6 +8389,85 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-interprets-a-visa-age-exception-for-adopted-siblings",
+      "when": "January 31, 2008",
+      "title": "Appeals board interprets a visa age exception for adopted siblings",
+      "summary": "In Matter of Anifowoshe, the board considered an older adopted child whose younger birth sibling was later adopted by the same parent. It held that the timing of the two adoptions could still satisfy the statutory sibling exception under the conditions in the case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3597",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3597.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-requires-a-clear-finding-about-past-persecution",
+      "when": "February 12, 2008",
+      "title": "Appeals board requires a clear finding about past persecution",
+      "summary": "Matter of D-I-M- directed immigration judges to make a specific finding on past persecution before applying the rules for future risk. A finding of past persecution affected the presumption the adjudicator used to assess the asylum claim.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3599",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3599.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-the-order-of-custody-and-naturalization-in-a-citizenship-case",
+      "when": "March 10, 2008",
+      "title": "Appeals board considers the order of custody and naturalization in a citizenship case",
+      "summary": "In Matter of Baires, the board held that citizenship could derive under the former statute when all required conditions were met before the child turned eighteen. The order in which custody and the parent’s naturalization occurred did not bar citizenship in that case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3603",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3603.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-documents-differences-in-asylum-outcomes-among-courts-and-judges",
+      "when": "September 25, 2008",
+      "title": "GAO documents differences in asylum outcomes among courts and judges",
+      "summary": "Auditors analyzed immigration court data from fiscal 1995 through mid-2007 and found substantial variation in results. The study examined factors associated with the differences, including whether an applicant had legal representation.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, U.S. Asylum System, GAO-08-940",
+          "url": "https://www.gao.gov/products/gao-08-940"
+        }
+      ]
+    },
+    {
+      "id": "kids-in-need-of-defense-launches-to-connect-unaccompanied-children-with-lawyers",
+      "when": "October 17, 2008",
+      "title": "Kids in Need of Defense launches to connect unaccompanied children with lawyers",
+      "summary": "The launch introduced an initiative to recruit volunteer legal counsel for unaccompanied children in U.S. immigration proceedings. It paired a national organizing effort with local nonprofits and law firms.",
+      "sources": [
+        {
+          "title": "Microsoft, October 2008 KIND announcement",
+          "url": "https://news.microsoft.com/speeches/brad-smith-kind-announcement/"
+        },
+        {
+          "title": "Kids in Need of Defense, KIND Through the Years",
+          "url": "https://supportkind.org/wp-content/uploads/2023/06/23_15-year-timeline-v9.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "boise-s-agency-for-new-americans-reports-refugee-arrivals-from-new-countries",
+      "when": "2008",
+      "title": "Boise’s Agency for New Americans reports refugee arrivals from new countries",
+      "summary": "The agency’s history describes a resettlement caseload that included arrivals from Bhutan, Iraq and Myanmar. It says that finding housing and work was difficult for newly arriving families during the recession.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
     }
   ],
   "2009": [
@@ -7816,6 +8735,75 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-limits-immigration-judges-role-under-the-cuban-adjustment-act",
+      "when": "April 20, 2009",
+      "title": "Appeals board limits immigration judges’ role under the Cuban Adjustment Act",
+      "summary": "In Matter of Martinez-Montalvo, the board held that immigration judges generally lacked authority under the regulations to decide Cuban Adjustment Act applications filed by arriving migrants. It identified a limited exception involving return on advance parole to pursue an application already filed.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3639",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3639.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-stepchildren-from-adopted-children-in-citizenship-law",
+      "when": "May 8, 2009",
+      "title": "Appeals board distinguishes stepchildren from adopted children in citizenship law",
+      "summary": "In Matter of Guzman-Gomez, the board held that a child born abroad could not derive citizenship solely through a nonadoptive stepparent. The case concerned the definition of parent and child in the citizenship provisions of the Immigration and Nationality Act.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3642",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol24/3642.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-limits-retention-of-an-earlier-family-visa-priority-date",
+      "when": "June 16, 2009",
+      "title": "Appeals board limits retention of an earlier family visa priority date",
+      "summary": "In Matter of Wang, the board considered a visa beneficiary who aged out while waiting in a family-based category. It ruled that the Child Status Protection Act did not preserve that beneficiary’s earlier priority date when a different petitioner filed in a different preference category.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3646",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3646.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao-reviews-oversight-of-state-and-local-immigration-enforcement-agreements",
+      "when": "January 2009",
+      "title": "GAO reviews oversight of state and local immigration enforcement agreements",
+      "summary": "Auditors examined the 287(g) program, through which ICE delegated specified duties to participating law enforcement agencies. GAO found that program objectives, supervision and data reporting needed clearer standards.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration Enforcement, GAO-09-109",
+          "url": "https://www.gao.gov/assets/a285588.html"
+        }
+      ]
+    },
+    {
+      "id": "kids-in-need-of-defense-begins-serving-children-through-local-offices",
+      "when": "2009",
+      "title": "Kids in Need of Defense begins serving children through local offices",
+      "summary": "Kids in Need of Defense connected volunteer immigration lawyers with unaccompanied children. Its first seven field offices were in Baltimore, Boston, Houston, Los Angeles, Newark, New York and Washington, D.C.",
+      "sources": [
+        {
+          "title": "Kids in Need of Defense, KIND Through the Years, first year",
+          "url": "https://supportkind.org/wp-content/uploads/2023/06/23_15-year-timeline-v9.pdf#page=1"
+        }
+      ],
+      "states": [
+        "MD",
+        "MA",
+        "TX",
+        "CA",
+        "NJ",
+        "NY",
+        "DC"
+      ]
     }
   ],
   "2010": [
@@ -8073,6 +9061,75 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "immigration-judges-gain-authority-to-consider-whether-a-worker-can-retain-a-visa-petition-after-changing-jobs",
+      "when": "January 21, 2010",
+      "title": "Immigration judges gain authority to consider whether a worker can retain a visa petition after changing jobs",
+      "summary": "In Matter of Marcal Neto, the board held that immigration judges could determine whether an approved employment-based petition remained valid after a job change. The decision overruled the board’s earlier view that immigration judges lacked that authority.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3669",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3669.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-explains-how-it-reviews-evidence-of-future-persecution",
+      "when": "March 26, 2010",
+      "title": "Appeals board explains how it reviews evidence of future persecution",
+      "summary": "In Matter of H-L-H- & Z-Y-Z-, the board treated the legal sufficiency of evidence of a well-founded fear as a question it could review independently. The opinion also explained the weight it placed on country-condition reports in asylum adjudication.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3676",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3676.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-examines-virginia-s-family-assault-statute-in-a-removal-case",
+      "when": "July 16, 2010",
+      "title": "Appeals board examines Virginia’s family assault statute in a removal case",
+      "summary": "In Matter of Velasquez, the board found that the elements of Virginia’s family or household assault misdemeanor did not invariably meet the federal definition used in that immigration case. The opinion illustrates how a state offense and a federal ground for removal can use different legal definitions.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3687",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3687.pdf"
+        }
+      ],
+      "states": [
+        "VA"
+      ]
+    },
+    {
+      "id": "global-detroit-launches-with-a-study-of-immigrants-in-southeast-michigan-s-economy",
+      "when": "2010",
+      "title": "Global Detroit launches with a study of immigrants in southeast Michigan’s economy",
+      "summary": "Global Detroit began by publishing a study of immigration and the regional economy. The study produced an agenda for work on immigrant entrepreneurship and local integration that the organization pursued with regional partners.",
+      "sources": [
+        {
+          "title": "Global Detroit, Our Story",
+          "url": "https://globaldetroitmi.org/our-story/"
+        }
+      ],
+      "states": [
+        "MI"
+      ]
+    },
+    {
+      "id": "fort-wayne-s-immigrant-liaison-work-receives-national-recognition",
+      "when": "November 2, 2010",
+      "title": "Fort Wayne’s immigrant liaison work receives national recognition",
+      "summary": "A national report recognized Fort Wayne’s local immigrant integration efforts and highlighted its Hispanic immigrant liaison. The city described initiatives including Spanish- and English-language television segments about naturalization and voting.",
+      "sources": [
+        {
+          "title": "AroundFortWayne, Fort Wayne receives national recognition",
+          "url": "https://aroundfortwayne.com/news/2010/11/04/fort-wayne-receives-national-recognition/"
+        }
+      ],
+      "states": [
+        "IN"
       ]
     }
   ],
@@ -8334,6 +9391,73 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "gao-calls-for-better-oversight-of-the-h-1b-visa-program",
+      "when": "January 14, 2011",
+      "title": "GAO calls for better oversight of the H-1B visa program",
+      "summary": "The report examined how employers used the specialty-occupation visa and the government’s ability to measure the size of the H-1B workforce. Auditors flagged fragmented information and difficulties assigning responsibility for compliance when workers were placed through staffing firms.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, H-1B Visa Program, GAO-11-26",
+          "url": "https://www.gao.gov/products/gao-11-26"
+        }
+      ]
+    },
+    {
+      "id": "gao-publishes-its-review-of-e-verify-accuracy-and-privacy",
+      "when": "January 18, 2011",
+      "title": "GAO publishes its review of E-Verify accuracy and privacy",
+      "summary": "Auditors assessed how the employment eligibility system handled initial mismatches and applicants’ personal information. They found that the agencies had reduced some erroneous results but still needed to address problems involving identity fraud, employee privacy and planning for a much larger system.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Employment Verification, GAO-11-146",
+          "url": "https://www.gao.gov/products/gao-11-146"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-recognizes-that-opposing-public-corruption-can-express-a-political-opinion",
+      "when": "June 9, 2011",
+      "title": "Appeals board recognizes that opposing public corruption can express a political opinion",
+      "summary": "In Matter of N-M-, the board explained how an actual or imputed position against state corruption could be relevant in an asylum claim. Applying the REAL ID Act, it required a connection between a protected belief and the harm alleged in the case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3717",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3717.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-a-visa-beneficiary-s-age-when-a-parent-naturalizes",
+      "when": "October 6, 2011",
+      "title": "Appeals board considers a visa beneficiary’s age when a parent naturalizes",
+      "summary": "In Matter of Zamora-Molina, the board used the beneficiary’s actual age on the date of the parent’s naturalization to determine immediate-relative classification under the rule at issue. The ruling illustrates how a change in the sponsoring parent’s status could affect a pending family case.",
+      "sources": [
+        {
+          "title": "Board of Immigration Appeals, Interim Decision No. 3729",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3729.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dayton-adopts-a-community-plan-for-immigrant-inclusion",
+      "when": "2011",
+      "title": "Dayton adopts a community plan for immigrant inclusion",
+      "summary": "The Dayton City Commission endorsed a plan developed with community participation. Welcome Dayton brought programs in areas such as small business support, education and language access into a common local strategy.",
+      "sources": [
+        {
+          "title": "White House archive, Welcome Dayton: Immigration Friendly City",
+          "url": "https://obamawhitehouse.archives.gov/blog/2013/09/19/welcome-dayton-immigration-friendly-city/"
+        },
+        {
+          "title": "WE Global Network, Welcome Dayton and the 2011 plan",
+          "url": "https://www.weglobalnetwork.org/welcome-dayton-4/"
+        }
+      ],
+      "states": [
+        "OH"
       ]
     }
   ],
@@ -8656,6 +9780,30 @@
         {
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-evaluates-third-country-residence-papers-in-an-asylum-case",
+      "when": "January 6, 2012",
+      "title": "Appeals board evaluates third-country residence papers in an asylum case",
+      "summary": "Matter of D-X- & Y-Z- examined how permission to live in a third country figures in an asylum case. The board treated an apparently valid residence permit as initial evidence of an offer of firm resettlement.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3737",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3737.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-interprets-residency-rules-for-the-child-of-a-foreign-spouse",
+      "when": "August 1, 2012",
+      "title": "Appeals board interprets residency rules for the child of a foreign spouse",
+      "summary": "Matter of Akram addressed adjustment of status for a child admitted on a derivative K-4 visa. The board connected eligibility to the availability of an immigrant visa through a qualifying petition by the U.S. citizen stepparent.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3762",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol25/3762.pdf"
         }
       ]
     }
@@ -9045,6 +10193,45 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-a-stepchild-s-visa-petition-separately-from-a-parent-s-prior-marriage",
+      "when": "June 4, 2013",
+      "title": "Appeals board considers a stepchild’s visa petition separately from a parent’s prior marriage",
+      "summary": "Matter of Otiende addressed a stepchild’s petition after questions arose about the spouse’s prior marriage. The board held that the child’s relationship to the petitioner called for a separate review under the statutory definition.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3782",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol26/3782.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-an-asylum-grant-from-formal-admission",
+      "when": "June 26, 2013",
+      "title": "Appeals board distinguishes an asylum grant from formal admission",
+      "summary": "In Matter of V-X-, the board held that a grant of asylum did not itself constitute admission under the federal definition at issue. It also explained why a judge would ordinarily resolve termination of asylum status before other questions in the removal case.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3785",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol26/3785.pdf"
+        }
+      ]
+    },
+    {
+      "id": "kids-in-need-of-defense-adds-a-seattle-office-through-a-merger",
+      "when": "2013",
+      "title": "Kids in Need of Defense adds a Seattle office through a merger",
+      "summary": "Kids in Need of Defense merged with Volunteer Advocates for Immigrant Justice, an existing Seattle legal aid organization. The merger brought a local pro bono program into the national network serving unaccompanied children in immigration proceedings.",
+      "sources": [
+        {
+          "title": "Kids in Need of Defense, 2013 Annual Report",
+          "url": "https://supportkind.org/wp-content/uploads/2015/04/AR2013-FINAL.pdf#page=11"
+        }
+      ],
+      "states": [
+        "WA"
       ]
     }
   ],
@@ -9486,6 +10673,48 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
       ]
+    },
+    {
+      "id": "appeals-board-treats-adjustment-of-status-as-admission-for-a-removal-provision",
+      "when": "March 14, 2014",
+      "title": "Appeals board treats adjustment of status as admission for a removal provision",
+      "summary": "Matter of Chavez-Alvarez considered the date of admission when applying a removal ground tied to a qualifying conviction. The board reaffirmed that adjustment to permanent residence could constitute admission for that specific provision.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3797",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol26/3797.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pittsburgh-begins-its-welcoming-pittsburgh-initiative",
+      "when": "2014",
+      "title": "Pittsburgh begins its Welcoming Pittsburgh initiative",
+      "summary": "The city began Welcoming Pittsburgh to advance the inclusion of immigrants and refugees in civic life. Pittsburgh later created its Office of Immigrant and Refugee Affairs to carry on the initiative’s work.",
+      "sources": [
+        {
+          "title": "City of Pittsburgh, Office of Immigrant and Refugee Affairs",
+          "url": "https://www.pittsburghpa.gov/City-Government/The-Mayor/Office-of-Immigrant-and-Refugee-Affairs"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "atlanta-brings-together-city-and-community-leaders-in-welcoming-atlanta",
+      "when": "2014",
+      "title": "Atlanta brings together city and community leaders in Welcoming Atlanta",
+      "summary": "The initiative brought together local government and community leaders to improve how immigrants and refugees could participate in Atlanta’s services and programs. Recommendations from the 2014 working group guided the city’s new Office of Immigrant Affairs the following year.",
+      "sources": [
+        {
+          "title": "City of Atlanta, announcement of the Office of Immigrant Affairs and the prior Welcoming Atlanta initiative",
+          "url": "https://www.atlantaga.gov/Home/Components/News/News/3592/672?arch=1&npage=97&selcat=1"
+        }
+      ],
+      "states": [
+        "GA"
+      ]
     }
   ],
   "2015": [
@@ -9866,6 +11095,73 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 16, People granted affirmative or defensive asylum",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table16"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-separates-factual-predictions-from-legal-asylum-questions",
+      "when": "May 26, 2015",
+      "title": "Appeals board separates factual predictions from legal asylum questions",
+      "summary": "Matter of Z-Z-O- treated an immigration judge’s prediction of what may happen after return as a factual finding. It distinguished that prediction from the legal assessment of whether the predicted events created an objectively reasonable fear.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3838",
+          "url": "https://www.justice.gov/sites/default/files/pages/attachments/2015/05/26/3838.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-adoption-orders-issued-after-a-visa-age-cutoff",
+      "when": "July 8, 2015",
+      "title": "Appeals board considers adoption orders issued after a visa age cutoff",
+      "summary": "Matter of R. Huang addressed a child whose adoption order was entered after age sixteen but had an earlier effective date. The board examined when the adoption petition was filed and how the original filing bore on eligibility under immigration law.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3844",
+          "url": "https://www.justice.gov/media/631746/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "gao-reports-a-rise-in-asylum-applications-and-a-growing-backlog",
+      "when": "December 2, 2015",
+      "title": "GAO reports a rise in asylum applications and a growing backlog",
+      "summary": "The review found that annual filings, counting principal applicants and eligible dependents, had more than doubled between fiscal 2010 and fiscal 2014. It also documented a backlog of principal applications at USCIS and called for a fuller assessment of fraud risks.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Asylum, GAO-16-50",
+          "url": "https://www.gao.gov/products/gao-16-50"
+        }
+      ]
+    },
+    {
+      "id": "idaho-s-agency-for-new-americans-starts-a-refugee-support-volunteer-corps",
+      "when": "2015",
+      "title": "Idaho’s Agency for New Americans starts a refugee support volunteer corps",
+      "summary": "The resettlement agency used a prior mental health grant to create a Refugee Corps volunteer program. It added a community role to the agency’s work supporting refugees in Boise.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "kids-in-need-of-defense-opens-offices-in-san-francisco-and-atlanta",
+      "when": "2015",
+      "title": "Kids in Need of Defense opens offices in San Francisco and Atlanta",
+      "summary": "The new California and Georgia offices brought the child immigration legal aid organization to ten offices nationwide. That year it also launched a social services program to help children receiving legal representation access additional support.",
+      "sources": [
+        {
+          "title": "Kids in Need of Defense, KIND Through the Years",
+          "url": "https://supportkind.org/wp-content/uploads/2023/06/23_15-year-timeline-v9.pdf#page=1"
+        }
+      ],
+      "states": [
+        "CA",
+        "GA"
       ]
     }
   ],
@@ -10324,6 +11620,55 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table14"
         }
       ]
+    },
+    {
+      "id": "appeals-board-interprets-a-new-york-child-welfare-offense-under-federal-immigration-law",
+      "when": "February 9, 2016",
+      "title": "Appeals board interprets a New York child-welfare offense under federal immigration law",
+      "summary": "In Matter of Mendoza Osorio, the board compared the elements of a New York child-endangerment offense with a federal ground for removal. It concluded that the state offense fit that ground under its interpretation at the time.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3856",
+          "url": "https://www.justice.gov/sites/default/files/pages/attachments/2016/02/09/3856.pdf"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "california-addresses-immigration-status-in-relatives-foster-placements",
+      "when": "September 25, 2016",
+      "title": "California addresses immigration status in relatives’ foster placements",
+      "summary": "Assembly Bill 1688 amended how a dependent child could be placed outside the county. The chaptered law allowed placement with a noncustodial parent or relative regardless of that adult’s immigration status when the other applicable placement requirements were met.",
+      "sources": [
+        {
+          "title": "California Legislature, AB 1688, chaptered text",
+          "url": "https://www.leginfo.ca.gov/pub/15-16/bill/asm/ab_1651-1700/ab_1688_bill_20160925_chaptered.htm"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "iowa-funds-refugeerise-service-placements-and-training",
+      "when": "May 27, 2016",
+      "title": "Iowa funds RefugeeRISE service placements and training",
+      "summary": "Iowa’s human services budget funded the RefugeeRISE AmeriCorps program. The legislation connected volunteer recruitment and training to community integration, economic opportunity and health for refugees in Iowa.",
+      "sources": [
+        {
+          "title": "Iowa Legislature, House File 2460 and act history",
+          "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF+2460&ga=86"
+        },
+        {
+          "title": "Iowa Legislature, Summary of Legislation, Division XX",
+          "url": "https://www.legis.iowa.gov/docs/publications/SOL/797618.pdf#page=43"
+        }
+      ],
+      "states": [
+        "IA"
+      ]
     }
   ],
   "2017": [
@@ -10748,6 +12093,60 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table14"
         }
       ]
+    },
+    {
+      "id": "appeals-board-interprets-the-role-of-motive-in-the-persecutor-bar",
+      "when": "May 5, 2017",
+      "title": "Appeals board interprets the role of motive in the persecutor bar",
+      "summary": "Matter of J.M. considered the rule barring withholding of removal for people who assisted in persecution. The board focused on participation in persecution on a protected ground and distinguished that inquiry from the participant’s personal motive.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3891",
+          "url": "https://www.justice.gov/media/893981/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "boise-resettlement-agency-adds-health-system-navigation-for-refugees",
+      "when": "2017",
+      "title": "Boise resettlement agency adds health-system navigation for refugees",
+      "summary": "Agency for New Americans received funding for community health workers to help its clients navigate health care. The grant addressed barriers beyond the immediate work of reception and placement.",
+      "sources": [
+        {
+          "title": "Agency for New Americans, Agency History",
+          "url": "https://www.anaidaho.org/agency-history.html"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "gao-reports-that-the-immigration-court-backlog-more-than-doubled-over-a-decade",
+      "when": "June 1, 2017",
+      "title": "GAO reports that the immigration court backlog more than doubled over a decade",
+      "summary": "The audit followed cases carried over between fiscal 2006 and fiscal 2015. It cited a decline in annual case completions and recommended improvements in hiring and workforce planning for immigration courts.",
+      "sources": [
+        {
+          "title": "U.S. Government Accountability Office, Immigration Courts, GAO-17-438",
+          "url": "https://www.gao.gov/products/gao-17-438"
+        }
+      ]
+    },
+    {
+      "id": "california-waives-nonresident-tuition-for-qualifying-refugees-and-special-immigrant-visa-holders",
+      "when": "October 5, 2017",
+      "title": "California waives nonresident tuition for qualifying refugees and special immigrant visa holders",
+      "summary": "Assembly Bill 343 created a nonresident tuition exemption for eligible students at California State University and community colleges. It addressed the tuition status of refugees and people admitted through specified special immigrant visa categories.",
+      "sources": [
+        {
+          "title": "California governor’s archive, immigrant legislation signed October 5, 2017",
+          "url": "https://archive.gov.ca.gov/archive/gov39/2017/10/05/news19986/index.html"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
     }
   ],
   "2018": [
@@ -11167,6 +12566,63 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 14, Refugee arrivals by nationality",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table14"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-community-ties-from-safety-considerations-at-a-bond-hearing",
+      "when": "February 2, 2018",
+      "title": "Appeals board distinguishes community ties from safety considerations at a bond hearing",
+      "summary": "Matter of Siniauskas addressed how an immigration judge assessed danger to the community in deciding whether to release someone from immigration custody. It distinguished evidence bearing on ties and attendance from evidence bearing on danger.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3914",
+          "url": "https://www.justice.gov/media/932961/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-examines-a-california-attempted-manslaughter-conviction-in-a-removal-case",
+      "when": "March 15, 2018",
+      "title": "Appeals board examines a California attempted manslaughter conviction in a removal case",
+      "summary": "Matter of Cervantes Nunez compared the elements of California attempted voluntary manslaughter with the federal immigration definition then at issue. The board based its decision on the specific intent and offense elements required by California law.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3920",
+          "url": "https://www.justice.gov/d9/2023-11/3920.pdf"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "california-limits-immigration-status-barriers-to-local-business-licenses",
+      "when": "September 14, 2018",
+      "title": "California limits immigration-status barriers to local business licenses",
+      "summary": "Assembly Bill 2184 barred localities from rejecting an otherwise eligible business license applicant on the basis of citizenship or immigration status. It specified identification options that applicants could present to local licensing offices.",
+      "sources": [
+        {
+          "title": "California Legislature, AB 2184, chaptered text",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2184"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "california-expands-graduation-protections-for-some-newly-arrived-immigrant-students",
+      "when": "September 20, 2018",
+      "title": "California expands graduation protections for some newly arrived immigrant students",
+      "summary": "Assembly Bill 2121 extended existing graduation protections to qualifying migratory students and participants in English proficiency programs for newcomers. The legislation addressed school transfers and local credit requirements that could leave students short of graduation.",
+      "sources": [
+        {
+          "title": "California Legislature, AB 2121, chaptered text",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201720180AB2121"
+        }
+      ],
+      "states": [
+        "CA"
       ]
     }
   ],
@@ -11589,6 +13045,64 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 14, Refugee arrivals by nationality",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table14"
         }
+      ]
+    },
+    {
+      "id": "attorney-general-changes-bond-procedure-after-a-credible-fear-finding",
+      "when": "April 16, 2019",
+      "title": "Attorney general changes bond procedure after a credible-fear finding",
+      "summary": "In Matter of M-S-, the attorney general overruled the board’s 2005 decision in Matter of X-K-. The opinion concluded that a person transferred from expedited to regular removal proceedings after passing a credible-fear screening did not thereby qualify for an immigration judge’s bond hearing.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3950",
+          "url": "https://www.justice.gov/eoir/file/1154747/dl"
+        },
+        {
+          "title": "Board of Immigration Appeals, Matter of X-K- (2005)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3510.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-clarifies-the-proof-required-for-a-marriage-fraud-finding-in-visa-cases",
+      "when": "August 23, 2019",
+      "title": "Appeals board clarifies the proof required for a marriage-fraud finding in visa cases",
+      "summary": "Matter of P. Singh examined the evidence required to deny a later visa petition on the basis of an earlier fraudulent marriage. The board set out how adjudicators should assess substantial and probative evidence for that finding.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3960",
+          "url": "https://www.justice.gov/eoir/page/file/1197521/download"
+        }
+      ]
+    },
+    {
+      "id": "arkansas-establishes-in-state-tuition-eligibility-for-some-immigrant-graduates",
+      "when": "April 10, 2019",
+      "title": "Arkansas establishes in-state tuition eligibility for some immigrant graduates",
+      "summary": "House Bill 1684 set conditions under which eligible Arkansas high-school graduates could pay resident tuition at public institutions. It included qualifying people with federal work authorization and children of workers with qualifying authorization.",
+      "sources": [
+        {
+          "title": "Arkansas State Legislature, HB1684, act history and text",
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2019%2F2019R&id=HB1684"
+        }
+      ],
+      "states": [
+        "AR"
+      ]
+    },
+    {
+      "id": "california-updates-certification-procedures-for-immigrant-crime-victims",
+      "when": "October 8, 2019",
+      "title": "California updates certification procedures for immigrant crime victims",
+      "summary": "Assembly Bill 917 changed how California officials handle requests for certifications used in certain federal U visa applications. It specified when representatives could ask for certification and set a shorter standard response period.",
+      "sources": [
+        {
+          "title": "California Attorney General, State and Federal Laws Protecting Immigrant Victims of Crime",
+          "url": "https://oag.ca.gov/sites/all/files/agweb/pdfs/info_bulletins/2020-dle-01.pdf"
+        }
+      ],
+      "states": [
+        "CA"
       ]
     }
   ],
@@ -12099,6 +13613,60 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 26, Nonimmigrant admissions by class",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table26"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-addresses-missed-hearings-under-the-migrant-protection-protocols",
+      "when": "January 31, 2020",
+      "title": "Appeals board addresses missed hearings under the Migrant Protection Protocols",
+      "summary": "In Matter of J.J. Rodriguez, the board considered a person returned to Mexico to await a U.S. hearing under the Migrant Protection Protocols. It said a judge could proceed in the person’s absence when sufficient notice and the other statutory conditions were met.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3975",
+          "url": "https://www.justice.gov/d9/2023-11/3975.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-prior-marriage-fraud-after-an-earlier-petition-was-denied-for-other-reasons",
+      "when": "October 30, 2020",
+      "title": "Appeals board considers prior marriage fraud after an earlier petition was denied for other reasons",
+      "summary": "Matter of Pak held that a later family visa petition could be denied when the record provided sufficient evidence of an earlier fraudulent marriage. The result did not depend on the first petition having been formally denied on that ground.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 3998",
+          "url": "https://www.justice.gov/media/1102176/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "colorado-establishes-frances-xavier-cabrini-day-as-a-state-holiday",
+      "when": "March 20, 2020",
+      "title": "Colorado establishes Frances Xavier Cabrini Day as a state holiday",
+      "summary": "Colorado replaced its Columbus Day observance with a holiday honoring Frances Xavier Cabrini. The legislation cited her work with immigrant families and children and placed the holiday on the first Monday in October.",
+      "sources": [
+        {
+          "title": "Colorado General Assembly, HB20-1031, Replace Columbus Day With New State Holiday",
+          "url": "https://leg.colorado.gov/bills/hb20-1031"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "id": "california-s-education-budget-provides-for-a-newcomer-well-being-program",
+      "when": "June 29, 2020",
+      "title": "California’s education budget provides for a newcomer well-being program",
+      "summary": "The education budget included the California Newcomer Education and Well-Being Program. It directed school support toward eligible newcomers, including refugees and unaccompanied young immigrants.",
+      "sources": [
+        {
+          "title": "California Legislature, SB 98, education omnibus budget trailer bill",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=201920200SB98"
+        }
+      ],
+      "states": [
+        "CA"
       ]
     }
   ],
@@ -13212,6 +14780,75 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 26, Nonimmigrant admissions by class",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table26"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-evidence-from-an-interview-about-conditional-residence",
+      "when": "April 14, 2021",
+      "title": "Appeals board considers evidence from an interview about conditional residence",
+      "summary": "In Matter of Mensah, the board held that a judge could consider a material misrepresentation made during an immigration agency interview in evaluating a petition about conditional residence. The case illustrates how the administrative interview record could matter in later proceedings.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4016",
+          "url": "https://www.justice.gov/media/1136776/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-addresses-changed-circumstances-when-an-asylum-applicant-continues-activism-in-the-united-states",
+      "when": "June 7, 2021",
+      "title": "Appeals board addresses changed circumstances when an asylum applicant continues activism in the United States",
+      "summary": "In Matter of D-G-C-, the board considered whether continued similar activity in the United States qualified as a change relevant to the asylum filing deadline. It found that the continuation did not suffice where it did not significantly increase the claimed future risk.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4017",
+          "url": "https://www.justice.gov/media/1144786/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "arkansas-opens-teaching-licenses-to-qualified-people-with-daca",
+      "when": "April 1, 2021",
+      "title": "Arkansas opens teaching licenses to qualified people with DACA",
+      "summary": "House Bill 1594 broadened eligibility for an Arkansas teaching license to include people whose federal deferred action was current and who had authorization to work. Applicants still had to meet the state’s teaching qualifications.",
+      "sources": [
+        {
+          "title": "Arkansas State Legislature, HB1594 and Act 513",
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2021%2F2021R&id=hb1594"
+        }
+      ],
+      "states": [
+        "AR"
+      ]
+    },
+    {
+      "id": "colorado-extends-child-protection-ombudsman-oversight-to-some-unaccompanied-children",
+      "when": "July 2, 2021",
+      "title": "Colorado extends child protection ombudsman oversight to some unaccompanied children",
+      "summary": "House Bill 21-1313 allowed Colorado’s child protection ombudsman to investigate concerns on behalf of children housed in state-licensed residential facilities after entering the country without a parent or guardian. The legislation assigned an oversight role to an existing state office.",
+      "sources": [
+        {
+          "title": "Colorado General Assembly, HB21-1313",
+          "url": "https://leg.colorado.gov/bills/HB21-1313"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "id": "north-dakota-sets-licensing-conditions-for-facilities-caring-for-unaccompanied-immigrant-children",
+      "when": "April 30, 2021",
+      "title": "North Dakota sets licensing conditions for facilities caring for unaccompanied immigrant children",
+      "summary": "Senate Bill 2145 restricted the arrangement or promotion of care in facilities for unaccompanied children without the required state license or approval. The law placed responsibility for approval with the state human services department.",
+      "sources": [
+        {
+          "title": "North Dakota Legislative Branch, SB 2145, 67th Legislative Assembly",
+          "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo2145.html"
+        }
+      ],
+      "states": [
+        "ND"
       ]
     }
   ],
@@ -14371,6 +16008,60 @@
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table26"
         }
       ]
+    },
+    {
+      "id": "appeals-board-evaluates-a-later-hearing-notice-after-an-incomplete-charging-document",
+      "when": "January 18, 2022",
+      "title": "Appeals board evaluates a later hearing notice after an incomplete charging document",
+      "summary": "Matter of Laparra addressed a removal hearing for which the initial document omitted the date or place. In this case, the board ruled that a subsequent written hearing notice could satisfy the notice requirement for an order entered in the respondent’s absence.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4034",
+          "url": "https://www.justice.gov/media/1185591/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-an-agency-petition-decision-from-eligibility-under-an-older-adjustment-provision",
+      "when": "December 1, 2022",
+      "title": "Appeals board distinguishes an agency petition decision from eligibility under an older adjustment provision",
+      "summary": "Matter of Triana considered whether an earlier petition established eligibility under a legacy adjustment-of-status provision. The board held that the immigration judge could determine whether the old filing met the requirements for that provision.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4055",
+          "url": "https://www.justice.gov/media/1262476/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "utah-extends-driver-testing-provisions-to-some-humanitarian-parolees",
+      "when": "February 22, 2022",
+      "title": "Utah extends driver testing provisions to some humanitarian parolees",
+      "summary": "House Bill 163 extended specified driver testing procedures available to refugees and people granted asylum to people qualifying under the bill’s humanitarian parole provision. The change addressed access to testing under state licensing law.",
+      "sources": [
+        {
+          "title": "Utah Legislature, HB 163, driver license testing provisions",
+          "url": "https://le.utah.gov/~2022/bills/static/HB0163.html"
+        }
+      ],
+      "states": [
+        "UT"
+      ]
+    },
+    {
+      "id": "colorado-s-supplemental-budget-identifies-federal-funding-for-refugee-assistance",
+      "when": "March 7, 2022",
+      "title": "Colorado’s supplemental budget identifies federal funding for refugee assistance",
+      "summary": "House Bill 22-1175 appropriated funds for refugee assistance through the Department of Human Services. It listed estimated contributions from the Office of Refugee Resettlement and the Temporary Assistance for Needy Families block grant.",
+      "sources": [
+        {
+          "title": "Colorado General Assembly, signed HB22-1175",
+          "url": "https://content.leg.colorado.gov/sites/default/files/2022a_1175_signed.pdf#page=18"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
     }
   ],
   "2023": [
@@ -15476,6 +17167,68 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 26, Nonimmigrant admissions by class",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table26"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-old-exclusion-hearing-notices-from-modern-removal-notices",
+      "when": "February 10, 2023",
+      "title": "Appeals board distinguishes old exclusion hearing notices from modern removal notices",
+      "summary": "Matter of J-L-L- considered whether Supreme Court decisions about the notice to appear applied to earlier immigration charging forms. The board held that the later notice rulings did not govern the earlier forms examined in that case.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4058",
+          "url": "https://www.justice.gov/media/1274021/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-family-based-persecution-from-harm-used-to-pursue-a-separate-goal",
+      "when": "December 1, 2023",
+      "title": "Appeals board distinguishes family-based persecution from harm used to pursue a separate goal",
+      "summary": "Matter of M-R-M-S- considered whether a persecutor targeted a family because of the relationship itself. The board distinguished a protected motive from a case in which harm to relatives was used to pursue a different objective.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4068",
+          "url": "https://www.justice.gov/d9/2023-12/4068.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maine-creates-a-commission-on-foreign-trained-physicians",
+      "when": "July 7, 2023",
+      "title": "Maine creates a commission on foreign-trained physicians",
+      "summary": "The state directed a commission to study how to integrate physicians and surgeons trained abroad into Maine’s health workforce. The review was intended to address licensing pathways and make use of clinicians’ experience.",
+      "sources": [
+        {
+          "title": "Maine Legislature, LD 937 or HP 584, text and status",
+          "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?PID=1456&ld=937&paper=&paperld=l&snum=131"
+        },
+        {
+          "title": "Maine Legislature, Commission Regarding Foreign-Trained Physicians Living in Maine",
+          "url": "https://www.legis.maine.gov/commission-regarding-foreign-trained-physicians-living-in-maine"
+        }
+      ],
+      "states": [
+        "ME"
+      ]
+    },
+    {
+      "id": "delaware-revises-how-immigration-status-can-affect-professional-licensing",
+      "when": "August 31, 2023",
+      "title": "Delaware revises how immigration status can affect professional licensing",
+      "summary": "Senate Bill 80 prohibited state licensing bodies from denying applications solely for the reasons specified in the legislation concerning citizenship or immigration status. It defined the scope of the change across professional permissions and renewals under state law.",
+      "sources": [
+        {
+          "title": "Delaware General Assembly, Senate Bill 80",
+          "url": "https://www.legis.delaware.gov/BillDetail/130280"
+        },
+        {
+          "title": "Delaware Session Laws, enacted text",
+          "url": "https://www.legis.delaware.gov/SessionLaws/Chapter?id=41812"
+        }
+      ],
+      "states": [
+        "DE"
       ]
     }
   ],
@@ -16692,6 +18445,91 @@
           "title": "DHS Yearbook of Immigration Statistics, Table 26, Nonimmigrant admissions by class",
           "url": "https://ohss.dhs.gov/topics/immigration/yearbook/2024/table26"
         }
+      ]
+    },
+    {
+      "id": "appeals-board-rejects-one-method-of-amending-a-missing-hearing-date",
+      "when": "January 31, 2024",
+      "title": "Appeals board rejects one method of amending a missing hearing date",
+      "summary": "Matter of Aguilar Hernandez addressed whether a form used to amend allegations could supply date and time information omitted from a charging document. The board held that the rule on amending charges did not authorize that use of the form.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4071",
+          "url": "https://www.justice.gov/d9/2024-01/4071.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-examines-a-withdrawn-petition-to-remove-conditions-on-residence",
+      "when": "February 7, 2024",
+      "title": "Appeals board examines a withdrawn petition to remove conditions on residence",
+      "summary": "Matter of Bernardo considered a joint petition pulled back before U.S. Citizenship and Immigration Services decided it. The board held that an immigration judge generally could not review the merits of that withdrawn petition in removal proceedings.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4072",
+          "url": "https://www.justice.gov/d9/2024-02/4072.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-examines-documentation-for-an-intercountry-adoption-visa",
+      "when": "May 17, 2024",
+      "title": "Appeals board examines documentation for an intercountry adoption visa",
+      "summary": "Matter of Furtado addressed a family petition involving a child from a country party to the Hague Adoption Convention. The board discussed which documents could demonstrate completion of the safeguards that apply when an adoption and immigration petition follow that framework.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4075",
+          "url": "https://www.justice.gov/eoir/media/1352416/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "washington-defines-its-refugee-assistance-office-s-role-in-state-law",
+      "when": "March 18, 2024",
+      "title": "Washington defines its refugee assistance office’s role in state law",
+      "summary": "House Bill 2368 described the agency office responsible for administering federal refugee support funds in Washington. The act also gave the office authority to support designated categories of immigrants through its assistance work.",
+      "sources": [
+        {
+          "title": "Washington Legislature, Substitute House Bill 2368, session law",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Htm/Bills/Session%20Laws/House/2368-S.SL.htm"
+        }
+      ],
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "id": "oregon-directs-schools-to-develop-an-immigrant-and-refugee-student-success-plan",
+      "when": "April 4, 2024",
+      "title": "Oregon directs schools to develop an immigrant and refugee student success plan",
+      "summary": "Senate Bill 1532 directed the Department of Education to develop a statewide education plan for designated asylum-seeking, refugee and immigrant students. The plan spanned early childhood through postsecondary education and addressed barriers to participation.",
+      "sources": [
+        {
+          "title": "Oregon Legislative Information System, SB 1532",
+          "url": "https://apps.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1532"
+        },
+        {
+          "title": "Oregon Laws 2024, Chapter 93",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orLaw0093.pdf"
+        }
+      ],
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "id": "maryland-changes-documentation-for-emergency-medical-services-credentials",
+      "when": "April 9, 2024",
+      "title": "Maryland changes documentation for emergency medical services credentials",
+      "summary": "House Bill 380 barred the state EMS board from requiring proof of lawful presence or a particular federal identification number as a condition of professional licensure or certification. The law specified other information the board could require during the application.",
+      "sources": [
+        {
+          "title": "Maryland General Assembly, HB 380, Chapter 43",
+          "url": "https://www.mgaleg.maryland.gov/2024RS/chapters_noln/Ch_43_hb0380T.pdf"
+        }
+      ],
+      "states": [
+        "MD"
       ]
     }
   ],
@@ -18345,6 +20183,42 @@
       ],
       "states": [
         "CA"
+      ]
+    },
+    {
+      "id": "appeals-board-distinguishes-torture-protection-from-asylum-s-government-protection-inquiry",
+      "when": "March 27, 2025",
+      "title": "Appeals board distinguishes torture protection from asylum’s government-protection inquiry",
+      "summary": "In Matter of M-S-I-, the board compared the government acquiescence required under the Convention Against Torture regulations with the protection inquiry used in asylum and withholding cases. It explained why possible harm by private actors had to be assessed under the standard for the specific form of protection.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4094",
+          "url": "https://www.justice.gov/eoir/media/1400351/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-where-a-cuban-adjustment-act-application-must-be-filed",
+      "when": "June 20, 2025",
+      "title": "Appeals board considers where a Cuban Adjustment Act application must be filed",
+      "summary": "In Matter of Roque-Izada, the board considered whether removal proceedings should end to allow an application before U.S. Citizenship and Immigration Services. It concluded that the proceedings should not end on the rationale offered in that case.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4103",
+          "url": "https://www.justice.gov/eoir/media/1404086/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-considers-when-an-immigration-judge-can-decide-a-protection-claim-on-the-written-allegations",
+      "when": "September 11, 2025",
+      "title": "Appeals board considers when an immigration judge can decide a protection claim on the written allegations",
+      "summary": "In Matter of H-A-A-V-, the board addressed claims for asylum, withholding of removal and protection under the Convention Against Torture. It considered when a judge could resolve the application after treating the factual allegations in the applicant’s favor.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4127",
+          "url": "https://www.justice.gov/eoir/media/1413846/dl?inline"
+        }
       ]
     }
   ],
@@ -20105,6 +21979,57 @@
       ],
       "states": [
         "CA"
+      ]
+    },
+    {
+      "id": "appeals-board-revisits-how-age-affects-evidence-about-reporting-past-harm",
+      "when": "February 20, 2026",
+      "title": "Appeals board revisits how age affects evidence about reporting past harm",
+      "summary": "Matter of F-B-A- considered the treatment of an adult’s failure to report harm suffered as a child. The board distinguished the barriers children face while seeking help from the circumstances in which an adult later decides whether to report.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4165",
+          "url": "https://www.justice.gov/eoir/media/1428266/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-clarifies-which-claim-carries-the-presumption-after-past-persecution",
+      "when": "March 6, 2026",
+      "title": "Appeals board clarifies which claim carries the presumption after past persecution",
+      "summary": "Matter of R-B-E- reviewed the effect a finding of past persecution could have on a later risk assessment. The board distinguished the fear connected to the original claim from a distinct alleged risk and discussed the effect of changed circumstances.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4170",
+          "url": "https://www.justice.gov/eoir/media/1430191/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "appeals-board-requires-immigration-judges-to-address-credibility-inconsistencies",
+      "when": "March 20, 2026",
+      "title": "Appeals board requires immigration judges to address credibility inconsistencies",
+      "summary": "In Matter of E-N-N-, the board found that an immigration judge’s credibility conclusion did not adequately account for inconsistencies in the record. The decision examined how a judge should explain the conclusion when granting withholding of removal.",
+      "sources": [
+        {
+          "title": "U.S. Department of Justice, Interim Decision No. 4185",
+          "url": "https://www.justice.gov/eoir/media/1437311/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "hawai-i-sets-statewide-procedures-for-u-and-t-visa-certification-requests",
+      "when": "June 24, 2026",
+      "title": "Hawaiʻi sets statewide procedures for U and T visa certification requests",
+      "summary": "House Bill 1838 required designated agencies to adopt uniform procedures for handling certain certification requests from noncitizen victims of crimes or trafficking. The certifications document information for federal immigration applications, which are decided by federal officials.",
+      "sources": [
+        {
+          "title": "Hawaiʻi Legislature, signed HB 1838 and governor’s message",
+          "url": "https://data.capitol.hawaii.gov/sessions/session2026/Bills/GM1243_.PDF"
+        }
+      ],
+      "states": [
+        "HI"
       ]
     }
   ]
