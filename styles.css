@@ -183,6 +183,8 @@ img { display: block; max-width: 100%; }
 .archive-search-more:hover { background: var(--navy); }
 .search-target { scroll-margin-top: 18px; }
 
+.archive-html-search h1 { overflow-wrap: anywhere; }
+
 .archive-html-search .archive-search-form {
   display: flex;
   align-items: end;
