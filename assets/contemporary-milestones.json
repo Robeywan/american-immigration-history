@@ -15478,6 +15478,1272 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-16/html/01-1202.htm"
         }
       ]
+    },
+    {
+      "id": "immigration-appeals-board-clarifies-when-the-deadline-to-reopen-a-case-starts",
+      "when": "February 1, 2001",
+      "title": "Immigration appeals board clarifies when the deadline to reopen a case starts",
+      "summary": "The board ruled that the deadline ran from entry of an immigration judge’s final administrative order. Later actions by the immigration service to carry out that order did not restart the period.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Goolcharan, 23 I&N Dec. 5 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3442.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-applies-the-federal-felony-definition-to-a-state-conviction",
+      "when": "March 22, 2001",
+      "title": "Immigration appeals board applies the federal felony definition to a state conviction",
+      "summary": "The board ruled that the provision at issue required a felony under the federal test. It told immigration judges to use the federal sentencing definition when deciding whether a state crime fit the immigration category.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Crammond, 23 I&N Dec. 9 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3443.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-upholds-an-airline-fine-for-an-incomplete-transit-record",
+      "when": "March 28, 2001",
+      "title": "Immigration appeals board upholds an airline fine for an incomplete transit record",
+      "summary": "The case involved a passenger transiting the United States under the visa exception on a connecting flight. The board applied a requirement that the carrier file a complete arrival and departure record when a passenger did not continue on the same flight.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Northwest Airlines Flight NW1821, 23 I&N Dec. 38 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3444.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-pauses-a-deportation-after-a-texas-offense-is-reclassified-in-federal-court",
+      "when": "April 13, 2001",
+      "title": "Immigration appeals board pauses a deportation after a Texas offense is reclassified in federal court",
+      "summary": "The board granted a stay while considering reopening in light of a Fifth Circuit decision about impaired driving. The decision mattered because the criminal classification had been used to determine the person's immigration consequences.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Herrera, 23 I&N Dec. 43 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3445.pdf"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-identifies-two-ways-to-challenge-a-waiver-of-appeal",
+      "when": "May 9, 2001",
+      "title": "Immigration appeals board identifies two ways to challenge a waiver of appeal",
+      "summary": "The board held that a party could ask the immigration judge to reconsider or appeal directly to the board. The ruling explained what options were available when someone disputed the validity of a waiver.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Patino, 23 I&N Dec. 74 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3448.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-an-arizona-impaired-driving-offense-from-moral-turpitude",
+      "when": "May 9, 2001",
+      "title": "Immigration appeals board distinguishes an Arizona impaired-driving offense from moral turpitude",
+      "summary": "The board concluded that a particular aggravated impaired-driving statute based on repeated offenses did not meet the federal immigration definition at issue. It distinguished the statute from a different offense considered in an earlier ruling.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Torres-Varela, 23 I&N Dec. 78 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3449.pdf"
+        }
+      ],
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-separates-airline-liability-from-a-passenger-s-later-visa-waiver",
+      "when": "June 26, 2001",
+      "title": "Immigration appeals board separates airline liability from a passenger’s later visa waiver",
+      "summary": "The board held that the carrier brought a passenger without the documents then required. It ruled that a waiver given to the traveler after arrival did not eliminate the carrier’s fine.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Finnair Flight AY103, 23 I&N Dec. 140 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3452.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-applies-a-fifth-circuit-classification-of-texas-impaired-driving-offenses",
+      "when": "July 3, 2001",
+      "title": "Immigration appeals board applies a Fifth Circuit classification of Texas impaired-driving offenses",
+      "summary": "After two federal appellate rulings, the board held that a Texas felony impaired-driving conviction did not count as a crime of violence in cases from that circuit. It instructed judges not to apply the contrary part of its earlier precedent there.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Olivares, 23 I&N Dec. 148 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3453.pdf"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-a-reduced-sentence-in-a-theft-case",
+      "when": "September 5, 2001",
+      "title": "Immigration appeals board considers a reduced sentence in a theft case",
+      "summary": "A criminal court had replaced a one-year sentence with a sentence of 360 days. The board held that the reduced sentence did not meet the duration required for the charged aggravated-felony category.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Song, 23 I&N Dec. 173 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3455.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-classifies-a-california-perjury-conviction-under-the-aggravated-felony-provision",
+      "when": "October 15, 2001",
+      "title": "Immigration appeals board classifies a California perjury conviction under the aggravated-felony provision",
+      "summary": "The case compared the state perjury statute with the federal immigration category for offenses relating to perjury. The board held that the conviction met the statutory requirements in the case.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Martinez-Recinos, 23 I&N Dec. 175 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3456.pdf"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-vacates-its-earlier-ruling-because-the-applicant-had-left-the-country",
+      "when": "October 16, 2001",
+      "title": "Immigration appeals board vacates its earlier ruling because the applicant had left the country",
+      "summary": "The board applied the regulatory rule then in effect under which a motion to reopen was treated as withdrawn upon departure. It set aside its earlier order in the case because the person had already left before the board granted the motion.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Crammond, 23 I&N Dec. 179 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3457.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-recognizes-an-established-parental-relationship-under-salvadoran-law",
+      "when": "October 19, 2001",
+      "title": "Immigration appeals board recognizes an established parental relationship under Salvadoran law",
+      "summary": "The board held that a child born outside marriage could qualify under the U.S. immigration statute once paternity was established under the Salvadoran law at issue. The decision updated its earlier treatment of this category of family petition.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Moraga, 23 I&N Dec. 195 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3459.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-clarifies-how-cancellation-of-removal-applications-should-be-weighed",
+      "when": "October 25, 2001",
+      "title": "Immigration appeals board clarifies how cancellation of removal applications should be weighed",
+      "summary": "The board held that an eligible permanent resident did not have to show extraordinary favorable circumstances before a judge could balance the facts. The judge could weigh favorable and adverse factors directly when deciding whether to grant relief.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Sotelo, 23 I&N Dec. 201 (BIA 2001)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol23/3460.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sixth-circuit-addresses-prejudice-in-a-claim-of-ineffective-immigration-counsel",
+      "when": "January 2, 2001",
+      "title": "Sixth Circuit addresses prejudice in a claim of ineffective immigration counsel",
+      "summary": "The court considered allegations that legal representation had harmed a Mexican couple's immigration case. It upheld the removal ruling after finding that the couple had not shown the representation cost them relief for which they qualified.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Sixth Circuit, Huicochea-Gomez v. Immigration & Naturalization Service, 237 F.3d 696",
+          "url": "https://static.case.law/f3d/237/html/0696-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Huicochea-Gomez v. Immigration & Naturalization Service, 237 F.3d 696",
+          "url": "https://static.case.law/f3d/237/cases/0696-01.json"
+        }
+      ]
+    },
+    {
+      "id": "tenth-circuit-reviews-the-immigration-classification-of-an-idaho-impaired-driving-conviction",
+      "when": "January 19, 2001",
+      "title": "Tenth Circuit reviews the immigration classification of an Idaho impaired-driving conviction",
+      "summary": "The court upheld the agency’s treatment of the particular Idaho offense as a crime of violence under the law then in effect. Its interpretation differed from other rulings involving whether similar state offenses triggered removal.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Tenth Circuit, Tapia Garcia v. Immigration & Naturalization Service, 237 F.3d 1216",
+          "url": "https://static.case.law/f3d/237/html/1216-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Tapia Garcia v. Immigration & Naturalization Service, 237 F.3d 1216",
+          "url": "https://static.case.law/f3d/237/cases/1216-01.json"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "ninth-circuit-limits-retroactive-use-of-a-faster-deportation-reinstatement-procedure",
+      "when": "January 23, 2001",
+      "title": "Ninth Circuit limits retroactive use of a faster deportation reinstatement procedure",
+      "summary": "The court held that the 1996 reinstatement provision did not apply to the individuals who had reentered the United States before the new law’s effective date. It resolved the cases without deciding their separate constitutional challenge.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Castro-Cortez v. Immigration & Naturalization Service, 239 F.3d 1037",
+          "url": "https://static.case.law/f3d/239/html/1037-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Castro-Cortez v. Immigration & Naturalization Service, 239 F.3d 1037",
+          "url": "https://static.case.law/f3d/239/cases/1037-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-recognizes-a-chinese-democracy-protester-s-eligibility-for-asylum",
+      "when": "January 24, 2001",
+      "title": "Third Circuit recognizes a Chinese democracy protester’s eligibility for asylum",
+      "summary": "The court examined the consequences of the applicant’s involvement in demonstrations before the 1989 crackdown. It held that the record supported a claim of political persecution and eligibility for protection against return.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Li Wu Lin v. Immigration & Naturalization Service, 238 F.3d 239",
+          "url": "https://static.case.law/f3d/238/html/0239-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Li Wu Lin v. Immigration & Naturalization Service, 238 F.3d 239",
+          "url": "https://static.case.law/f3d/238/cases/0239-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-reviews-how-an-immigration-judge-excluded-foreign-records-in-an-asylum-hearing",
+      "when": "January 26, 2001",
+      "title": "Ninth Circuit reviews how an immigration judge excluded foreign records in an asylum hearing",
+      "summary": "The applicant had offered government documents to corroborate his account of persecution. The court returned the case because the way the judge handled the evidence had unfairly deprived him of potentially important corroboration.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Khan v. Immigration & Naturalization Service, 237 F.3d 1143",
+          "url": "https://static.case.law/f3d/237/html/1143-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Khan v. Immigration & Naturalization Service, 237 F.3d 1143",
+          "url": "https://static.case.law/f3d/237/cases/1143-01.json"
+        }
+      ]
+    },
+    {
+      "id": "first-circuit-addresses-delayed-requests-to-reopen-after-a-missed-deportation-hearing",
+      "when": "January 30, 2001",
+      "title": "First Circuit addresses delayed requests to reopen after a missed deportation hearing",
+      "summary": "The full court dismissed a late request from a person who alleged ineffective legal assistance. It found that the facts did not establish the necessary diligence and left open whether the deadline could be extended in other circumstances.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Jobe v. Immigration & Naturalization Service, 238 F.3d 96",
+          "url": "https://static.case.law/f3d/238/html/0096-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Jobe v. Immigration & Naturalization Service, 238 F.3d 96",
+          "url": "https://static.case.law/f3d/238/cases/0096-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-requires-the-immigration-board-to-explain-demands-for-corroboration",
+      "when": "February 12, 2001",
+      "title": "Third Circuit requires the immigration board to explain demands for corroboration",
+      "summary": "The court accepted that the board could sometimes require evidence beyond credible testimony. It returned the case because the board had not adequately explained what evidence was reasonably available and why the applicant’s account needed it.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Abdulai v. Ashcroft, 239 F.3d 542",
+          "url": "https://static.case.law/f3d/239/html/0542-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Abdulai v. Ashcroft, 239 F.3d 542",
+          "url": "https://static.case.law/f3d/239/cases/0542-01.json"
+        }
+      ]
+    },
+    {
+      "id": "eleventh-circuit-considers-safe-relocation-within-guatemala-in-an-asylum-case",
+      "when": "February 12, 2001",
+      "title": "Eleventh Circuit considers safe relocation within Guatemala in an asylum case",
+      "summary": "The court upheld the agency’s use of internal relocation in evaluating feared persecution by a nongovernmental group. Its decision explained why an applicant could be asked whether another region of the country offered safety.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Eleventh Circuit, Mazariegos v. Office of the U.S. Attorney General, 241 F.3d 1320",
+          "url": "https://static.case.law/f3d/241/html/1320-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Mazariegos v. Office of the U.S. Attorney General, 241 F.3d 1320",
+          "url": "https://static.case.law/f3d/241/cases/1320-01.json"
+        }
+      ]
+    },
+    {
+      "id": "first-circuit-reviews-a-rhode-island-adult-conviction-for-conduct-committed-as-a-teenager",
+      "when": "February 21, 2001",
+      "title": "First Circuit reviews a Rhode Island adult conviction for conduct committed as a teenager",
+      "summary": "The court concluded that the state court’s treatment of the case as an adult criminal prosecution controlled the conviction analysis under the immigration statute. It upheld the immigration consequences despite the age at which the conduct occurred.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Vieira García v. Immigration & Naturalization Service, 239 F.3d 409",
+          "url": "https://static.case.law/f3d/239/html/0409-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Vieira García v. Immigration & Naturalization Service, 239 F.3d 409",
+          "url": "https://static.case.law/f3d/239/cases/0409-01.json"
+        }
+      ],
+      "states": [
+        "RI"
+      ]
+    },
+    {
+      "id": "seventh-circuit-upholds-the-one-motion-rule-in-a-request-to-reopen-for-adjustment-of-status",
+      "when": "February 22, 2001",
+      "title": "Seventh Circuit upholds the one-motion rule in a request to reopen for adjustment of status",
+      "summary": "An applicant sought a second reopening of his deportation case so he could pursue permanent residence. The court upheld dismissal after finding the agency could apply its regulatory limit.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Seventh Circuit, Chowdhury v. Ashcroft, 241 F.3d 848",
+          "url": "https://static.case.law/f3d/241/html/0848-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Chowdhury v. Ashcroft, 241 F.3d 848",
+          "url": "https://static.case.law/f3d/241/cases/0848-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-grants-protection-to-an-iraqi-evacuee-under-threat-of-return",
+      "when": "March 9, 2001",
+      "title": "Ninth Circuit grants protection to an Iraqi evacuee under threat of return",
+      "summary": "The court examined evidence showing that people evacuated with U.S. help from northern Iraq were viewed as opponents of Saddam Hussein. It found that the applicant was eligible for asylum and entitled to withholding of removal.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Al-Harbi v. Immigration & Naturalization Service, 242 F.3d 882",
+          "url": "https://static.case.law/f3d/242/html/0882-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Al-Harbi v. Immigration & Naturalization Service, 242 F.3d 882",
+          "url": "https://static.case.law/f3d/242/cases/0882-01.json"
+        }
+      ]
+    },
+    {
+      "id": "first-circuit-reviews-a-massachusetts-guilty-filed-disposition-under-federal-immigration-law",
+      "when": "March 16, 2001",
+      "title": "First Circuit reviews a Massachusetts guilty-filed disposition under federal immigration law",
+      "summary": "A state court had placed a guilty finding on file without imposing punishment in the way ordinarily associated with a final conviction. The appeals court ruled that the immigration board had not established that the disposition met the federal definition.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Griffiths v. Immigration & Naturalization Service, 243 F.3d 45",
+          "url": "https://static.case.law/f3d/243/html/0045-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Griffiths v. Immigration & Naturalization Service, 243 F.3d 45",
+          "url": "https://static.case.law/f3d/243/cases/0045-01.json"
+        }
+      ],
+      "states": [
+        "MA"
+      ]
+    },
+    {
+      "id": "second-circuit-distinguishes-the-date-of-a-crime-from-the-date-of-a-guilty-plea-in-a-waiver-case",
+      "when": "March 23, 2001",
+      "title": "Second Circuit distinguishes the date of a crime from the date of a guilty plea in a waiver case",
+      "summary": "The criminal conduct preceded the 1996 antiterrorism law, but the plea followed it. The court concluded that the timing of the conduct alone did not preserve the person’s former eligibility for a deportation waiver.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Second Circuit, Domond v. United States Immigration & Naturalization Service, 244 F.3d 81",
+          "url": "https://static.case.law/f3d/244/html/0081-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Domond v. United States Immigration & Naturalization Service, 244 F.3d 81",
+          "url": "https://static.case.law/f3d/244/cases/0081-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-distinguishes-serving-charges-from-filing-them-when-immigration-law-changed-in-1997",
+      "when": "April 2, 2001",
+      "title": "Ninth Circuit distinguishes serving charges from filing them when immigration law changed in 1997",
+      "summary": "The immigration service served an older charging form before the new removal system began. The court treated filing with the immigration court as the step that commenced proceedings and applied the new system to the case.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Cortez-Felipe v. Immigration & Naturalization Service, 245 F.3d 1054",
+          "url": "https://static.case.law/f3d/245/html/1054-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Cortez-Felipe v. Immigration & Naturalization Service, 245 F.3d 1054",
+          "url": "https://static.case.law/f3d/245/cases/1054-01.json"
+        }
+      ]
+    },
+    {
+      "id": "eleventh-circuit-reviews-when-arrival-in-florida-constituted-entry-under-the-former-immigration-law",
+      "when": "April 6, 2001",
+      "title": "Eleventh Circuit reviews when arrival in Florida constituted entry under the former immigration law",
+      "summary": "The court examined whether the traveler was under official restraint as he entered from abroad. It upheld the agency’s entry finding and considered its effect on his eligibility for a discretionary waiver.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Eleventh Circuit, Farquharson v. U.S. Attorney General, 246 F.3d 1317",
+          "url": "https://static.case.law/f3d/246/html/1317-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Farquharson v. U.S. Attorney General, 246 F.3d 1317",
+          "url": "https://static.case.law/f3d/246/cases/1317-01.json"
+        }
+      ],
+      "states": [
+        "FL"
+      ]
+    },
+    {
+      "id": "second-circuit-requires-proof-of-the-fraud-related-loss-element-in-an-aggravated-felony-case",
+      "when": "May 11, 2001",
+      "title": "Second Circuit requires proof of the fraud-related loss element in an aggravated felony case",
+      "summary": "The person had been convicted of possessing counterfeit securities with intent to deceive. The court distinguished the face value of the documents from the loss or attempted loss the immigration statute required the agency to establish.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Second Circuit, Ming Lam Sui v. Immigration & Naturalization Service, 250 F.3d 105",
+          "url": "https://static.case.law/f3d/250/html/0105-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Ming Lam Sui v. Immigration & Naturalization Service, 250 F.3d 105",
+          "url": "https://static.case.law/f3d/250/cases/0105-01.json"
+        }
+      ]
+    },
+    {
+      "id": "first-circuit-grants-further-review-of-a-missed-hearing-after-a-lawyer-s-alleged-filing-error",
+      "when": "June 5, 2001",
+      "title": "First Circuit grants further review of a missed hearing after a lawyer’s alleged filing error",
+      "summary": "The court reviewed an immigration judge’s refusal to reopen a deportation order entered in the person’s absence. It concluded that the agency needed to reconsider the claim of ineffective legal assistance under the proper procedural standards.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Saakian v. Immigration & Naturalization Service, 252 F.3d 21",
+          "url": "https://static.case.law/f3d/252/html/0021-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Saakian v. Immigration & Naturalization Service, 252 F.3d 21",
+          "url": "https://static.case.law/f3d/252/cases/0021-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-classifies-a-california-involuntary-manslaughter-conviction-under-the-then-current-immigration-statute",
+      "when": "June 5, 2001",
+      "title": "Ninth Circuit classifies a California involuntary manslaughter conviction under the then-current immigration statute",
+      "summary": "In an amended decision, the court applied the federal crime-of-violence definition then in use to the state conviction. The classification affected whether the person could be deported on aggravated-felony grounds.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Eun Kyung Park v. Immigration & Naturalization Service, 252 F.3d 1018",
+          "url": "https://static.case.law/f3d/252/html/1018-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Eun Kyung Park v. Immigration & Naturalization Service, 252 F.3d 1018",
+          "url": "https://static.case.law/f3d/252/cases/1018-01.json"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "first-circuit-dismisses-a-challenge-to-delays-in-processing-marriage-based-immigration-petitions",
+      "when": "June 12, 2001",
+      "title": "First Circuit dismisses a challenge to delays in processing marriage-based immigration petitions",
+      "summary": "The agencies processed the named couples’ applications while the suit was pending and before a class had been certified. The court held that the named plaintiffs therefore lacked a continuing case about their own unresolved applications.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Cruz v. Farquharson, 252 F.3d 530",
+          "url": "https://static.case.law/f3d/252/html/0530-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Cruz v. Farquharson, 252 F.3d 530",
+          "url": "https://static.case.law/f3d/252/cases/0530-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-explains-when-it-can-pause-removal-during-an-asylum-appeal",
+      "when": "June 18, 2001",
+      "title": "Ninth Circuit explains when it can pause removal during an asylum appeal",
+      "summary": "The court held that restrictions on certain injunctions did not prevent it from staying an individual deportation while it reviewed an asylum petition. It explained the distinction between a temporary stay and a ruling on the merits.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Andreiu v. Ashcroft, 253 F.3d 477",
+          "url": "https://static.case.law/f3d/253/html/0477-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Andreiu v. Ashcroft, 253 F.3d 477",
+          "url": "https://static.case.law/f3d/253/cases/0477-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-recognizes-a-humanitarian-asylum-basis-for-an-indo-fijian-applicant",
+      "when": "October 22, 2001",
+      "title": "Ninth Circuit recognizes a humanitarian asylum basis for an Indo-Fijian applicant",
+      "summary": "The amended opinion considered whether severe past persecution could justify asylum on humanitarian grounds and whether the record supported future risk. The case also addressed the protection available to family members seeking relief.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Lal v. Immigration & Naturalization Service, 268 F.3d 1148",
+          "url": "https://static.case.law/f3d/268/html/1148-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Lal v. Immigration & Naturalization Service, 268 F.3d 1148",
+          "url": "https://static.case.law/f3d/268/cases/1148-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-examines-the-role-of-missing-evidence-in-a-moroccan-asylum-appeal",
+      "when": "July 23, 2001",
+      "title": "Ninth Circuit examines the role of missing evidence in a Moroccan asylum appeal",
+      "summary": "The court reviewed the board’s reliance on significant inconsistencies and the absence of evidence it had expected the applicant to produce. It upheld the board’s adverse credibility determination under the standard then in use.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Chebchoub v. Immigration & Naturalization Service, 257 F.3d 1038",
+          "url": "https://static.case.law/f3d/257/html/1038-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Chebchoub v. Immigration & Naturalization Service, 257 F.3d 1038",
+          "url": "https://static.case.law/f3d/257/cases/1038-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-reaffirms-release-in-a-cambodian-detention-case-after-supreme-court-review",
+      "when": "July 27, 2001",
+      "title": "Ninth Circuit reaffirms release in a Cambodian detention case after Supreme Court review",
+      "summary": "The court applied the Supreme Court’s interpretation of the detention statute to a case arising in Seattle. It held that the continued custody could not be justified where the government had not shown a significant likelihood of removal in the foreseeable future.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Kim Ho Ma v. Ashcroft, 257 F.3d 1095",
+          "url": "https://static.case.law/f3d/257/html/1095-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Kim Ho Ma v. Ashcroft, 257 F.3d 1095",
+          "url": "https://static.case.law/f3d/257/cases/1095-01.json"
+        }
+      ],
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "id": "eighth-circuit-requires-fuller-analysis-of-participation-in-persecution-in-a-guatemalan-case",
+      "when": "August 15, 2001",
+      "title": "Eighth Circuit requires fuller analysis of participation in persecution in a Guatemalan case",
+      "summary": "The applicant had been forced into the service of an armed group. The court returned the case because the immigration board needed to examine his actual conduct more closely before applying the statutory bar to protection.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Eighth Circuit, Hernandez v. Reno, 258 F.3d 806",
+          "url": "https://static.case.law/f3d/258/html/0806-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Hernandez v. Reno, 258 F.3d 806",
+          "url": "https://static.case.law/f3d/258/cases/0806-01.json"
+        }
+      ]
+    },
+    {
+      "id": "second-circuit-orders-reconsideration-of-a-chinese-asylum-case-involving-population-control-policy",
+      "when": "September 5, 2001",
+      "title": "Second Circuit orders reconsideration of a Chinese asylum case involving population-control policy",
+      "summary": "The court reviewed how the immigration board had treated a filing seeking to introduce additional evidence. It reversed the denial of reopening and required the agency to address the record under the applicable standards.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Second Circuit, Ke Zhen Zhao v. United States Department of Justice, 265 F.3d 83",
+          "url": "https://static.case.law/f3d/265/html/0083-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Ke Zhen Zhao v. United States Department of Justice, 265 F.3d 83",
+          "url": "https://static.case.law/f3d/265/cases/0083-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-holds-that-district-courts-can-hear-a-constitutional-challenge-to-a-removal-order-through-habeas-corpus",
+      "when": "September 12, 2001",
+      "title": "Third Circuit holds that district courts can hear a constitutional challenge to a removal order through habeas corpus",
+      "summary": "The court applied recent Supreme Court precedent preserving habeas jurisdiction under the 1996 immigration laws. The ruling allowed a due process claim to be heard without deciding whether the underlying claim should succeed.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Chmakov v. Blackman, 266 F.3d 210",
+          "url": "https://static.case.law/f3d/266/html/0210-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Chmakov v. Blackman, 266 F.3d 210",
+          "url": "https://static.case.law/f3d/266/cases/0210-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-separates-a-pennsylvania-vehicular-homicide-conviction-from-the-federal-crime-of-violence-category",
+      "when": "October 16, 2001",
+      "title": "Third Circuit separates a Pennsylvania vehicular homicide conviction from the federal crime-of-violence category",
+      "summary": "The court concluded that the state misdemeanor did not meet the federal definition necessary to classify it as an aggravated felony. That ruling affected both the basis for removal and the court’s authority to hear the petition.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Francis v. Reno, 269 F.3d 162",
+          "url": "https://static.case.law/f3d/269/html/0162-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Francis v. Reno, 269 F.3d 162",
+          "url": "https://static.case.law/f3d/269/cases/0162-01.json"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "third-circuit-rules-on-legal-fees-after-an-immigration-detention-case-involving-classified-evidence",
+      "when": "December 5, 2001",
+      "title": "Third Circuit rules on legal fees after an immigration detention case involving classified evidence",
+      "summary": "A detained person had obtained relief through a federal court and sought to have the government pay his legal fees. The appeals court reversed the fee award after examining whether the government’s position was substantially justified.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Kiareldeen v. Ashcroft, 273 F.3d 542",
+          "url": "https://static.case.law/f3d/273/html/0542-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Kiareldeen v. Ashcroft, 273 F.3d 542",
+          "url": "https://static.case.law/f3d/273/cases/0542-01.json"
+        }
+      ],
+      "states": [
+        "NJ"
+      ]
+    },
+    {
+      "id": "third-circuit-requires-an-individualized-bond-hearing-in-a-pennsylvania-immigration-detention-case",
+      "when": "December 19, 2001",
+      "title": "Third Circuit requires an individualized bond hearing in a Pennsylvania immigration detention case",
+      "summary": "The court ruled that mandatory detention in the circumstances before it violated substantive due process without a chance to seek release based on individual risk. It returned the case for a hearing on whether continued custody was justified.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Patel v. Zemski, 275 F.3d 299",
+          "url": "https://static.case.law/f3d/275/html/0299-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Patel v. Zemski, 275 F.3d 299",
+          "url": "https://static.case.law/f3d/275/cases/0299-01.json"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "eleventh-circuit-addresses-firm-resettlement-in-costa-rica-in-a-cuban-asylum-case",
+      "when": "December 19, 2001",
+      "title": "Eleventh Circuit addresses firm resettlement in Costa Rica in a Cuban asylum case",
+      "summary": "The court considered whether the applicant had made a home in another country before traveling to the United States. It upheld the agency’s finding that firm resettlement affected his eligibility for asylum.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Eleventh Circuit, Barreto-Claro v. U.S. Attorney General, 275 F.3d 1333",
+          "url": "https://static.case.law/f3d/275/html/1334-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Barreto-Claro v. U.S. Attorney General, 275 F.3d 1333",
+          "url": "https://static.case.law/f3d/275/cases/1334-01.json"
+        }
+      ]
+    },
+    {
+      "id": "portland-s-refugee-community-organization-adopts-a-name-that-includes-immigrants",
+      "when": "2001",
+      "title": "Portland’s refugee community organization adopts a name that includes immigrants",
+      "summary": "The nonprofit became the Immigrant and Refugee Community Organization. The name change reflected work that had grown beyond its original resettlement services to include people arriving through other immigration pathways.",
+      "sources": [
+        {
+          "title": "Immigrant and Refugee Community Organization, mission and history",
+          "url": "https://irco.org/who-we-are/mission-history/"
+        }
+      ],
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "id": "arizona-immigrant-and-refugee-services-begins-resettling-refugees-in-phoenix",
+      "when": "2001",
+      "title": "Arizona Immigrant and Refugee Services begins resettling refugees in Phoenix",
+      "summary": "The agency had started as an organization providing services to residents of inner-city Phoenix. It added formal refugee resettlement in 2001 and helped newly arrived families connect with housing, language instruction, and employment assistance.",
+      "sources": [
+        {
+          "title": "Arizona Immigrant and Refugee Services, program history",
+          "url": "https://airsaz.org/"
+        }
+      ],
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "id": "liberian-refugees-and-parishioners-form-a-refugee-support-program-in-baltimore",
+      "when": "2001",
+      "title": "Liberian refugees and parishioners form a refugee support program in Baltimore",
+      "summary": "The Episcopal Refugee and Immigrant Center Alliance began through the Cathedral of the Incarnation. Refugees from Liberia's civil war helped establish the program to guide other people arriving after displacement.",
+      "sources": [
+        {
+          "title": "Episcopal Refugee and Immigrant Center Alliance, Our Story",
+          "url": "https://erica-baltimore.org/our-story/"
+        }
+      ],
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "id": "arab-american-family-services-forms-in-the-southern-chicago-suburbs",
+      "when": "2001",
+      "title": "Arab American Family Services forms in the southern Chicago suburbs",
+      "summary": "Two social work professionals established a nonprofit serving Arab American families. It grew to provide help with immigration issues alongside other services responding to linguistic and cultural barriers.",
+      "sources": [
+        {
+          "title": "Metropolitan Water Reclamation District of Greater Chicago, board resolution recognizing Arab American Family Services",
+          "url": "https://mwrd.legistar.com/View.ashx?GUID=11ddb7e5-1b68-48ba-a88e-45cfd1417f4a&ID=117106&M=AO&N=RmluYWwgQWdlbmRhIFBhY2tldCAtIDA0LjIxLjIwMjIgQm9hcmQgTWVldGluZw%3D%3D#page=61"
+        }
+      ],
+      "states": [
+        "IL"
+      ]
+    },
+    {
+      "id": "immigrant-and-refugee-women-form-a-support-network-in-harrisburg",
+      "when": "May 2001",
+      "title": "Immigrant and refugee women form a support network in Harrisburg",
+      "summary": "A group of women started the Pennsylvania Immigrant and Refugee Women’s Network to help newcomers build local leadership and find services. In its early years, volunteers provided referrals and direct support while the organization developed its programs.",
+      "sources": [
+        {
+          "title": "Pennsylvania Immigrant and Refugee Women’s Network, organizational history",
+          "url": "https://www.pairwn.org/about-us/history/"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "a-day-labor-center-opens-in-concord",
+      "when": "2001",
+      "title": "A day labor center opens in Concord",
+      "summary": "The center that became part of Monument Impact created an organized place for day laborers to connect with local employers and homeowners. It linked workers with short-term employment while supporting fair wages and peer cooperation.",
+      "sources": [
+        {
+          "title": "Monument Impact, Day Labor Center history",
+          "url": "https://monumentimpact.org/programs/cross-cutting-programs-strategies/day-labor-center/"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "los-angeles-garment-workers-gain-a-dedicated-worker-center",
+      "when": "2001",
+      "title": "Los Angeles garment workers gain a dedicated worker center",
+      "summary": "Immigrant rights groups and worker advocates established the Garment Worker Center after organizing that followed the El Monte forced-labor case. The center helped garment workers respond to wage violations and organize around conditions in the industry.",
+      "sources": [
+        {
+          "title": "Garment Worker Center, organizational history",
+          "url": "https://garmentworkercenter.org/history-of-the-garment-worker-center/"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "san-francisco-launches-a-pilot-for-internationally-trained-health-workers",
+      "when": "2001",
+      "title": "San Francisco launches a pilot for internationally trained health workers",
+      "summary": "City College of San Francisco and San Francisco State University created the Welcome Back Center. The pilot helped immigrant health professionals understand licensing, language, and education requirements that affected their ability to return to work in their fields.",
+      "sources": [
+        {
+          "title": "Welcome Back Initiative, San Francisco center history",
+          "url": "https://www.wbcenters.org/sf-wbc.html"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "california-ends-an-expiration-date-for-immigrant-cash-assistance",
+      "when": "July 30, 2001",
+      "title": "California ends an expiration date for immigrant cash assistance",
+      "summary": "Assembly Bill 429 removed the time limit on an extension of the Cash Assistance Program for Immigrants. It also revised how long some applicants’ sponsors’ finances were counted when determining eligibility.",
+      "sources": [
+        {
+          "title": "California Department of Social Services, All-County Letter 01-61 and statutory text",
+          "url": "https://www.cdss.ca.gov/lettersnotices/entres/getinfo/acl01/pdf/01-61.pdf#page=1"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "california-expands-funding-flexibility-for-farmworker-housing",
+      "when": "2001",
+      "title": "California expands funding flexibility for farmworker housing",
+      "summary": "Assembly Bill 807 gave the state housing agency more discretion to support temporary as well as permanent farmworker housing. It identified an existing housing grant program as the vehicle for this assistance.",
+      "sources": [
+        {
+          "title": "California Assembly Journal, Governor’s signing message on Assembly Bill 807",
+          "url": "https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/adj101601_0.pdf#page=72"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "california-authorizes-napa-county-to-organize-and-fund-farmworker-housing",
+      "when": "2001",
+      "title": "California authorizes Napa County to organize and fund farmworker housing",
+      "summary": "Assembly Bill 1550 permitted Napa County to create a service area dedicated to housing agricultural workers. The authority covered acquiring, building, leasing, and maintaining housing.",
+      "sources": [
+        {
+          "title": "California Legislature, analysis of the authority created under AB 1550",
+          "url": "https://alcl.assembly.ca.gov/sites/alcl.assembly.ca.gov/files/SB%20240%20analysis.pdf#page=3"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "bush-and-fox-identify-next-steps-in-u-s-mexico-migration-talks",
+      "when": "September 6, 2001",
+      "title": "Bush and Fox identify next steps in U.S.–Mexico migration talks",
+      "summary": "The presidents issued a joint statement calling for safer and more orderly migration, protection for migrants, and action against smuggling. It recorded the results of months of negotiations that had started earlier that year.",
+      "sources": [
+        {
+          "title": "White House archives, Joint Statement between the United States and Mexico",
+          "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010906-8.html"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-asks-federally-funded-agencies-to-address-anti-immigrant-and-anti-arab-backlash",
+      "when": "November 5, 2001",
+      "title": "Justice Department asks federally funded agencies to address anti-immigrant and anti-Arab backlash",
+      "summary": "The memorandum documented reports of violence, threats, and discrimination affecting Arab Americans and people of Middle Eastern and South Asian descent after September 11. It reminded recipients of federal aid of their responsibility to provide services without discrimination.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Office of Justice Programs, November 5 memorandum",
+          "url": "https://www.ojp.gov/topics/articles/memorandum-regarding-post-911-violence-against-arab-americans"
+        }
+      ]
+    },
+    {
+      "id": "ins-revises-the-list-of-countries-eligible-for-visa-free-airport-transit",
+      "when": "January 5, 2001",
+      "title": "INS revises the list of countries eligible for visa-free airport transit",
+      "summary": "The rule changed which travelers could pass through the United States en route to another country without first obtaining a visa. The changes applied under the separate Transit Without Visa program used by participating carriers.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 1017, Update of the List of Countries Whose Citizens or Nationals Are Ineligible for Transit Without Visa (TWOV) Privileges to the United States Under the TWOV Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-05/html/01-354.htm"
+        }
+      ]
+    },
+    {
+      "id": "education-department-invites-grants-for-vocational-rehabilitation-of-migrant-farmworkers",
+      "when": "January 18, 2001",
+      "title": "Education Department invites grants for vocational rehabilitation of migrant farmworkers",
+      "summary": "The grant competition supported services for migrant and seasonal agricultural workers with disabilities. Its aim was to help eligible workers prepare for and maintain employment.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 4800, Migrant and Seasonal Farmworkers Program; Notice Inviting Applications for New Awards for Fiscal Year (FY) 2001",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-18/html/01-1528.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-standardizes-review-of-deportation-waivers-in-cases-pending-before-april-1996",
+      "when": "January 22, 2001",
+      "title": "Justice Department standardizes review of deportation waivers in cases pending before April 1996",
+      "summary": "The rule provided a uniform procedure for certain permanent residents whose cases began before the 1996 antiterrorism law. It sought to resolve differences in administration of the former section 212(c) waiver.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 6436, Executive Office for Immigration Review; Section 212(c) Relief for Certain Aliens in Deportation Proceedings Before April 24, 1996",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-01-22/html/01-1785.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-revises-grounds-on-which-consular-officers-could-refuse-temporary-visas",
+      "when": "February 15, 2001",
+      "title": "State Department revises grounds on which consular officers could refuse temporary visas",
+      "summary": "The rule added two statutory grounds of ineligibility to the consular regulations. It also incorporated a restriction on where those who overstayed previously authorized visits could apply for a new visa.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 10363, Documentation of Immigrants and Nonimmigrants Under the Immigration and Nationality Act, as Amended-Refusal of Individual Visas",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-15/html/01-3754.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-obtains-approval-to-collect-information-required-under-its-updated-h-1b-rules",
+      "when": "February 20, 2001",
+      "title": "Labor Department obtains approval to collect information required under its updated H-1B rules",
+      "summary": "The notice put into effect record and application requirements that followed changes to the specialty-occupation program. It described the parts of the previous rule that depended on federal permission to collect information from employers.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 10814, Labor Condition Applications and Requirements for Employers Using Nonimmigrants on H-1B Visas in Specialty Occupations and as Fashion Models; Labor Certification Process for Permanent Employment of Aliens in the United States",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-20/html/01-4119.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-lets-some-o-and-p-visa-holders-renew-their-visas-within-the-united-states",
+      "when": "February 28, 2001",
+      "title": "State Department lets some O and P visa holders renew their visas within the United States",
+      "summary": "The rule extended domestic revalidation to qualifying workers in the O and P classifications. Eligible people maintaining status could obtain a new visa before a temporary trip abroad instead of applying only after leaving.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 12737, Bureau of Consular Affairs; Visas: Reissuance of O and P Nonimmigrant Visas",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-28/html/01-4769.htm"
+        }
+      ]
+    },
+    {
+      "id": "new-york-immigration-district-announces-the-last-meetings-of-its-advisory-council",
+      "when": "March 14, 2001",
+      "title": "New York immigration district announces the last meetings of its advisory council",
+      "summary": "The district scheduled the closing sessions of a council that gave community leaders and local officials access to the regional immigration office. The meetings were part of an effort to improve how the agency responded to its local customers.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 14938, Announcement of the Final Three Meetings of the District Advisory Council on Immigration Matters",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-03-14/html/01-6307.htm"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "nasa-issues-language-access-guidance-for-organizations-receiving-its-federal-support",
+      "when": "March 15, 2001",
+      "title": "NASA issues language access guidance for organizations receiving its federal support",
+      "summary": "The guidance explained how inadequate services for people with limited English proficiency could create a barrier under federal civil rights law. It set out how federally supported programs could take reasonable steps to make their services accessible.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 15141, Title VI of the Civil Rights Act of 1964, as Amended: Policy Guidance on the Prohibition Against National Origin Discrimination As It Affects Persons With Limited English Proficiency",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-03-15/html/01-6500.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-establishes-a-special-immigrant-visa-classification-for-eligible-international-broadcasters",
+      "when": "March 19, 2001",
+      "title": "State Department establishes a special immigrant visa classification for eligible international broadcasters",
+      "summary": "The department implemented a statutory pathway for certain employees of U.S. international broadcasting programs and their grantees. The rule allowed qualifying employees to obtain immigrant visa classifications through the consular system.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 15349, Visas: Documentation of Immigrants-International Broadcasters",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-03-19/html/01-6477.htm"
+        }
+      ]
+    },
+    {
+      "id": "ins-removes-colombian-nationals-from-the-airport-transit-visa-exception",
+      "when": "March 30, 2001",
+      "title": "INS removes Colombian nationals from the airport transit visa exception",
+      "summary": "The rule made people traveling with Colombian nationality ineligible for transit without a visa under the covered arrangement. The change applied to qualifying international connections through the United States as well as travelers whose destination was abroad.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 17321, Adding Colombia to the List of Countries Whose Citizens or Nationals Are Ineligible for Transit Without Visa (TWOV) Privileges to the United States Under the TWOV Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-03-30/html/01-7914.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-reduces-border-crossing-card-fees-for-some-mexican-children",
+      "when": "April 2, 2001",
+      "title": "State Department reduces border crossing card fees for some Mexican children",
+      "summary": "The rule allowed consular officers in Mexico to charge a reduced application fee for qualifying children younger than fifteen. It applied to the combined temporary visa and machine-readable border crossing card.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 17510, Visas: Nonimmigrant Visa Fees-Fee Reduction for Border Crossing Cards for Mexicans Under Age 15",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-04-02/html/01-8038.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-invites-grants-on-citizenship-and-national-origin-discrimination-at-work",
+      "when": "April 19, 2001",
+      "title": "Justice Department invites grants on citizenship and national-origin discrimination at work",
+      "summary": "The program supported public education on federal protections during hiring and employment verification. The agency sought projects that explained the law to workers, employers, and organizations that served immigrant communities.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 20157, Civil Rights Division; Office of Special Counsel for Immigration Related Unfair Employment Practices; Immigration Related Employment Discrimination Public Education Grants",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-04-19/html/01-9701.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-office-opens-a-new-standing-competition-for-services-to-recent-arrivals",
+      "when": "May 9, 2001",
+      "title": "Refugee office opens a new standing competition for services to recent arrivals",
+      "summary": "The revised announcement replaced an earlier grant program notice and sought projects in four areas. It included efforts to resettle refugees in communities able to support them and to strengthen services for people who had recently arrived.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 23705, ORR Standing Announcement for Services to Recently Arrived Refugees 1",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-05-09/html/01-11680.htm"
+        }
+      ]
+    },
+    {
+      "id": "federal-health-agency-announces-a-study-opportunity-at-a-western-new-york-border-crossing",
+      "when": "June 1, 2001",
+      "title": "Federal health agency announces a study opportunity at a western New York border crossing",
+      "summary": "The Centers for Disease Control and Prevention sought research on respiratory effects from vehicle traffic near a crossing between Canada and the United States. The grant proposal was an example of examining how the daily movement of people and goods affected neighboring residents.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 29821, An Assessment of Respiratory Health Effects From Exposure to Traffic Particulate Emissions at a U.S.-Canada Border Crossing in Western New York; Notice of Availability of Funds",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-01/html/01-13736.htm"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "ins-sets-certificate-procedures-for-children-covered-by-the-new-citizenship-law",
+      "when": "June 13, 2001",
+      "title": "INS sets certificate procedures for children covered by the new citizenship law",
+      "summary": "The rule implemented the Child Citizenship Act for children who acquired U.S. citizenship automatically. It also revised application procedures for eligible children abroad seeking citizenship through a U.S.-citizen parent.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 32138, Children Born Outside the United States; Applications for Certificate of Citizenship",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-13/html/01-14579.htm"
+        }
+      ]
+    },
+    {
+      "id": "the-state-department-restores-visa-free-airport-transit-to-eligible-russian-travelers",
+      "when": "June 15, 2001",
+      "title": "The State Department restores visa-free airport transit to eligible Russian travelers",
+      "summary": "The rule removed Russia from the consular list of countries whose nationals could not transit under the relevant visa exception. It aligned consular regulations with the immigration service’s decision on Russia’s program eligibility.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 32540, Documentation of Nonimmigrants Under the Immigration and Nationality Act, as Amended: Aliens Ineligible To Transit Without Visas (TWOV)-Russia",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-15/html/01-15051.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-adds-visa-codes-for-broadcasters-trafficking-survivors-and-other-entrants",
+      "when": "June 18, 2001",
+      "title": "State Department adds visa codes for broadcasters, trafficking survivors, and other entrants",
+      "summary": "The final rule gave consular officers classification symbols for categories recently created by Congress. It included permanent visa designations for certain broadcasters and temporary classifications for trafficking survivors and some victims of other crimes.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 32740, Visas: Documentation of Immigrants and Nonimmigrants-Visa Classification Symbols",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-18/html/01-15050.htm"
+        }
+      ]
+    },
+    {
+      "id": "bush-restricts-entry-for-people-obstructing-stability-in-the-western-balkans",
+      "when": "June 29, 2001",
+      "title": "Bush restricts entry for people obstructing stability in the Western Balkans",
+      "summary": "The proclamation suspended immigrant and temporary entry for covered people responsible for acts that threatened stabilization or involved wartime atrocities. It used U.S. visa restrictions to support peace efforts in the region.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 34775, Suspension of Entry as Immigrants and Nonimmigrants of Persons Responsible for Actions That Threaten International Stabilization Efforts in the Western Balkans, and Persons Responsible for Wartime Atrocities in That Region",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-06-29/html/01-16667.htm"
+        }
+      ]
+    },
+    {
+      "id": "ins-gives-some-honduran-and-nicaraguan-tps-holders-extra-time-to-obtain-new-work-cards",
+      "when": "July 3, 2001",
+      "title": "INS gives some Honduran and Nicaraguan TPS holders extra time to obtain new work cards",
+      "summary": "After extending the countries’ Temporary Protected Status, the agency anticipated a gap while renewal cards were processed. The notice continued the validity of existing employment documentation for eligible people during the transition.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 35270, Automatic Extension of Work Authorization for Hondurans and Nicaraguans Under Temporary Protected Status Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-03/html/01-16745.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-office-announces-state-social-services-funding-with-a-health-and-employment-set-aside",
+      "when": "July 6, 2001",
+      "title": "Refugee office announces state social services funding with a health and employment set-aside",
+      "summary": "The notice issued final state allocations for fiscal 2001. Part of the funding was reserved for projects such as connecting eligible refugee families to children's health insurance and supporting services in communities with special needs.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 35652, Refugee Resettlement Program: Final Notice of Allocations to States of FY 2001 Funds for Refugee Social Services",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-06/html/01-16938.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-office-issues-final-targeted-assistance-awards-for-fiscal-2001",
+      "when": "July 20, 2001",
+      "title": "Refugee office issues final targeted assistance awards for fiscal 2001",
+      "summary": "The program directed separate allocations to local areas where many refugees had been resettled and additional services were needed. The final notice laid out how states could obtain the funds.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 37994, Refugee Resettlement Program; Availability of Formula Allocation Funding for FY 2001 Targeted Assistance Grants for Services to Refugees in Local Areas of High Need",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-07-20/html/01-18142.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-opens-the-fiscal-2003-diversity-visa-registration-process",
+      "when": "August 1, 2001",
+      "title": "State Department opens the fiscal 2003 Diversity Visa registration process",
+      "summary": "The department set the 2001 entry period and told prospective immigrants which countries qualified. The notice explained that selection in the drawing gave a person an opportunity to apply for a visa rather than an automatic right to immigrate.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 39811, Bureau of Consular Affairs; Registration for the Diversity Immigrant (DV-2003) Visa Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-08-01/html/01-19025.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-announces-wage-and-travel-rates-for-temporary-agricultural-workers-in-2001",
+      "when": "August 2, 2001",
+      "title": "Labor Department announces wage and travel rates for temporary agricultural workers in 2001",
+      "summary": "The notice set adverse-effect wages for employers seeking to hire through the H-2A program. It also updated the meal charges and travel reimbursement rules that could apply to those jobs.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 40298, Labor Certification Process for the Temporary Employment of Aliens in Agriculture and Logging in the United States: 2001 Adverse Effect Wage Rates, Allowable Charges for Agricultural and Logging Workers' Meals, And Maximum Travel Subsistence Reimbursement",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-08-02/html/01-19298.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-increases-the-immigration-appeals-board-to-twenty-three-members",
+      "when": "September 12, 2001",
+      "title": "Justice Department increases the immigration appeals board to twenty-three members",
+      "summary": "The rule added two permanent seats to address the board’s growing caseload. It continued an earlier expansion of the agency’s capacity to review immigration judges’ decisions.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 47379, Executive Office for Immigration Review; Board of Immigration Appeals; 23 Board Members",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-09-12/html/01-22906.htm"
+        }
+      ]
+    },
+    {
+      "id": "immigration-officials-seek-views-on-which-construction-activity-qualifies-for-a-business-visa",
+      "when": "September 19, 2001",
+      "title": "Immigration officials seek views on which construction activity qualifies for a business visa",
+      "summary": "The notice asked how to distinguish hands-on construction from work that could be carried out during a temporary business visit. The government sought comments before defining the limits of the visitor category.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 48223, Construction Work and the B Nonimmigrant Visa Classification",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-09-19/html/01-23327.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-delays-a-planned-transfer-of-authority-over-h-2a-petitions-again",
+      "when": "September 27, 2001",
+      "title": "Labor Department delays a planned transfer of authority over H-2A petitions again",
+      "summary": "The department postponed its regulation for taking over certain agricultural worker petitions because the immigration service was delaying the delegation. The delay kept the existing division of responsibility in place.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 49275, Labor Certification and Petition Process for the Temporary Employment of Nonimmigrant Aliens in Agriculture in the United States; Delegation of Authority To Adjudicate Petitions; Deferral of Effective Date",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-09-27/html/01-24208.htm"
+        }
+      ]
+    },
+    {
+      "id": "bush-authorizes-emergency-migration-assistance-following-displacement-from-afghanistan",
+      "when": "October 9, 2001",
+      "title": "Bush authorizes emergency migration assistance following displacement from Afghanistan",
+      "summary": "The public determination provided up to $25 million from a U.S. emergency refugee fund to respond to urgent needs. It authorized support through organizations working with refugees, displaced people, and other people at risk.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 51291, Determination Pursuant to Section 2(c)(1) of the Migration and Refugee Assistance Act of 1962, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-10-09/html/01-25389.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-revises-the-documentation-required-for-irish-peace-program-visas",
+      "when": "October 16, 2001",
+      "title": "State Department revises the documentation required for Irish peace program visas",
+      "summary": "The rule changed how participants in the cultural and training program could show consular officers that they had been selected. It specified what the administrator’s certification letter should contain.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 52500, Visas: Nonimmigrant Classes: Irish Peace Process Cultural and Training Program Visitors, Q Classification",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-10-16/html/01-25597.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-finalizes-revised-procedures-for-the-diversity-visa-lottery",
+      "when": "October 26, 2001",
+      "title": "State Department finalizes revised procedures for the Diversity Visa lottery",
+      "summary": "The final rule adopted changes to lottery registration and selection that had first been announced in July 2001. The department explained how the rules would improve verification and apply the program’s statutory eligibility requirements.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 54135, Visas: Documentation of Immigrants Under the Immigration and Nationality Act-Diversity Visas",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-10-26/html/01-27013.htm"
+        }
+      ]
+    },
+    {
+      "id": "ins-introduces-a-revised-naturalization-application",
+      "when": "November 16, 2001",
+      "title": "INS introduces a revised naturalization application",
+      "summary": "The new N-400 incorporated recent legislation and updated the information applicants needed to provide. The notice announced that, starting January 2002, the new edition would be the only one accepted.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 57737, Implementation of Revised Application for Naturalization, Form N-400",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-11-16/html/01-28755.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-establishes-web-filing-for-h-1b-labor-condition-applications",
+      "when": "December 5, 2001",
+      "title": "Labor Department establishes web filing for H-1B labor condition applications",
+      "summary": "The final rule let covered employers submit the applications electronically using a web form. This moved a major step of the specialty-occupation hiring process online ahead of its January 2002 effective date.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 63298, Labor Condition Applications and Requirements for Employers Using Nonimmigrants on H-1B Visas; Implementation of Electronic Filing",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-12-05/html/01-30054.htm"
+        }
+      ]
+    },
+    {
+      "id": "ins-updates-immigration-application-naturalization-and-fingerprint-fees",
+      "when": "December 21, 2001",
+      "title": "INS updates immigration application, naturalization, and fingerprint fees",
+      "summary": "The final rule revised fees for a range of immigration petitions and applications, including citizenship requests. It explained how user fees funded adjudication and related support services.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 65811, Adjustment of Certain Fees of the Immigration Examinations Fee Account",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-12-21/html/01-31452.htm"
+        }
+      ]
+    },
+    {
+      "id": "ins-continues-a-carrier-agreement-governing-fines-for-improperly-documented-arrivals",
+      "when": "December 28, 2001",
+      "title": "INS continues a carrier agreement governing fines for improperly documented arrivals",
+      "summary": "The notice extended the agreement available to qualifying airlines and shipping companies. Carriers could seek reductions in fines by meeting the program’s requirements for personnel training and document checks.",
+      "sources": [
+        {
+          "title": "Federal Register, 66 FR 67318, Extension of Memorandum of Understanding for Fines Mitigation Under Section 273 of the Immigration and Nationality Act",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2001-12-28/html/01-31913.htm"
+        }
+      ]
     }
   ],
   "2002": [
