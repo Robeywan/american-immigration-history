@@ -54958,6 +54958,997 @@
       "states": [
         "WA"
       ]
+    },
+    {
+      "id": "texas-governor-declines-to-consent-to-new-refugee-placements",
+      "when": "January 10, 2020",
+      "title": "Texas governor declines to consent to new refugee placements",
+      "summary": "Governor Greg Abbott said Texas would withhold consent under the federal order making refugee resettlement subject to state and local approval. Resettlement organizations were already challenging the federal policy in court.",
+      "sources": [
+        {
+          "title": "HIAS, response to the Texas refugee resettlement decision",
+          "url": "https://hias.org/statements/hias-decries-decision-gov-abbott-block-refugee-resettlement-texas/"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "maryland-federal-judge-blocks-refugee-placement-consent-requirement",
+      "when": "January 15, 2020",
+      "title": "Maryland federal judge blocks refugee placement consent requirement",
+      "summary": "A district judge granted a preliminary injunction sought by three resettlement agencies. The order stopped enforcement of the federal requirement for state and local consent while the case proceeded.",
+      "sources": [
+        {
+          "title": "U.S. District Court, preliminary injunction in HIAS v. Trump",
+          "url": "https://hias.org/wp-content/uploads/order.pdf#page=1"
+        }
+      ],
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "id": "chicago-opens-city-pandemic-assistance-to-immigrants-and-refugees",
+      "when": "April 7, 2020",
+      "title": "Chicago opens city pandemic assistance to immigrants and refugees",
+      "summary": "Mayor Lori Lightfoot issued an order providing equal access to city benefits and services regardless of citizenship or immigration status. The order included emergency programs for residents and businesses affected by the pandemic.",
+      "sources": [
+        {
+          "title": "Chicago City Clerk, Executive Order 2020-2",
+          "url": "https://www.chicityclerk.com/reports/equal-access-city-benefits-and-services"
+        }
+      ],
+      "states": [
+        "IL"
+      ]
+    },
+    {
+      "id": "washington-opens-applications-for-its-immigrant-relief-fund",
+      "when": "October 21, 2020",
+      "title": "Washington opens applications for its Immigrant Relief Fund",
+      "summary": "The state allocated $40 million in federal funds for Washington workers unable to use certain other pandemic relief programs because of immigration status. Immigrant-led organizations partnered in the program.",
+      "sources": [
+        {
+          "title": "Washington governor's office, Immigrant Relief Fund announcement",
+          "url": "https://content.govdelivery.com/accounts/WAGOV/bulletins/2a8915b"
+        }
+      ],
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "id": "community-organizations-establish-oregon-worker-relief",
+      "when": "Spring 2020",
+      "title": "Community organizations establish Oregon Worker Relief",
+      "summary": "The coalition created a relief fund for immigrant workers losing income during the pandemic who were excluded from unemployment insurance or federal payments. Community partners helped organize statewide application support.",
+      "sources": [
+        {
+          "title": "Seeding Justice, history of the Oregon Worker Relief Fund",
+          "url": "https://www.seedingjustice.org/wp-content/uploads/2021/07/Community-Funds-Overview.pdf#page=1"
+        },
+        {
+          "title": "Oregon Public Broadcasting, reporting on the rollout",
+          "url": "https://www.opb.org/news/article/undocumented-worker-oregon-relief-fund-unemployment/"
+        }
+      ],
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "id": "colorado-donors-and-nonprofits-start-the-left-behind-workers-fund",
+      "when": "2020",
+      "title": "Colorado donors and nonprofits start the Left Behind Workers Fund",
+      "summary": "The fund provided emergency cash to workers who could not access major federal pandemic supports, including workers excluded because of immigration status. Local nonprofits helped reach people in multiple communities.",
+      "sources": [
+        {
+          "title": "Impact Charitable, 2020 program review",
+          "url": "https://impactcharitable.org/year-in-review/2020/"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "id": "tenement-museum-moves-immigrant-history-programming-online",
+      "when": "2020",
+      "title": "Tenement Museum moves immigrant history programming online",
+      "summary": "The Lower East Side museum created digital exhibits and virtual tours when the pandemic closed its buildings. It used oral histories, photographs and objects to interpret the lives of former residents, including through live verbal description programs.",
+      "sources": [
+        {
+          "title": "National Endowment for the Humanities, Tenement Museum project narrative",
+          "url": "https://www.neh.gov/sites/default/files/inline-files/FOIA%2022-30%20Lower%20East%20Side%20Tenement%20Museum.pdf#page=4"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "new-jersey-opens-emergency-licensure-for-physicians-trained-abroad",
+      "when": "April 16, 2020",
+      "title": "New Jersey opens emergency licensure for physicians trained abroad",
+      "summary": "The program allowed eligible foreign-licensed physicians with permission to work in the United States to apply for temporary state licenses. It was designed to meet unusual demand for clinical staff in the pandemic.",
+      "sources": [
+        {
+          "title": "New Jersey State Library, temporary foreign physician licensure fact sheet",
+          "url": "https://dspace.njstatelib.org/server/api/core/bitstreams/7d0d1bb6-fc75-4a18-afd4-c5d409a788de/content#page=2"
+        }
+      ],
+      "states": [
+        "NJ"
+      ]
+    },
+    {
+      "id": "vermont-enacts-an-economic-relief-program-for-residents-excluded-from-federal-stimulus",
+      "when": "October 2, 2020",
+      "title": "Vermont enacts an economic relief program for residents excluded from federal stimulus",
+      "summary": "Its budget established the Coronavirus Economic Stimulus Equity Program. It covered qualifying Vermont residents who had been ineligible for a federal stimulus payment because of immigration status and certain dependent children.",
+      "sources": [
+        {
+          "title": "Vermont Legislature, Act 154, section B.1122",
+          "url": "https://legislature.vermont.gov/Documents/2020/Docs/ACTS/ACT154/ACT154%20As%20Enacted.pdf#page=130"
+        }
+      ],
+      "states": [
+        "VT"
+      ]
+    },
+    {
+      "id": "colorado-expands-its-earned-income-tax-credit-to-some-itin-filers",
+      "when": "July 1, 2020",
+      "title": "Colorado expands its earned income tax credit to some ITIN filers",
+      "summary": "A state tax law allowed qualifying residents who used an individual taxpayer identification number to claim the state earned income credit. The policy extended the credit to some families that could not claim the federal benefit.",
+      "sources": [
+        {
+          "title": "Colorado Department of Revenue, 2020 legislative digest",
+          "url": "https://spl.cde.state.co.us/artemis/revserials/rev11internet/rev112020internet.pdf#page=100"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "id": "northgate-markets-settle-an-asylee-s-claim-over-work-authorization-documents",
+      "when": "December 28, 2020",
+      "title": "Northgate markets settle an asylee's claim over work authorization documents",
+      "summary": "The federal investigation found that Northgate rejected an unrestricted Social Security card and demanded an additional immigration document. The business agreed to back pay and a civil penalty.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Northgate Gonzalez Markets, Inc, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1121211/dl?inline"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "ikon-systems-settles-claims-involving-recruiting-preferences-for-temporary-visa-holders",
+      "when": "December 8, 2020",
+      "title": "Ikon Systems settles claims involving recruiting preferences for temporary visa holders",
+      "summary": "Federal investigators found a series of technology job advertisements that preferred applicants with specified temporary work visas. The agreement addressed discrimination against workers otherwise authorized to take the jobs.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Ikon Systems, LLC, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1110086/dl?inline"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "justice-department-files-an-employment-immigration-complaint-against-facebook",
+      "when": "December 3, 2020",
+      "title": "Justice Department files an employment immigration complaint against Facebook",
+      "summary": "The government alleged that Facebook discouraged applications from qualified U.S. workers for jobs it had reserved for temporary visa holders. The claim arose from recruitment for permanent labor certification.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Facebook, Complaint",
+          "url": "https://www.justice.gov/media/1108636/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "palm-beach-county-school-board-settles-a-work-document-dispute",
+      "when": "November 16, 2020",
+      "title": "Palm Beach County school board settles a work-document dispute",
+      "summary": "The Justice Department alleged that the district routinely required noncitizen workers to show DHS documents even when other papers satisfied federal law. The agreement addressed its procedures for accepting employment documents.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, School Board of Palm Beach County, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1114246/dl?inline"
+        }
+      ],
+      "states": [
+        "FL"
+      ]
+    },
+    {
+      "id": "pinnacle-logistics-settles-a-claim-by-a-worker-granted-asylum",
+      "when": "November 12, 2020",
+      "title": "Pinnacle Logistics settles a claim by a worker granted asylum",
+      "summary": "The company requested an additional immigration document after a worker had submitted valid evidence of work eligibility. A settlement addressed his dismissal and provided civil penalties and back pay.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Pinnacle Logistics, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1106061/dl?inline"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "fleetlogix-settles-a-phoenix-employment-verification-investigation",
+      "when": "November 10, 2020",
+      "title": "Fleetlogix settles a Phoenix employment verification investigation",
+      "summary": "Federal officials challenged a practice of asking noncitizens for specified documents, including refugee arrival records and green cards. The company agreed to address the way it documented employment eligibility.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Fleetlogix, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1105946/dl?inline"
+        }
+      ],
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "id": "security-firm-settles-a-discrimination-case-involving-naturalized-citizenship",
+      "when": "October 6, 2020",
+      "title": "Security firm settles a discrimination case involving naturalized citizenship",
+      "summary": "Investigators found that Security Management of South Carolina withdrew an offer because the applicant was a naturalized U.S. citizen. The agreement applied to a firm operating in South Carolina and Georgia.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Security Management of South Carolina, LLC, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1102516/dl?inline"
+        }
+      ],
+      "states": [
+        "GA",
+        "SC"
+      ]
+    },
+    {
+      "id": "wincraft-settles-work-document-claims-concerning-permanent-residents",
+      "when": "October 5, 2020",
+      "title": "WinCraft settles work-document claims concerning permanent residents",
+      "summary": "The company asked permanent residents for green cards at hiring and again during later checks. The federal agreement called for changes to those practices and a civil penalty.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, WinCraft, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1102491/dl?inline"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "allianceit-settles-a-case-over-a-citizenship-restriction-in-an-online-job-posting",
+      "when": "August 17, 2020",
+      "title": "AllianceIT settles a case over a citizenship restriction in an online job posting",
+      "summary": "Federal investigators found a recruiting advertisement from the Pleasanton technology firm that specified who could apply based on citizenship status. The company accepted related compliance measures in a settlement.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, AllianceIT, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1084251/dl?inline"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "virginia-technology-recruiter-settles-a-case-over-a-restrictive-advertisement",
+      "when": "July 27, 2020",
+      "title": "Virginia technology recruiter settles a case over a restrictive advertisement",
+      "summary": "The Justice Department investigated a posting seeking workers with particular immigration statuses and visa-based work permits. The settlement addressed how ASTA CRS screened applicants by citizenship or status.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, ASTA CRS, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1079871/dl?inline"
+        }
+      ],
+      "states": [
+        "VA"
+      ]
+    },
+    {
+      "id": "law-firm-and-staffing-company-settle-a-legal-project-discrimination-case",
+      "when": "July 23, 2020",
+      "title": "Law firm and staffing company settle a legal project discrimination case",
+      "summary": "Federal investigators found that the companies excluded work-authorized noncitizens and dual U.S. citizens from document review work. The agreement also addressed retaliation after a worker objected to the restriction.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Arnold & Porter Kaye Scholer, LLP and Law Resources, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1079586/dl?inline"
+        }
+      ],
+      "states": [
+        "DC"
+      ]
+    },
+    {
+      "id": "miami-dade-employer-settles-a-work-verification-case",
+      "when": "July 6, 2020",
+      "title": "Miami-Dade employer settles a work verification case",
+      "summary": "The government found evidence that Bel USA regularly demanded specified DHS documents from noncitizens. The settlement addressed how its Florida workforce had been asked to show eligibility.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Bel USA, LLC, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1079421/dl?inline"
+        }
+      ],
+      "states": [
+        "FL"
+      ]
+    },
+    {
+      "id": "chemart-settles-allegations-of-document-discrimination-and-retaliation",
+      "when": "June 3, 2020",
+      "title": "ChemArt settles allegations of document discrimination and retaliation",
+      "summary": "A Rhode Island worker complained after the manufacturer requested a specific immigration document during a verification check. Federal investigators concluded that the company then retaliated against her.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, ChemArt, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1074136/dl?inline"
+        }
+      ],
+      "states": [
+        "RI"
+      ]
+    },
+    {
+      "id": "randstad-settles-a-document-verification-case-at-a-new-jersey-branch",
+      "when": "May 7, 2020",
+      "title": "Randstad settles a document verification case at a New Jersey branch",
+      "summary": "Federal officials investigated the staffing company's Form I-9 and E-Verify practices in South Plainfield. The agreement addressed requests for particular papers based on workers' citizenship status.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Randstad North America, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1066431/dl?inline"
+        }
+      ],
+      "states": [
+        "NJ"
+      ]
+    },
+    {
+      "id": "minnesota-ingredients-company-settles-a-retaliation-case",
+      "when": "April 7, 2020",
+      "title": "Minnesota ingredients company settles a retaliation case",
+      "summary": "Investigators concluded that Taiyo International acted against a worker because she asserted federal protections. The settlement covered retaliation connected to work authorization procedures.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Taiyo International Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1064581/dl?inline"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "southwest-key-programs-settles-a-retaliation-complaint",
+      "when": "April 3, 2020",
+      "title": "Southwest Key Programs settles a retaliation complaint",
+      "summary": "A former employee challenged work documentation practices and was later told the organization would refuse to rehire him. The agreement provided compensation and addressed the employer's response to the complaint.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Southwest Key Programs, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1061856/dl?inline"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "maryland-construction-firm-settles-allegations-involving-h-2b-recruitment",
+      "when": "March 19, 2020",
+      "title": "Maryland construction firm settles allegations involving H-2B recruitment",
+      "summary": "Federal officials found that Hallaton passed over qualified U.S. applicants before obtaining permission to employ temporary visa workers. Its agreement set aside back pay and included recruitment safeguards.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Hallaton, Inc., Settlement Agreement",
+          "url": "https://www.justice.gov/media/1097806/dl?inline"
+        }
+      ],
+      "states": [
+        "MD"
+      ]
+    },
+    {
+      "id": "chancery-staffing-settles-litigation-over-restrictions-in-legal-hiring",
+      "when": "February 18, 2020",
+      "title": "Chancery Staffing settles litigation over restrictions in legal hiring",
+      "summary": "The company resolved allegations that it excluded work-authorized noncitizens and later dual citizens from a document review project. The 2020 settlement followed a federal complaint filed the previous year.",
+      "sources": [
+        {
+          "title": "U.S. Justice Department, Chancery Staffing Solutions, LLC aka TransPerfect Staffing Solutions, Settlement Agreement",
+          "url": "https://www.justice.gov/media/1051986/dl?inline"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-classifies-a-minnesota-threats-conviction",
+      "when": "January 2, 2020",
+      "title": "Immigration appeals board classifies a Minnesota threats conviction",
+      "summary": "The board compared Minnesota's terroristic threats statute to the federal immigration category of crimes involving moral turpitude. It held that the elements of the offense met that classification.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Salad, 27 I&N Dec. 733 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1040801/dl?inline"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-missing-court-information-on-a-charging-notice",
+      "when": "January 9, 2020",
+      "title": "Immigration appeals board considers missing court information on a charging notice",
+      "summary": "The board held that omission of the court's address or of a certificate identifying the receiving court did not take away the judge's authority to hear the case. It distinguished those defects from statutory notice questions involving other forms of relief.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Rosales Vargas and Rosales Rosales, 27 I&N Dec. 745 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1041446/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-weighs-timing-when-a-separate-application-could-change-a-removal-case",
+      "when": "January 22, 2020",
+      "title": "Immigration appeals board weighs timing when a separate application could change a removal case",
+      "summary": "The board considered a request to postpone proceedings while another authority decided an application for relief. Its ruling explained why eligibility and potential impact were important alongside the timing and availability of a decision.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of L-N-Y-, 27 I&N Dec. 755 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1072126/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-explains-when-landowners-can-qualify-as-an-asylum-social-group",
+      "when": "February 10, 2020",
+      "title": "Immigration appeals board explains when landowners can qualify as an asylum social group",
+      "summary": "The board held that landownership alone did not establish the claimed group. It required evidence about shared characteristics, clear boundaries and how the society viewed the proposed group.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of E-R-A-L-, 27 I&N Dec. 767 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1050416/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "attorney-general-directs-fresh-review-of-whether-predicted-harm-meets-the-torture-standard",
+      "when": "February 26, 2020",
+      "title": "Attorney general directs fresh review of whether predicted harm meets the torture standard",
+      "summary": "The attorney general returned a Mexican protection case to the board so it could independently apply the legal definition of torture to the facts. The decision clarified the distinction between reviewing findings and deciding what those findings mean under the law.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of R‑A‑F‑, 27 I&N Dec. 778 (A.G. 2020)",
+          "url": "https://www.justice.gov/media/1053541/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-an-interpol-notice-in-an-asylum-proceeding",
+      "when": "March 6, 2020",
+      "title": "Immigration appeals board considers an Interpol notice in an asylum proceeding",
+      "summary": "The board held that an Interpol Red Notice can be relevant evidence that a serious nonpolitical crime bar applies. It also considered whether an offense under Salvadoran law met the federal seriousness standard.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of W-E-R-B-, 27 I&N Dec. 795 (BIA 2020)",
+          "url": "https://www.justice.gov/d9/2023-11/3979.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-local-ties-in-an-asylum-bond-case",
+      "when": "March 18, 2020",
+      "title": "Immigration appeals board considers local ties in an asylum bond case",
+      "summary": "The board upheld an immigration judge's flight risk determination after reviewing the applicant's lack of family, employment and community ties. The case shows how those ties could matter even with an asylum claim pending.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of R-A-V-P-, 27 I&N Dec. 803 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1057661/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-assesses-medical-hardship-in-cancellation-of-removal",
+      "when": "March 31, 2020",
+      "title": "Immigration appeals board assesses medical hardship in cancellation of removal",
+      "summary": "The ruling directed judges to weigh hardship factors together. It also explained what evidence applicants should present when a request depends on a qualifying relative's health and access to care abroad.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of J-J-G-, 27 I&N Dec. 808 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1060881/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-treats-an-available-residence-offer-as-relevant-to-firm-resettlement",
+      "when": "April 10, 2020",
+      "title": "Immigration appeals board treats an available residence offer as relevant to firm resettlement",
+      "summary": "The board considered whether an asylum applicant had a viable offer to apply for permanent residence in a country of refuge. It ruled that the applicant's reluctance to accept its terms did not remove that offer from consideration.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of K-S-E-, 27 I&N Dec. 818 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1062541/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-addresses-changed-conditions-after-a-credibility-ruling",
+      "when": "June 12, 2020",
+      "title": "Immigration appeals board addresses changed conditions after a credibility ruling",
+      "summary": "An applicant sought to reopen a protection claim by presenting changes in the country of removal. The board required evidence that either overcame the earlier credibility ruling or supported a new claim independently.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of F-S-N-, 28 I&N Dec. 1 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1072056/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-applies-the-marriage-fraud-bar-to-some-fiance-visa-cases",
+      "when": "June 19, 2020",
+      "title": "Immigration appeals board applies the marriage fraud bar to some fiancé visa cases",
+      "summary": "The board ruled that an agreement to enter a fraudulent marriage could trigger the visa bar when supported by an overt act. It explained how that finding could affect later petitions on the person's behalf.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of R. I. Ortega, 28 I&N Dec. 9 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1073546/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-interprets-a-border-return-provision-used-under-the-migrant-protection-protocols",
+      "when": "July 14, 2020",
+      "title": "Immigration appeals board interprets a border-return provision used under the Migrant Protection Protocols",
+      "summary": "The board held that DHS could apply the provision to qualifying people who arrived by land at or between a designated port. It addressed the statutory basis for returns to a neighboring country while proceedings were pending.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of M-D-C-V-, 28 I&N Dec. 18 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1077366/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "attorney-general-interprets-official-involvement-in-claims-for-protection-from-torture",
+      "when": "July 14, 2020",
+      "title": "Attorney general interprets official involvement in claims for protection from torture",
+      "summary": "The decision addressed which acts by government officials occur under color of law. It explained how the use of official authority affects the availability of protection under the Convention Against Torture.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of O‑F‑A‑S‑, 28 I&N Dec. 35 (A.G. 2020)",
+          "url": "https://www.justice.gov/media/1077466/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-addresses-the-drug-identity-element-of-an-arizona-offense",
+      "when": "July 23, 2020",
+      "title": "Immigration appeals board addresses the drug identity element of an Arizona offense",
+      "summary": "The board held that the particular substance was a distinct element of Arizona's dangerous drug offense. That enabled judges to examine certain conviction documents when deciding whether federal immigration drug grounds applied.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of P-B-B-, 28 I&N Dec. 43 (BIA 2020)",
+          "url": "https://www.justice.gov/d9/2023-11/3991.pdf"
+        }
+      ],
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "id": "attorney-general-applies-the-aggravated-felony-definition-to-new-york-grand-larceny",
+      "when": "July 30, 2020",
+      "title": "Attorney general applies the aggravated felony definition to New York grand larceny",
+      "summary": "The decision considered a state statute with more than one way to commit the offense. It held that a conviction met the federal definition when every means covered by the provision came within one or more listed aggravated felonies.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Reyes, 28 I&N Dec. 52 (A.G. 2020)",
+          "url": "https://www.justice.gov/media/1080601/dl?inline"
+        }
+      ],
+      "states": [
+        "NY"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-a-missed-deadline-to-file-a-request-for-relief",
+      "when": "August 31, 2020",
+      "title": "Immigration appeals board considers a missed deadline to file a request for relief",
+      "summary": "The board held that a judge could treat an application as waived when a firm filing deadline passed without good cause. The ruling addressed how the judge had informed the person of the filing requirements.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of R-C-R-, 28 I&N Dec. 74 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1088276/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "attorney-general-directs-immigration-appeals-board-review-of-each-element-of-asylum",
+      "when": "September 24, 2020",
+      "title": "Attorney general directs immigration appeals board review of each element of asylum",
+      "summary": "The decision directed the board to independently analyze whether the facts satisfied the legal elements of asylum. It emphasized review of the connection between harm and an asserted protected group.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of A-C-A-A-, 28 I&N Dec. 84 (A.G. 2020)",
+          "url": "https://www.justice.gov/d9/2023-11/3995_ed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-describes-how-judges-should-evaluate-expert-testimony",
+      "when": "September 25, 2020",
+      "title": "Immigration appeals board describes how judges should evaluate expert testimony",
+      "summary": "The board said judges should assess an expert's relevance and reliability before deciding how much weight to give an opinion. Its ruling distinguished receiving testimony from choosing how it affects the outcome.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of J-G-T-, 28 I&N Dec. 97 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1093711/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-limits-reuse-of-convictions-after-cancellation-of-removal",
+      "when": "October 8, 2020",
+      "title": "Immigration appeals board limits reuse of convictions after cancellation of removal",
+      "summary": "The board addressed a later removal charge based entirely on a conviction already known when cancellation was granted. It held that the same conviction alone could not support the subsequent charge in those circumstances.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Voss, 28 I&N Dec. 107 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1098691/dl?inline"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-examines-an-oregon-child-neglect-offense",
+      "when": "December 22, 2020",
+      "title": "Immigration appeals board examines an Oregon child neglect offense",
+      "summary": "The board held that the risk of harm required for Oregon's second-degree child neglect conviction was high enough to fit the federal removal provision for child abuse, neglect or abandonment. The ruling connected state offense elements to federal immigration consequences.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Rivera-Mendoza, 28 I&N Dec. 184 (BIA 2020)",
+          "url": "https://www.justice.gov/media/1111646/dl?inline"
+        }
+      ],
+      "states": [
+        "OR"
+      ]
+    },
+    {
+      "id": "uscis-introduces-a-revised-employment-eligibility-verification-form",
+      "when": "January 31, 2020",
+      "title": "USCIS introduces a revised employment eligibility verification form",
+      "summary": "The notice announced a new version of Form I-9 and gave employers a transition period before they had to use it. It also updated instructions and the list of countries used when documenting work authorization.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 5683, Introduction of a New Version of Employment Eligibility Verification Form",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-01-31/html/2020-01821.htm"
+        }
+      ]
+    },
+    {
+      "id": "presidential-proclamation-imposes-initial-pandemic-entry-limits-after-travel-to-china",
+      "when": "February 5, 2020",
+      "title": "Presidential proclamation imposes initial pandemic entry limits after travel to China",
+      "summary": "The proclamation suspended entry for most noncitizens who had recently been in mainland China. It included exceptions and was followed by separate restrictions affecting travel from other countries.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 6709, Suspension of Entry as Immigrants and Nonimmigrants of Persons Who Pose a Risk of Transmitting 2019 Novel Coronavirus and Other Appropriate Measures To Address This Risk",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-02-05/html/2020-02424.htm"
+        }
+      ]
+    },
+    {
+      "id": "education-department-invites-migrant-education-consortia-to-apply-for-grant-funding",
+      "when": "February 25, 2020",
+      "title": "Education Department invites migrant education consortia to apply for grant funding",
+      "summary": "The federal program supported state education agencies working together to help migrant students. Its notice invited proposals for coordinated services and better continuity across state borders.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 10660, Applications for New Awards; Migrant Education Program Consortium Incentive Grant Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-02-25/html/2020-03763.htm"
+        }
+      ]
+    },
+    {
+      "id": "uscis-accepts-printed-electronic-labor-certifications-in-h-2-petitions",
+      "when": "March 6, 2020",
+      "title": "USCIS accepts printed electronic labor certifications in H-2 petitions",
+      "summary": "The agency issued separate notices for temporary agricultural and nonagricultural employers. Both notices explained how employers should submit approved electronic labor certifications with their visa petitions.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 13178, Notice of DHS's Requirement of the Temporary Labor Certification Final Determination Under the H-2B Temporary Worker Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-06/html/2020-04666.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 13176, Notice of DHS's Requirement of the Temporary Labor Certification Final Determination Under the H-2A Temporary Worker Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-06/html/2020-04667.htm"
+        }
+      ]
+    },
+    {
+      "id": "homeland-security-issues-six-border-construction-waivers-across-four-states",
+      "when": "March 16, 2020",
+      "title": "Homeland Security issues six border construction waivers across four states",
+      "summary": "Six March notices identified separate areas in Texas, New Mexico, Arizona and California. The department used its statutory waiver authority to expedite specified barrier and road projects.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 14953, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05347.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 14963, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05348.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 14961, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05349.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 14965, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05364.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 14960, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05365.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 14958, Determination Pursuant to Section 102 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-03-16/html/2020-05366.htm"
+        }
+      ],
+      "states": [
+        "AZ",
+        "CA",
+        "NM",
+        "TX"
+      ]
+    },
+    {
+      "id": "dhs-continues-employment-authorization-during-the-liberian-departure-deferral-wind-down",
+      "when": "April 7, 2020",
+      "title": "DHS continues employment authorization during the Liberian departure deferral wind-down",
+      "summary": "DHS extended work documentation for some Liberians through January 2021 after a presidential memorandum. Its notice also addressed people seeking permanent residence under the new Liberian Refugee Immigration Fairness provisions.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 19496, Continuation of Employment Authorization and Automatic Extension of Existing Employment Authorization Documents for Eligible Liberians During the Period of Extended Wind-Down of Deferred Enforced Departure",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-04-07/html/2020-07355.htm"
+        }
+      ]
+    },
+    {
+      "id": "federal-officials-approve-an-enhanced-travel-card-from-the-colville-tribes",
+      "when": "May 27, 2020",
+      "title": "Federal officials approve an enhanced travel card from the Colville Tribes",
+      "summary": "Customs and Border Protection recognized the card as proof of identity and citizenship for eligible tribal members at land and sea ports. The approval applied to covered U.S. and Canadian citizens.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 31796, Western Hemisphere Travel Initiative: Designation of an Approved Native American Tribal Card Issued by the Confederated Tribes of the Colville Reservation as an Acceptable Document To Denote Identity and Citizenship for Entry in the United States at Land and Sea Ports of Entry",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-27/html/2020-11378.htm"
+        }
+      ],
+      "states": [
+        "WA"
+      ]
+    },
+    {
+      "id": "presidential-proclamation-adds-brazil-to-pandemic-entry-restrictions",
+      "when": "May 28, 2020",
+      "title": "Presidential proclamation adds Brazil to pandemic entry restrictions",
+      "summary": "The administration extended travel-related entry limits to certain foreign nationals recently present in Brazil. A companion proclamation adjusted when the restrictions would start.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 31933, Suspension of Entry as Immigrants and Nonimmigrants of Certain Additional Persons Who Pose a Risk of Transmitting 2019 Novel Coronavirus",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-28/html/2020-11616.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 32291, Amendment to Proclamation of May 24, 2020, Suspending Entry as Immigrants and Nonimmigrants of Certain Additional Persons Who Pose a Risk of Transmitting 2019 Novel Coronavirus",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-28/html/2020-11670.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-codifies-a-special-immigrant-visa-for-longtime-overseas-u-s-government-workers",
+      "when": "June 16, 2020",
+      "title": "State Department codifies a special immigrant visa for longtime overseas U.S. government workers",
+      "summary": "The rule explained eligibility and procedures for applicants with at least 15 years of qualifying service to the U.S. government abroad. It addressed a statutory route to permanent residence tied to overseas employment.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 36323, Visas: Special Immigrant Visas-U.S. Government Employee Special Immigrant Visas for Service Abroad",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-06-16/html/2020-12344.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-removes-an-old-immigrant-visa-regulation-for-women-who-lost-u-s-citizenship-through-marriage",
+      "when": "June 26, 2020",
+      "title": "State Department removes an old immigrant visa regulation for women who lost U.S. citizenship through marriage",
+      "summary": "The provision related to women who lost citizenship after marrying a foreign national before 1922. The rule removed language that remained in the visa regulations long after Congress had changed the nationality laws.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 38321, Removal of Regulations Related to Immigrant Visas for Certain Expatriates",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-06-26/html/2020-12647.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-removes-regulations-for-the-expired-irish-peace-process-visa-program",
+      "when": "June 26, 2020",
+      "title": "State Department removes regulations for the expired Irish peace process visa program",
+      "summary": "The agency removed rules for a cultural training program created in connection with the Irish peace process. The program, commonly called the Walsh Visa Program, had expired in 2008.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 38320, Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-06-26/html/2020-12649.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-extends-some-pandemic-hiring-flexibility-for-h-2a-employers",
+      "when": "August 20, 2020",
+      "title": "DHS extends some pandemic hiring flexibility for H-2A employers",
+      "summary": "The agency continued parts of the emergency rules intended to address agricultural labor disruptions. It published additional extensions later in 2020 as uncertainty continued.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 51304, Temporary Changes to Requirements Affecting H-2A Nonimmigrants Due To the COVID-19 National Emergency: Partial Extension of Certain Flexibilities",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-08-20/html/2020-18283.htm"
+        },
+        {
+          "title": "Federal Register, 85 FR 82291, Temporary Changes to Requirements Affecting H-2A Nonimmigrants due to the COVID-19 National Emergency: Extension of Certain Flexibilities",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-12-18/html/2020-27661.htm"
+        }
+      ]
+    },
+    {
+      "id": "homeland-security-proposes-wider-collection-of-biometrics-in-immigration-filings",
+      "when": "September 11, 2020",
+      "title": "Homeland Security proposes wider collection of biometrics in immigration filings",
+      "summary": "The proposal addressed when agencies could require biometric records from applicants, sponsoring parties and other people tied to an immigration benefit. It also opened public comment on collection practices.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 56338, Collection and Use of Biometrics by U.S. Citizenship and Immigration Services",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-09-11/html/2020-19145.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-proposes-fixed-admission-periods-for-students-exchange-visitors-and-foreign-media",
+      "when": "September 25, 2020",
+      "title": "DHS proposes fixed admission periods for students, exchange visitors and foreign media",
+      "summary": "The proposal would replace the duration-of-status framework with fixed terms for many F, J and I nonimmigrants. Staying longer could require a separate extension request.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 60526, Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-09-25/html/2020-20845.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-proposes-choosing-capped-h-1b-petitions-by-wage-level",
+      "when": "November 2, 2020",
+      "title": "DHS proposes choosing capped H-1B petitions by wage level",
+      "summary": "The proposed change would give higher prevailing wage offers priority in the H-1B registration selection process. It would change which employers and sponsored workers were most likely to obtain a chance to file.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 69236, Modification of Registration Requirement for Petitioners Seeking To File Cap-Subject H-1B Petitions",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-02/html/2020-24259.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-adopts-a-different-approach-to-some-h-2a-wage-rates",
+      "when": "November 5, 2020",
+      "title": "Labor Department adopts a different approach to some H-2A wage rates",
+      "summary": "The final rule replaced the method used to set minimum rates for certain non-range agricultural jobs. Farmworker advocates later challenged the change in court.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 70445, Adverse Effect Wage Rate Methodology for the Temporary Employment of H-2A Nonimmigrants in Non-Range Occupations in the United States",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-05/html/2020-24544.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-proposes-more-biometric-collection-at-u-s-entry-and-exit-points",
+      "when": "November 19, 2020",
+      "title": "DHS proposes more biometric collection at U.S. entry and exit points",
+      "summary": "The proposed rule would change who could be required to provide biometric information when traveling into or out of the country. It concerned the border entry-exit system, separately from biometric collection in benefit applications.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 74162, Collection of Biometric Data From Aliens Upon Entry to and Departure From the United States",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-19/html/2020-24707.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-proposes-restricting-employment-authorization-for-some-people-with-removal-orders",
+      "when": "November 19, 2020",
+      "title": "DHS proposes restricting employment authorization for some people with removal orders",
+      "summary": "The proposed rule would narrow access to work permits after release on orders of supervision. It preserved a possible exception for certain people the agency found impracticable to remove.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 74196, Employment Authorization for Certain Classes of Aliens With Final Orders of Removal",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-19/html/2020-25473.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-proposes-new-accreditation-requirements-for-intercountry-adoption",
+      "when": "November 20, 2020",
+      "title": "State Department proposes new accreditation requirements for intercountry adoption",
+      "summary": "The rulemaking addressed oversight and renewal requirements for adoption providers. The proposal invited comments from organizations responsible for services in cases involving internationally adopted children.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 74492, Intercountry Adoptions: Regulatory Changes to Accreditation and Approval Regulations in Intercountry Adoption",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-20/html/2020-24391.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-proposes-a-good-cause-standard-for-postponing-immigration-hearings",
+      "when": "November 27, 2020",
+      "title": "Justice Department proposes a good-cause standard for postponing immigration hearings",
+      "summary": "The department sought to define what would justify a continuance, adjournment or postponement. The proposed standard would shape when parties could delay hearings to prepare or pursue other relief.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 75925, Good Cause for a Continuance in Immigration Proceedings",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-11-27/html/2020-25931.htm"
+        }
+      ]
+    },
+    {
+      "id": "immigration-court-agency-proposes-electronic-case-filing",
+      "when": "December 4, 2020",
+      "title": "Immigration court agency proposes electronic case filing",
+      "summary": "The proposed rules would bring electronic records and filing into proceedings before immigration judges and the appeals board. Some users would be required to file and exchange court documents electronically.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 78240, Executive Office for Immigration Review Electronic Case Access and Filing",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-12-04/html/2020-26115.htm"
+        }
+      ]
+    },
+    {
+      "id": "dhs-extends-documentation-for-six-protected-status-groups-while-litigation-continues",
+      "when": "December 9, 2020",
+      "title": "DHS extends documentation for six protected status groups while litigation continues",
+      "summary": "The notice set new validity periods for documents held by eligible people from El Salvador, Haiti, Nicaragua, Sudan, Honduras and Nepal. It gave employers and affected residents federal instructions for confirming authorization.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 79208, Continuation of Documentation for Beneficiaries of Temporary Protected Status Designations for El Salvador, Haiti, Nicaragua, Sudan, Honduras, and Nepal",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-12-09/html/2020-27154.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-raises-fees-for-immigration-court-requests-and-appeals",
+      "when": "December 18, 2020",
+      "title": "Justice Department raises fees for immigration court requests and appeals",
+      "summary": "The department adopted higher fees for certain applications, motions and appeals in immigration court. The change applied to fees issued by the Executive Office for Immigration Review rather than to the separate USCIS schedule.",
+      "sources": [
+        {
+          "title": "Federal Register, 85 FR 82750, Executive Office for Immigration Review; Fee Review",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2020-12-18/html/2020-27506.htm"
+        }
+      ]
     }
   ],
   "2021": [
