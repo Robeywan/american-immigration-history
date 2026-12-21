@@ -15578,6 +15578,1198 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-03/html/99-19836.htm"
         }
       ]
+    },
+    {
+      "id": "immigration-appeals-board-requires-an-individual-review-of-some-convictions-in-withholding-cases",
+      "when": "January 21, 1999",
+      "title": "Immigration appeals board requires an individual review of some convictions in withholding cases",
+      "summary": "The board considered whether an aggravated felony with a sentence of under five years qualified as a particularly serious crime. It looked to the offense, sentence and specific circumstances to decide whether withholding of removal was barred.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of S-S-, 22 I&N Dec. 458 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3374.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-defines-when-judges-can-issue-a-summary-decision",
+      "when": "January 26, 1999",
+      "title": "Immigration appeals board defines when judges can issue a summary decision",
+      "summary": "The board addressed abbreviated decisions in removal hearings. It held that judges had to establish both that the person admitted the charges and that the person either lacked eligibility for relief or knowingly chose to proceed without applying.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of A-P-, 22 I&N Dec. 468 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3375.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-classifies-a-conviction-under-the-federal-statute-on-transporting-immigrants",
+      "when": "February 1, 1999",
+      "title": "Immigration appeals board classifies a conviction under the federal statute on transporting immigrants",
+      "summary": "The board considered whether the transporting offense met the definition of an aggravated felony under the 1996 changes. The ruling made that classification a separate basis for deportability in the case.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Ruiz-Romero, 22 I&N Dec. 486 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3376.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-rules-on-expungement-under-a-state-rehabilitation-statute",
+      "when": "March 3, 1999",
+      "title": "Immigration appeals board rules on expungement under a state rehabilitation statute",
+      "summary": "The board held that undoing a conviction under Idaho’s rehabilitative procedure did not remove its federal immigration effect. It read the 1996 law as replacing the board’s earlier approach to some state rehabilitation orders.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Roldan, 22 I&N Dec. 512 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3377.pdf"
+        }
+      ],
+      "states": [
+        "ID"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-the-intended-loss-in-an-attempted-fraud-case",
+      "when": "March 4, 1999",
+      "title": "Immigration appeals board considers the intended loss in an attempted fraud case",
+      "summary": "A claim seeking an insurance payment was unsuccessful. The board found that the intended loss still qualified the conviction as an attempt to commit an aggravated felony under the monetary threshold in the statute.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Onyido, 22 I&N Dec. 552 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3379.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-defines-how-to-assess-extreme-hardship-in-a-waiver-case",
+      "when": "March 11, 1999",
+      "title": "Immigration appeals board defines how to assess extreme hardship in a waiver case",
+      "summary": "The board applied a 1996 change requiring extreme hardship to specified U.S. citizen or permanent resident relatives. It explained that relevant circumstances could include health, family and financial ties, and conditions in the country of relocation.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Cervantes, 22 I&N Dec. 560 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3380.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-separates-reopening-former-exclusion-hearings-from-ordinary-filing-limits",
+      "when": "March 24, 1999",
+      "title": "Immigration appeals board separates reopening former exclusion hearings from ordinary filing limits",
+      "summary": "The board examined the part of the regulations covering exclusion hearings held in the person’s absence. It found that the applicable rule contained neither a time limit nor a limit on the number of motions.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of N-B-, 22 I&N Dec. 590 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3381.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-a-currency-reporting-offense-from-crimes-involving-moral-turpitude",
+      "when": "March 25, 1999",
+      "title": "Immigration appeals board distinguishes a currency reporting offense from crimes involving moral turpitude",
+      "summary": "The board considered convictions tied to avoiding currency transaction reporting. It ruled that the offenses in the case lacked the morally reprehensible conduct required for the immigration classification and changed its earlier precedent.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of L-V-C-, 22 I&N Dec. 594 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3382.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-addresses-waivers-when-conditional-residence-ends-early",
+      "when": "March 26, 1999",
+      "title": "Immigration appeals board addresses waivers when conditional residence ends early",
+      "summary": "The board held that a person whose marriage-based status was terminated before the ordinary joint filing window could still seek a waiver. It instructed judges to allow time for the immigration agency to decide an apparently eligible application.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Stowers, 22 I&N Dec. 605 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3383.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-treats-an-earlier-adjustment-to-permanent-residence-as-admission",
+      "when": "April 7, 1999",
+      "title": "Immigration appeals board treats an earlier adjustment to permanent residence as admission",
+      "summary": "The board examined whether a conviction after adjustment to permanent residence was a conviction after admission under the deportation statute. It found that the change to permanent residence counted for that purpose.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Rosas, 22 I&N Dec. 616 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3384.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-interprets-when-the-residence-clock-ends-in-older-deportation-cases",
+      "when": "April 15, 1999",
+      "title": "Immigration appeals board interprets when the residence clock ends in older deportation cases",
+      "summary": "The board applied the transitional rules for suspension of deportation when the government issued a charging notice. It held that the stopping rule applied even if the older notice had been issued before the statutory change.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Nolasco, 22 I&N Dec. 632 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3385.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-a-bond-appeal-from-an-appeal-of-a-removal-decision",
+      "when": "April 23, 1999",
+      "title": "Immigration appeals board distinguishes a bond appeal from an appeal of a removal decision",
+      "summary": "The board considered which filings would keep an immigration judge’s release order from taking effect. It recognized an automatic stay under the specific custody rule while explaining that an appeal on the merits alone would have no such effect.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Joseph, 22 I&N Dec. 660 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3387.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-upholds-a-fine-against-an-airline-carrying-a-passenger-without-required-documents",
+      "when": "May 4, 1999",
+      "title": "Immigration appeals board upholds a fine against an airline carrying a passenger without required documents",
+      "summary": "The passenger was a lawful permanent resident who later received a waiver of the document requirement. The board held that the later waiver did not erase the carrier’s separate liability.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Air India Airlines Flight No. Ai 101, 22 I&N Dec. 681 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3388.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-clarifies-dates-used-to-count-residence-for-cancellation-of-removal",
+      "when": "May 12, 1999",
+      "title": "Immigration appeals board clarifies dates used to count residence for cancellation of removal",
+      "summary": "The board said temporary resident status could start the time needed for eligibility. It held that commission of a qualifying offense ended that period as of the date of the conduct.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Perez, 22 I&N Dec. 689 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3389.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-requires-the-conviction-record-when-a-state-statute-covers-different-conduct",
+      "when": "May 19, 1999",
+      "title": "Immigration appeals board requires the conviction record when a state statute covers different conduct",
+      "summary": "The board considered a statute broad enough to reach violent and nonviolent acts. It held that the agency needed evidence from the record of conviction to establish whether the offense counted as an aggravated felony.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Sweetser, 22 I&N Dec. 709 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3390.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-directs-challenges-to-missed-hearing-removal-orders-to-the-trial-judge",
+      "when": "May 24, 1999",
+      "title": "Immigration appeals board directs challenges to missed-hearing removal orders to the trial judge",
+      "summary": "The board ruled that the statute required a person seeking to rescind an order entered in their absence to file a motion to reopen with the immigration judge. It held that the person could not take a direct appeal to the board as the first step.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Guzman, 22 I&N Dec. 722 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3392.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-requires-judges-to-explain-the-public-charge-waiver-available-in-certain-cases",
+      "when": "May 24, 1999",
+      "title": "Immigration appeals board requires judges to explain the public-charge waiver available in certain cases",
+      "summary": "The board held that judges could consider a waiver of the inadmissibility ground. It said they also had to tell qualifying applicants about the opportunity to request it.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Ulloa, 22 I&N Dec. 725 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3393.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-considers-an-agency-record-in-the-case-of-a-child-who-missed-a-hearing",
+      "when": "May 28, 1999",
+      "title": "Immigration appeals board considers an agency record in the case of a child who missed a hearing",
+      "summary": "The board assessed whether the immigration service had proved its allegations using a deportability record. It found the evidence sufficient in the circumstances because the document was uncontested and the record gave no reason to find its use fundamentally unfair.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Ponce-Hernandez, 22 I&N Dec. 784 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3397.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-early-and-late-requests-for-voluntary-departure",
+      "when": "June 7, 1999",
+      "title": "Immigration appeals board distinguishes early and late requests for voluntary departure",
+      "summary": "The board explained that eligibility requirements differed depending on when a person requested permission to leave voluntarily. It noted that the end-of-proceedings option had additional requirements relating to character and ability to pay for departure.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Arguelles, 22 I&N Dec. 811 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3399.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-interprets-a-foreign-policy-ground-of-deportability",
+      "when": "June 10, 1999",
+      "title": "Immigration appeals board interprets a foreign policy ground of deportability",
+      "summary": "The board held that a reasoned letter from the Secretary of State could establish the government’s case under the provision. It described the burden the immigration service had to meet to show a serious potential consequence for foreign policy.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Ruiz-Massieu, 22 I&N Dec. 833 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3400.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-failure-to-report-a-felony-from-obstruction-of-justice",
+      "when": "June 11, 1999",
+      "title": "Immigration appeals board distinguishes failure to report a felony from obstruction of justice",
+      "summary": "The board considered whether the offense known as misprision of a felony fell within the aggravated felony provision for obstruction. It concluded that the federal offense at issue did not meet that category.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Espinoza, 22 I&N Dec. 889 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3402.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-rules-that-judicial-review-does-not-normally-restart-the-reopening-clock",
+      "when": "June 24, 1999",
+      "title": "Immigration appeals board rules that judicial review does not normally restart the reopening clock",
+      "summary": "The board applied a deadline running from the date of the final administrative decision. A motion filed within 90 days of a later court order still fell outside the limit when the agency decision was older.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Susma, 22 I&N Dec. 947 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3404.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-classifies-michigan-aggravated-stalking-for-removal-purposes",
+      "when": "July 13, 1999",
+      "title": "Immigration appeals board classifies Michigan aggravated stalking for removal purposes",
+      "summary": "The board analyzed the elements of Michigan’s aggravated stalking statute. It concluded that a conviction under that law counted as a crime involving moral turpitude.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Ajami, 22 I&N Dec. 949 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3405.pdf"
+        }
+      ],
+      "states": [
+        "MI"
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-sets-notice-requirements-for-early-voluntary-departure-requests",
+      "when": "August 6, 1999",
+      "title": "Immigration appeals board sets notice requirements for early voluntary departure requests",
+      "summary": "The board held that a judge had to advise eligible people about voluntary departure before taking their pleas to the removal allegations. It found that appealing an erroneous denial did not deprive the person of the chance to apply.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Cordova, 22 I&N Dec. 966 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3408.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-applies-a-transition-rule-to-mandatory-detention",
+      "when": "November 3, 1999",
+      "title": "Immigration appeals board applies a transition rule to mandatory detention",
+      "summary": "The board held that the new detention requirement did not automatically cover people last released before the earlier transition rules expired. It also explained the standard and record required for an ordinary bond decision.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of ADENIJIi, 22 I&N Dec. 1102 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/amended/3417.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-distinguishes-fundamental-legal-changes-from-ordinary-developments",
+      "when": "November 23, 1999",
+      "title": "Immigration appeals board distinguishes fundamental legal changes from ordinary developments",
+      "summary": "The board considered when a change in law might justify reopening a decision on its own initiative. It held that a routine development in precedent did not meet the exceptional standard.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of G-D-, 22 I&N Dec. 1132 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3418.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-protects-statements-made-in-a-farmworker-legalization-application",
+      "when": "November 30, 1999",
+      "title": "Immigration appeals board protects statements made in a farmworker legalization application",
+      "summary": "The board held that immigration judges could hear proceedings to rescind permanent status granted under the farmworker law. It also held that information from the earlier confidential temporary residence application generally could not be used to undo the later adjustment.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of Masri, 22 I&N Dec. 1145 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3419.pdf"
+        }
+      ]
+    },
+    {
+      "id": "immigration-appeals-board-separates-a-texas-possession-conviction-from-aggravated-felony-drug-trafficking",
+      "when": "December 10, 1999",
+      "title": "Immigration appeals board separates a Texas possession conviction from aggravated felony drug trafficking",
+      "summary": "The board considered a state drug offense that was treated as a misdemeanor under federal law. It concluded that the federal classification controlled for the immigration issue despite the different label under Texas law.",
+      "sources": [
+        {
+          "title": "Justice Department, Matter of K-V-D-, 22 I&N Dec. 1163 (BIA 1999)",
+          "url": "https://www.justice.gov/eoir/vll/intdec/vol22/3422.pdf"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "ninth-circuit-gives-an-asylum-applicant-a-chance-to-explain-inconsistencies",
+      "when": "January 6, 1999",
+      "title": "Ninth Circuit gives an asylum applicant a chance to explain inconsistencies",
+      "summary": "The immigration board based its denial on differences between written and oral accounts. The court required it to give the applicant a meaningful opportunity to respond before relying on those discrepancies.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Campos-Sanchez v. Immigration & Naturalization Service, 164 F.3d 448",
+          "url": "https://static.case.law/f3d/164/html/0448-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Campos-Sanchez v. Immigration & Naturalization Service, 164 F.3d 448",
+          "url": "https://static.case.law/f3d/164/cases/0448-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-upholds-temporary-protection-for-a-class-facing-changed-deportation-rules",
+      "when": "February 11, 1999",
+      "title": "Ninth Circuit upholds temporary protection for a class facing changed deportation rules",
+      "summary": "The court considered an injunction concerning an annual limit on suspension of deportation and new rules for counting residence. It upheld the injunction while directing the district court to assess how newer legislation affected members of the class.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Barahona-Gomez v. Reno, 167 F.3d 1228",
+          "url": "https://static.case.law/f3d/167/html/1228-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Barahona-Gomez v. Reno, 167 F.3d 1228",
+          "url": "https://static.case.law/f3d/167/cases/1228-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-distinguishes-a-late-arrival-from-missing-a-deportation-hearing",
+      "when": "March 2, 1999",
+      "title": "Ninth Circuit distinguishes a late arrival from missing a deportation hearing",
+      "summary": "An applicant from Honduras arrived while the immigration judge was still hearing cases. The court concluded that his late arrival did not amount to a failure to appear under the circumstances.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Jerezano v. Immigration & Naturalization Service, 169 F.3d 613",
+          "url": "https://static.case.law/f3d/169/html/0613-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Jerezano v. Immigration & Naturalization Service, 169 F.3d 613",
+          "url": "https://static.case.law/f3d/169/cases/0613-01.json"
+        }
+      ]
+    },
+    {
+      "id": "seventh-circuit-remands-a-case-after-a-russian-speaking-applicant-s-interpreter-was-late",
+      "when": "March 19, 1999",
+      "title": "Seventh Circuit remands a case after a Russian-speaking applicant’s interpreter was late",
+      "summary": "The judge entered a deportation order after the applicant waited for her interpreter and missed the scheduled time. The court concluded that her circumstances justified reopening and sent the case back.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Seventh Circuit, Nazarova v. Immigration & Naturalization Service, 171 F.3d 478",
+          "url": "https://static.case.law/f3d/171/html/0478-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Nazarova v. Immigration & Naturalization Service, 171 F.3d 478",
+          "url": "https://static.case.law/f3d/171/cases/0478-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-applies-the-citizenship-statute-in-effect-when-the-philippines-was-a-u-s-territory",
+      "when": "March 29, 1999",
+      "title": "Ninth Circuit applies the citizenship statute in effect when the Philippines was a U.S. territory",
+      "summary": "The court examined a claim based on a U.S. citizen father who had lived in the Philippines. It held that the father’s residence there did not satisfy the statutory requirement in effect at the time of the claimant’s birth.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Friend v. Reno, 172 F.3d 638",
+          "url": "https://static.case.law/f3d/172/html/0638-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Friend v. Reno, 172 F.3d 638",
+          "url": "https://static.case.law/f3d/172/cases/0638-01.json"
+        }
+      ]
+    },
+    {
+      "id": "fifth-circuit-applies-the-1996-definition-of-conviction-to-a-deferred-texas-case",
+      "when": "April 2, 1999",
+      "title": "Fifth Circuit applies the 1996 definition of conviction to a deferred Texas case",
+      "summary": "The person challenged the use of an earlier state deferred adjudication in deciding permanent residence under legalization. The court held that the new immigration definition applied and upheld the agency’s decision.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Fifth Circuit, Moosa v. Immigration & Naturalization Service, 171 F.3d 994",
+          "url": "https://static.case.law/f3d/171/html/0994-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Moosa v. Immigration & Naturalization Service, 171 F.3d 994",
+          "url": "https://static.case.law/f3d/171/cases/0994-01.json"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "ninth-circuit-recognizes-humanitarian-asylum-eligibility-after-persecution-in-laos",
+      "when": "March 19, 1999",
+      "title": "Ninth Circuit recognizes humanitarian asylum eligibility after persecution in Laos",
+      "summary": "The court concluded that the applicant’s past mistreatment was severe enough to justify asylum on humanitarian grounds. It returned the matter to the agency for the discretionary decision.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Vongsakdy v. Immigration & Naturalization Service, 171 F.3d 1203",
+          "url": "https://static.case.law/f3d/171/html/1203-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Vongsakdy v. Immigration & Naturalization Service, 171 F.3d 1203",
+          "url": "https://static.case.law/f3d/171/cases/1203-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-requires-a-credibility-finding-in-a-filipino-applicant-s-political-asylum-case",
+      "when": "April 30, 1999",
+      "title": "Ninth Circuit requires a credibility finding in a Filipino applicant’s political asylum case",
+      "summary": "An applicant described danger after his involvement in counterinsurgency work in the Philippines. The court held that the allegations would merit protection if credited and directed the agency to decide whether his testimony was reliable.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Briones v. Immigration & Naturalization Service, 175 F.3d 727",
+          "url": "https://static.case.law/f3d/175/html/0727-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Briones v. Immigration & Naturalization Service, 175 F.3d 727",
+          "url": "https://static.case.law/f3d/175/cases/0727-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-finds-political-persecution-can-coexist-with-a-demand-for-money",
+      "when": "April 30, 1999",
+      "title": "Ninth Circuit finds political persecution can coexist with a demand for money",
+      "summary": "A Filipino applicant testified that a guerrilla group targeted her for opposition to its political aims as well as demanding payments. The court found a clear probability of persecution and ordered withholding of deportation.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Borja v. Immigration & Naturalization Service, 175 F.3d 732",
+          "url": "https://static.case.law/f3d/175/html/0732-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Borja v. Immigration & Naturalization Service, 175 F.3d 732",
+          "url": "https://static.case.law/f3d/175/cases/0732-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-addresses-persecution-of-an-indigenous-guatemalan-army-recruit",
+      "when": "June 8, 1999",
+      "title": "Ninth Circuit addresses persecution of an Indigenous Guatemalan army recruit",
+      "summary": "The court concluded that the applicant’s earlier mistreatment was tied to his Indigenous identity. It held that the immigration service had not overcome the resulting presumption of future persecution.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Duarte De Guinac v. Immigration & Naturalization Service, 179 F.3d 1156",
+          "url": "https://static.case.law/f3d/179/html/1156-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Duarte De Guinac v. Immigration & Naturalization Service, 179 F.3d 1156",
+          "url": "https://static.case.law/f3d/179/cases/1156-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-finds-an-armenian-family-s-asylum-claim-supported-by-evidence-of-ethnic-persecution",
+      "when": "June 11, 1999",
+      "title": "Ninth Circuit finds an Armenian family’s asylum claim supported by evidence of ethnic persecution",
+      "summary": "The court examined the dangers an ethnic Armenian applicant faced in Azerbaijan and the immigration board’s decision to designate Armenia as an alternative destination. It held that the applicant had established eligibility for asylum.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Andriasian v. Immigration & Naturalization Service, 180 F.3d 1033",
+          "url": "https://static.case.law/f3d/180/html/1033-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Andriasian v. Immigration & Naturalization Service, 180 F.3d 1033",
+          "url": "https://static.case.law/f3d/180/cases/1033-01.json"
+        }
+      ]
+    },
+    {
+      "id": "second-circuit-recognizes-a-ghanaian-applicant-s-fear-of-forced-genital-cutting",
+      "when": "July 9, 1999",
+      "title": "Second Circuit recognizes a Ghanaian applicant’s fear of forced genital cutting",
+      "summary": "The court concluded that the applicant’s credible and specific evidence established a well-founded fear of being subjected to the practice. It reversed the denial and returned the case to the agency.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Second Circuit, Abankwah v. Immigration & Naturalization Service, 185 F.3d 18",
+          "url": "https://static.case.law/f3d/185/html/0018-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Abankwah v. Immigration & Naturalization Service, 185 F.3d 18",
+          "url": "https://static.case.law/f3d/185/cases/0018-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-examines-attacks-on-a-kurdish-family-in-armenia",
+      "when": "July 13, 1999",
+      "title": "Ninth Circuit examines attacks on a Kurdish family in Armenia",
+      "summary": "The court held that threats and violence directed at the applicant’s relatives supported a claim of persecution involving her family group. It granted review of the agency’s denial of protection.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Mgoian v. Immigration & Naturalization Service, 184 F.3d 1029",
+          "url": "https://static.case.law/f3d/184/html/1029-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Mgoian v. Immigration & Naturalization Service, 184 F.3d 1029",
+          "url": "https://static.case.law/f3d/184/cases/1029-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-reviews-when-frequent-business-visits-fall-outside-temporary-visitor-status",
+      "when": "July 22, 1999",
+      "title": "Third Circuit reviews when frequent business visits fall outside temporary visitor status",
+      "summary": "The court examined a Kenyan business traveler’s prolonged stays and what had been disclosed when he obtained a visa. It upheld the immigration board’s finding of a material misrepresentation and the exclusion order.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Mwongera v. Immigration & Naturalization Service, 187 F.3d 323",
+          "url": "https://static.case.law/f3d/187/html/0323-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Mwongera v. Immigration & Naturalization Service, 187 F.3d 323",
+          "url": "https://static.case.law/f3d/187/cases/0323-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-separates-review-of-legalization-procedures-from-review-of-individual-applications",
+      "when": "September 3, 1999",
+      "title": "Ninth Circuit separates review of legalization procedures from review of individual applications",
+      "summary": "The court addressed a class action challenging practices used in the legalization program established in 1986. It drew a distinction between some broad procedural challenges and claims for which Congress had created a special review process.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Proyecto San Pablo v. Immigration & Naturalization Service, 189 F.3d 1130",
+          "url": "https://static.case.law/f3d/189/html/1130-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Proyecto San Pablo v. Immigration & Naturalization Service, 189 F.3d 1130",
+          "url": "https://static.case.law/f3d/189/cases/1130-01.json"
+        }
+      ]
+    },
+    {
+      "id": "third-circuit-requires-meaningful-periodic-review-of-prolonged-immigration-detention",
+      "when": "September 24, 1999",
+      "title": "Third Circuit requires meaningful periodic review of prolonged immigration detention",
+      "summary": "The court considered a person held after his country of origin declined to accept him back. It held that continued detention required individualized reviews and a real opportunity for release under the law it was then applying.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Third Circuit, Chi Thon Ngo v. Immigration & Naturalization Service, 192 F.3d 390",
+          "url": "https://static.case.law/f3d/192/html/0390-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Chi Thon Ngo v. Immigration & Naturalization Service, 192 F.3d 390",
+          "url": "https://static.case.law/f3d/192/cases/0390-01.json"
+        }
+      ]
+    },
+    {
+      "id": "first-circuit-reviews-the-effect-of-starting-deportation-proceedings-before-the-1996-law",
+      "when": "October 26, 1999",
+      "title": "First Circuit reviews the effect of starting deportation proceedings before the 1996 law",
+      "summary": "The court considered when a later restriction on discretionary relief applied to people whose cases were already underway. It distinguished steps taken before the statutory change from proceedings started afterward.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, First Circuit, Wallace v. Reno, 194 F.3d 279",
+          "url": "https://static.case.law/f3d/194/html/0279-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Wallace v. Reno, 194 F.3d 279",
+          "url": "https://static.case.law/f3d/194/cases/0279-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-separates-documents-used-to-flee-from-evidence-offered-to-support-asylum",
+      "when": "November 5, 1999",
+      "title": "Ninth Circuit separates documents used to flee from evidence offered to support asylum",
+      "summary": "The court found that documents used during flight did not by themselves undermine a Nigerian applicant’s account of persecution. It rejected the immigration board’s adverse credibility finding and remanded the asylum request.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Akinmade v. Immigration & Naturalization Service, 196 F.3d 951",
+          "url": "https://static.case.law/f3d/196/html/0951-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Akinmade v. Immigration & Naturalization Service, 196 F.3d 951",
+          "url": "https://static.case.law/f3d/196/cases/0951-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ninth-circuit-preserves-habeas-review-of-an-immigration-waiver-dispute",
+      "when": "December 27, 1999",
+      "title": "Ninth Circuit preserves habeas review of an immigration waiver dispute",
+      "summary": "On remand from the Supreme Court, the court held that recent amendments did not displace district court habeas jurisdiction in the case. It also examined the application of new restrictions to deportation proceedings already underway.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Magana-Pizano v. Immigration & Naturalization Service, 200 F.3d 603",
+          "url": "https://static.case.law/f3d/200/html/0603-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Magana-Pizano v. Immigration & Naturalization Service, 200 F.3d 603",
+          "url": "https://static.case.law/f3d/200/cases/0603-01.json"
+        }
+      ]
+    },
+    {
+      "id": "eighth-circuit-reviews-a-marriage-based-residence-denial-on-a-district-court-challenge",
+      "when": "November 26, 1999",
+      "title": "Eighth Circuit reviews a marriage-based residence denial on a district court challenge",
+      "summary": "The court held that the applicable changes to judicial review did not foreclose hearing the couple’s challenge. It nevertheless upheld the result because the record supported the immigration agency’s decision.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Eighth Circuit, Sabhari v. Reno, 197 F.3d 938",
+          "url": "https://static.case.law/f3d/197/html/0938-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Sabhari v. Reno, 197 F.3d 938",
+          "url": "https://static.case.law/f3d/197/cases/0938-01.json"
+        }
+      ]
+    },
+    {
+      "id": "seventh-circuit-requires-a-chance-to-contest-nationality-before-deportation-to-ukraine",
+      "when": "December 9, 1999",
+      "title": "Seventh Circuit requires a chance to contest nationality before deportation to Ukraine",
+      "summary": "The immigration board identified Ukraine as the destination for a woman who claimed citizenship in Uzbekistan. The court sent the case back so she could submit arguments about her nationality and the country where she might face persecution.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Seventh Circuit, Kuhai v. Immigration & Naturalization Service, 199 F.3d 909",
+          "url": "https://static.case.law/f3d/199/html/0909-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Kuhai v. Immigration & Naturalization Service, 199 F.3d 909",
+          "url": "https://static.case.law/f3d/199/cases/0909-01.json"
+        }
+      ]
+    },
+    {
+      "id": "seventh-circuit-reviews-whether-a-wisconsin-offense-qualified-as-a-crime-of-violence",
+      "when": "April 12, 1999",
+      "title": "Seventh Circuit reviews whether a Wisconsin offense qualified as a crime of violence",
+      "summary": "The court examined the elements of the state statute as part of deciding the federal immigration consequences. It vacated the deportation order after rejecting the agency’s classification in the case.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Seventh Circuit, Chue Xiong v. Immigration & Naturalization Service, 173 F.3d 601",
+          "url": "https://static.case.law/f3d/173/html/0601-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Chue Xiong v. Immigration & Naturalization Service, 173 F.3d 601",
+          "url": "https://static.case.law/f3d/173/cases/0601-01.json"
+        }
+      ],
+      "states": [
+        "WI"
+      ]
+    },
+    {
+      "id": "ninth-circuit-applies-the-petty-offense-exception-to-an-arizona-theft-conviction",
+      "when": "March 23, 1999",
+      "title": "Ninth Circuit applies the petty offense exception to an Arizona theft conviction",
+      "summary": "An Arizona judge designated the conviction a misdemeanor after the applicant completed probation. The court applied the sentence limits for petty offenses and sent the voluntary departure request back to the agency.",
+      "sources": [
+        {
+          "title": "U.S. Court of Appeals, Ninth Circuit, Lafarga v. Immigration & Naturalization Service, 170 F.3d 1213",
+          "url": "https://static.case.law/f3d/170/html/1213-01.html"
+        },
+        {
+          "title": "Harvard Law School Caselaw Access Project, Lafarga v. Immigration & Naturalization Service, 170 F.3d 1213",
+          "url": "https://static.case.law/f3d/170/cases/1213-01.json"
+        }
+      ],
+      "states": [
+        "AZ"
+      ]
+    },
+    {
+      "id": "saipan-garment-workers-file-a-class-action-in-federal-court-in-california",
+      "when": "January 13, 1999",
+      "title": "Saipan garment workers file a class action in federal court in California",
+      "summary": "Workers employed on Saipan challenged conditions in garment factories operating under the Northern Mariana Islands’ separate immigration system. The litigation later continued in the islands and led to settlements with contractors and retailers.",
+      "sources": [
+        {
+          "title": "U.S. District Court for the Northern Mariana Islands, case history in No. 1:01-cv-00031",
+          "url": "https://www.nmid.uscourts.gov/sites/nmid/files/opinions/1-01-cv-00031-1387.pdf#page=22"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "immigrant-rights-coalition-launches-the-fix-96-campaign-in-congress",
+      "when": "July 28, 1999",
+      "title": "Immigrant rights coalition launches the Fix ’96 campaign in Congress",
+      "summary": "Organizers called for amendments to federal welfare, immigration and antiterrorism legislation enacted in 1996. The campaign brought together civil rights organizations, religious groups and immigrant advocates.",
+      "sources": [
+        {
+          "title": "American Civil Liberties Union, announcement of the Fix ’96 campaign",
+          "url": "https://www.aclu.org/press-releases/aclu-joins-fix-96-campaign-justice-immigrants"
+        }
+      ],
+      "states": [
+        "DC"
+      ]
+    },
+    {
+      "id": "california-strengthens-wage-recovery-for-garment-workers-after-el-monte",
+      "when": "September 28, 1999",
+      "title": "California strengthens wage recovery for garment workers after El Monte",
+      "summary": "The law made garment manufacturers responsible for certain unpaid wages owed by contractors. It drew on workers’ experiences exposed by the El Monte case and strengthened state enforcement in an industry that employed many immigrants.",
+      "sources": [
+        {
+          "title": "California Legislature, enacted Assembly Bill 633",
+          "url": "https://www.leginfo.ca.gov/pub/99-00/bill/asm/ab_0601-0650/ab_633_bill_19990929_chaptered.html"
+        },
+        {
+          "title": "Rosenberg Foundation, 1994–1999 report on immigrant workers and garment legislation",
+          "url": "https://rosenbergfound.org/wp-content/uploads/2017/03/1994-1999.pdf#page=14"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "dallas-advocates-establish-the-human-rights-initiative-of-north-texas",
+      "when": "December 1999",
+      "title": "Dallas advocates establish the Human Rights Initiative of North Texas",
+      "summary": "A lawyer and a social worker organized nonprofit legal and social services for immigrants who had survived human rights abuses. It became a source of assistance for asylum seekers and other refugees in North Texas.",
+      "sources": [
+        {
+          "title": "Human Rights Initiative of North Texas, annual report and founding history",
+          "url": "https://hrionline.org/wp-content/uploads/2022/07/Annual-Report-2019.pdf#page=5"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "university-of-houston-law-center-opens-its-immigration-clinic",
+      "when": "1999",
+      "title": "University of Houston Law Center opens its immigration clinic",
+      "summary": "A former immigration judge launched the program to expand legal representation for asylum seekers and people fleeing persecution. Law students began working under supervision on cases affecting immigrants in the Houston area.",
+      "sources": [
+        {
+          "title": "University of Houston Law Center, Immigration Clinic history",
+          "url": "https://www.law.uh.edu/arrivalawards/history.asp"
+        }
+      ],
+      "states": [
+        "TX"
+      ]
+    },
+    {
+      "id": "somali-refugee-volunteers-establish-a-resettlement-organization-in-rochester",
+      "when": "1999",
+      "title": "Somali refugee volunteers establish a resettlement organization in Rochester",
+      "summary": "A volunteer network formed Somali Community Resettlement Services to help families meet basic needs and adjust to life in Minnesota. The Rochester office also assisted newcomers from other East African countries.",
+      "sources": [
+        {
+          "title": "Minnesota Governor’s Council on Developmental Disabilities, Somali Community Resettlement Services presentation",
+          "url": "https://mn.gov/mnddc/council/minutes/Council-Minutes-December-2021.pdf#page=20"
+        },
+        {
+          "title": "Minnesota Department of Health, Legislative Report on Domestic Violence and Sexual Assault Prevention",
+          "url": "https://www.health.mn.gov/communities/svp/documents/dvsaprogramlegreport2022.pdf#page=10"
+        }
+      ],
+      "states": [
+        "MN"
+      ]
+    },
+    {
+      "id": "international-institute-of-los-angeles-launches-a-refugee-training-and-employment-program",
+      "when": "1999",
+      "title": "International Institute of Los Angeles launches a refugee training and employment program",
+      "summary": "The program provided individual employment assistance and case management to refugees and other immigrants. The institute served residents in El Monte, Burbank, Van Nuys and Lincoln Heights.",
+      "sources": [
+        {
+          "title": "International Institute of Los Angeles, organizational history",
+          "url": "https://iilosangeles.org/about/our-history/"
+        }
+      ],
+      "states": [
+        "CA"
+      ]
+    },
+    {
+      "id": "central-massachusetts-organizers-form-the-southeast-asian-coalition",
+      "when": "1999",
+      "title": "Central Massachusetts organizers form the Southeast Asian Coalition",
+      "summary": "The organization developed services for Southeast Asian newcomers who had difficulty finding help in languages and cultural settings familiar to them. It formed in 1999 and became a nonprofit in 2001.",
+      "sources": [
+        {
+          "title": "Southeast Asian Coalition of Central Massachusetts, organization history",
+          "url": "https://seacma.org/about-us/"
+        }
+      ],
+      "states": [
+        "MA"
+      ]
+    },
+    {
+      "id": "african-immigrant-musicians-start-a-philadelphia-cultural-organization",
+      "when": "1999",
+      "title": "African immigrant musicians start a Philadelphia cultural organization",
+      "summary": "The musicians created ACANA to help artists build careers in the United States. The organization later expanded to culturally appropriate social, health and legal services for African immigrants and refugees.",
+      "sources": [
+        {
+          "title": "African Cultural Alliance of North America, Our History",
+          "url": "https://acanaus.org/about/"
+        }
+      ],
+      "states": [
+        "PA"
+      ]
+    },
+    {
+      "id": "colorado-requires-proof-of-lawful-presence-for-first-time-driver-s-licenses",
+      "when": "1999",
+      "title": "Colorado requires proof of lawful presence for first-time driver’s licenses",
+      "summary": "Colorado changed the documentation required for a person applying for a first license. The legal change affected residents who could provide evidence of identity and Colorado residence but could not furnish federal status documents.",
+      "sources": [
+        {
+          "title": "Denver Office of Immigrant and Refugee Affairs, A Historical Perspective",
+          "url": "https://www.denvergov.org/files/assets/public/v/1/human-rights-amp-community-partnerships/divisions/office-of-immigrant-amp-refugee-affairs/documents/doira-a-historical-perspective.pdf#page=7"
+        }
+      ],
+      "states": [
+        "CO"
+      ]
+    },
+    {
+      "id": "state-department-finalizes-earlier-expansions-of-the-visa-waiver-pilot",
+      "when": "January 4, 1999",
+      "title": "State Department finalizes earlier expansions of the visa waiver pilot",
+      "summary": "The rule confirmed the addition of 17 countries whose citizens had become eligible under interim measures. It also removed the earlier probationary category for pilot participants.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 35, Bureau of Consular Affairs; VISAS: Passports and Visas Not Required for Certain NonimmigrantsVWPP",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-01-04/html/98-34783.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-proposes-rules-for-the-1998-changes-to-h-1b-hiring",
+      "when": "January 5, 1999",
+      "title": "Labor Department proposes rules for the 1998 changes to H-1B hiring",
+      "summary": "The department invited comment on how employers should comply with new protections and disclosures under the American Competitiveness and Workforce Improvement Act. The proposal addressed obligations affecting employers who relied heavily on H-1B workers.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 628, Labor Condition Applications and Requirements for Employers Using Nonimmigrants on H-1B Visas in Specialty Occupations and as Fashion Models; Labor Certification Process for Permanent Employment of Aliens in the United States",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-01-05/html/98-34668.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-office-proposes-a-public-private-model-for-cash-assistance",
+      "when": "January 8, 1999",
+      "title": "Refugee office proposes a public-private model for cash assistance",
+      "summary": "The agency proposed partnering with state and local resettlement organizations to deliver cash assistance. The proposal also revised how refugees could qualify for temporary medical assistance after arrival.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 1159, Refugee Resettlement Program: Requirements for the Public/Private Partnership Program for Refugee Cash Assistance; and Refugee Medical Assistance",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-01-08/html/99-202.htm"
+        }
+      ]
+    },
+    {
+      "id": "immigration-service-standardizes-rules-on-protected-status-work-authorization-fees",
+      "when": "February 1, 1999",
+      "title": "Immigration service standardizes rules on protected-status work authorization fees",
+      "summary": "The agency removed old wording describing a fee specific to some Salvadoran applicants. It brought the regulations into line with instructions that covered eligible applicants for Temporary Protected Status more generally.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 4780, Temporary Protected Status: Amendments to the Requirements for Employment Authorization Fee, and Other Technical Amendments",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-02-01/html/99-2334.htm"
+        }
+      ]
+    },
+    {
+      "id": "immigration-service-clarifies-which-receipts-can-temporarily-prove-work-eligibility",
+      "when": "February 9, 1999",
+      "title": "Immigration service clarifies which receipts can temporarily prove work eligibility",
+      "summary": "The interim rule described when an employee could use evidence of a replacement application or another accepted temporary record. It explained how long employers could accept each type of receipt for completing Form I-9.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 6187, Interim Designation of Acceptable Receipts for Employment Eligibility Verification",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-02-09/html/99-3021.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-announces-wage-floors-and-travel-reimbursement-limits-for-seasonal-farm-work",
+      "when": "February 10, 1999",
+      "title": "Labor Department announces wage floors and travel reimbursement limits for seasonal farm work",
+      "summary": "The department published rates for employers hiring temporary H-2A workers. The notice also addressed meal charges and travel subsistence expenses in the covered programs.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 6689, Labor Certification Process for the Temporary Employment of Aliens in Agriculture and Logging in the United States: 1999 Adverse Effect Wages Rates, Allowable Charges for Agricultural and Logging Workers' Meals, And Maximum Travel Subsistence Reimbursement",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-02-10/html/99-3269.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-updates-photo-rules-for-machine-readable-temporary-visas",
+      "when": "March 19, 1999",
+      "title": "State Department updates photo rules for machine-readable temporary visas",
+      "summary": "The department began requiring photographs for nonimmigrant visa applications so the photo could be included in the machine-readable visa. It specified when applicants could wear head coverings in their photographs.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 13510, Bureau of Consular Affairs; Documentation of Nonimmigrants Under the Immigration and Nationality Act, as Amended; Photograph Requirement",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-03-19/html/99-6796.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-seeks-providers-for-migrant-and-seasonal-farmworker-training",
+      "when": "April 2, 1999",
+      "title": "Labor Department seeks providers for migrant and seasonal farmworker training",
+      "summary": "The department announced a competition to provide job training and employment services for farmworkers across two program years. The plans bridged the transition from the Job Training Partnership Act to the Workforce Investment Act.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 15991, Job Training Partnership Act, Section 402: Migrant and Seasonal Farmworker Program and Workforce Investment Act of 1998; Section 167: Migrant and Seasonal Farmworker Programs",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-04-02/html/99-8114.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-finalizes-rules-for-cancelling-improperly-issued-citizenship-documents",
+      "when": "April 22, 1999",
+      "title": "State Department finalizes rules for cancelling improperly issued citizenship documents",
+      "summary": "The regulation clarified when officials could revoke or cancel a passport or a Consular Report of Birth Abroad. It implemented statutory grounds covering documents obtained or issued through fraud, illegality or error.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 19713, Nationality ProceduresReport of Birth Regulation; Passport ProceduresRevocation or Restriction of Passports Regulation",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-04-22/html/99-10116.htm"
+        }
+      ]
+    },
+    {
+      "id": "white-house-authorizes-emergency-funding-for-resettling-people-fleeing-kosovo-in-the-united-states",
+      "when": "May 7, 1999",
+      "title": "White House authorizes emergency funding for resettling people fleeing Kosovo in the United States",
+      "summary": "The published determination allocated up to $20 million for the program bringing refugees displaced by the Kosovo conflict to the United States. It identified the federal emergency refugee fund as the source of the assistance.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 24501, Determination Pursuant to Section 2(c)(1) of the Migration and Refugee Assistance Act of 1962, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-05-07/html/99-11722.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-revises-the-funding-formula-for-migrant-and-seasonal-worker-training",
+      "when": "May 19, 1999",
+      "title": "Labor Department revises the funding formula for migrant and seasonal worker training",
+      "summary": "After public comment, the department adopted a method for distributing employment and training grants among states. The formula applied to programs under the existing law and to the transition toward workforce investment programs.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 27390, Job Training Partnership Act: Migrant and Seasonal Farmworker Programs; Final Allocation Formula",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-05-19/html/99-12554.htm"
+        }
+      ]
+    },
+    {
+      "id": "united-states-adds-emergency-humanitarian-aid-for-people-displaced-by-the-kosovo-crisis",
+      "when": "May 24, 1999",
+      "title": "United States adds emergency humanitarian aid for people displaced by the Kosovo crisis",
+      "summary": "The presidential determination made up to $15 million available for refugees and other people at risk. It allowed contributions to governments and relief organizations responding to urgent needs caused by the conflict.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 28085, Determination Pursuant to Section 2(c)(1) of the Migration and Refugee Assistance Act of 1962, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-05-24/html/99-13325.htm"
+        }
+      ]
+    },
+    {
+      "id": "labor-department-shortens-parts-of-the-h-2a-application-schedule",
+      "when": "June 29, 1999",
+      "title": "Labor Department shortens parts of the H-2A application schedule",
+      "summary": "The final rule moved the certification filing deadline from 60 to 45 days before workers were needed. It also gave employers more flexibility in scheduling the required inspection of worker housing.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 34958, Labor Certification Process for the Temporary Employment of Nonimmigrant Aliens in Agriculture in the United States; Administrative Measures To Improve Program Performance",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-06-29/html/99-16444.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-announces-registration-for-the-fiscal-2001-diversity-visa-lottery",
+      "when": "August 2, 1999",
+      "title": "State Department announces registration for the fiscal 2001 diversity visa lottery",
+      "summary": "The notice explained how to enter the seventh year of the permanent diversity visa program. It set out the application requirements for a chance to compete for one of up to 55,000 visas.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 41992, Registration for the Diversity Immigrant (DV-2001) Visa Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-02/html/99-19736.htm"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-department-seeks-projects-to-provide-emergency-support-to-low-income-farmworkers",
+      "when": "August 2, 1999",
+      "title": "Agriculture Department seeks projects to provide emergency support to low-income farmworkers",
+      "summary": "The notice invited organizations to apply for part of a $20 million emergency appropriation. It described how applicants could deliver assistance to households dependent on low-paid migrant and seasonal farm work.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 41907, Request for Proposals for Grants for Emergency Assistance to Low Income Migrant and Seasonal Farmworkers",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-02/html/99-19751.htm"
+        }
+      ]
+    },
+    {
+      "id": "hondurans-and-nicaraguans-receive-additional-time-to-register-for-protected-status",
+      "when": "August 6, 1999",
+      "title": "Hondurans and Nicaraguans receive additional time to register for protected status",
+      "summary": "The immigration service extended the initial filing window to August 20 for people covered by the Hurricane Mitch designations. The notice changed the registration deadline while keeping the dates of the original designations.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 42991, Extension of the Registration Period for Hondurans and Nicaraguans Under the Temporary Protected Status Program",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-06/html/99-20279.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-office-adjusts-targeted-assistance-awards-with-updated-arrival-data",
+      "when": "August 10, 1999",
+      "title": "Refugee office adjusts targeted assistance awards with updated arrival data",
+      "summary": "The final notice revised earlier proposals using more recent figures on where refugees settled. The assistance was directed toward localities with concentrated refugee populations and substantial service needs.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 43388, Refugee Resettlement Program: Final Notice of Availability of Formula Allocation Funding for FY 1999 Targeted Assistance Grants for Services to Refugees in Local Areas of High Need",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-10/html/99-20245.htm"
+        }
+      ]
+    },
+    {
+      "id": "refugee-social-service-awards-include-new-support-for-children-s-coverage-and-interpreters",
+      "when": "August 10, 1999",
+      "title": "Refugee social service awards include new support for children’s coverage and interpreters",
+      "summary": "The fiscal 1999 allocations set aside $15.5 million for outreach about children’s health insurance and other programs, and for interpreter training and hiring. The agency intended the funds to improve access to health care and legal services.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 43398, Refugee Resettlement Program: Final Notice of Allocations to States of FY 1999 Funds for Refugee Social Services",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-10/html/99-20246.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-adopts-rules-for-a-new-mexican-border-crossing-card",
+      "when": "August 19, 1999",
+      "title": "State Department adopts rules for a new Mexican border crossing card",
+      "summary": "The regulation implemented a machine-readable identifying feature required by Congress. It explained when Mexican travelers could use the card for visits under the applicable admission rules.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 45162, Visas: Documentation of Nonimmigrants Under the Immigration and Nationality Act, as AmendedBorder Crossing Cards",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-19/html/99-21566.htm"
+        }
+      ]
+    },
+    {
+      "id": "education-department-offers-vocational-rehabilitation-grants-to-farmworker-programs",
+      "when": "August 30, 1999",
+      "title": "Education Department offers vocational rehabilitation grants to farmworker programs",
+      "summary": "The grants supported projects helping migrant and seasonal farmworkers with disabilities prepare for or keep a job. Eligible family members living with the worker could also receive services.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 47179, Vocational Rehabilitation Service Projects Program for Migrant and Seasonal Farmworkers; Notice Inviting Applications for New Awards for Fiscal Year (FY) 2000.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-08-30/html/99-22440.htm"
+        }
+      ]
+    },
+    {
+      "id": "justice-department-finalizes-procedures-for-immigration-related-workplace-cases",
+      "when": "September 14, 1999",
+      "title": "Justice Department finalizes procedures for immigration-related workplace cases",
+      "summary": "The new rules updated proceedings before administrative judges handling hiring discrimination, document fraud and employer sanctions. They implemented changes Congress made to immigration and federal debt collection laws in 1996.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 49659, Office of the Chief Administrative Hearing Officer; Executive Office for Immigration Review; Rules of Practice and Procedure for Administrative Hearings Before Administrative Law Judges in Cases Involving Allegations of Unlawful Employment of Aliens, Unfair Immigration-Related Employment Practices, and Document Fraud",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-09-14/html/99-23842.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-standardizes-consular-review-of-affidavits-of-support",
+      "when": "September 20, 1999",
+      "title": "State Department standardizes consular review of affidavits of support",
+      "summary": "The department prescribed uniform procedures for consular offices to accept sponsorship affidavits in immigrant visa cases. It published the final rule in 1999 and specified an effective date in December 1997.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 50751, VISAS: Regulations Regarding Public Charge Requirements Under the Immigration and Nationality Act, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-09-20/html/99-24184.htm"
+        }
+      ]
+    },
+    {
+      "id": "defense-department-finalizes-rules-on-hiring-nonimmigrant-workers-under-guam-contracts",
+      "when": "September 30, 1999",
+      "title": "Defense Department finalizes rules on hiring nonimmigrant workers under Guam contracts",
+      "summary": "The procurement rule implemented statutory restrictions affecting temporary foreign workers on military construction and base-support contracts. It also explained when the agency could apply the statutory exceptions.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 52672, Defense Federal Acquisition Regulation Supplement; Contractor Use or Nonimmigrant AliensGuam",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-09-30/html/99-25164.htm"
+        }
+      ]
+    },
+    {
+      "id": "state-department-proposes-collecting-immigrant-visa-processing-fees-earlier",
+      "when": "October 28, 1999",
+      "title": "State Department proposes collecting immigrant visa processing fees earlier",
+      "summary": "The proposed rule would move payment ahead of the application appointment. It distinguished paying the fee from filing the full application with the necessary documents.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 58004, Documentation of Immigrants and Nonimmigrants Under the Immigration and Nationality Act, as AmendedChange in Procedures for Payment of Immigrant Visa Fees",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-10-28/html/99-24439.htm"
+        }
+      ]
+    },
+    {
+      "id": "white-house-publishes-visa-restrictions-for-people-linked-to-repression-in-kosovo",
+      "when": "November 17, 1999",
+      "title": "White House publishes visa restrictions for people linked to repression in Kosovo",
+      "summary": "The proclamation restricted entry by specified people responsible for repression or for obstructing democracy in the Federal Republic of Yugoslavia. It assigned implementation to the State Department.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 62561, Suspension of Entry as Immigrants and Nonimmigrants of Persons Responsible for Repression of the Civilian Population in Kosovo or for Policies That Obstruct Democracy in the Federal Republic of Yugoslavia (Serbia and Montenegro) (``FRY'') or Otherwise Lend Support to the Current Governments of the FRY and of the Republic of Serbia",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-11-17/html/99-30152.htm"
+        }
+      ]
+    },
+    {
+      "id": "white-house-makes-emergency-refugee-funds-available-for-crises-in-timor-and-the-north-caucasus",
+      "when": "November 23, 1999",
+      "title": "White House makes emergency refugee funds available for crises in Timor and the North Caucasus",
+      "summary": "A published determination made up to $40 million available for unexpected displacement needs. The money could support government agencies and humanitarian organizations serving refugees and others at risk.",
+      "sources": [
+        {
+          "title": "Federal Register, 64 FR 65653, Presidential Determination Pursuant to Section 2(c)(1) of the Migration and Refugee Assistance Act of 1962, as Amended",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1999-11-23/html/99-30535.htm"
+        }
+      ]
     }
   ],
   "2000": [
